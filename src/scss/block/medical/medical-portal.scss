@@ -1,0 +1,108 @@
+.medical-portal {
+	@extend %marginBlock-80px;
+	&__img {
+		position: relative;
+	}
+
+	&__wooman {
+		width: 100%;
+		border-radius: 10px;
+	}
+
+	&__img-content {
+		@include adaptiv-value-2("left", 150, 30, 1920, 992);
+		position: absolute;
+		top: calc(50% - 85px);
+		left: 150px;
+		@media (max-width: 991.98px) {
+			left: 30px;
+		}
+	}
+
+	&__img-title {
+		@include adaptiv-value-2("font-size", 30, 20, 1920, 992);
+		@include adaptiv-value-2("max-width", 613, 450, 1920, 992);
+		@include montserrat(900, 30px, 120%);
+		color: #fff;
+		max-width: 613px;
+		@media (max-width: 991.98px) {
+			max-width: 280px;
+			font-size: 20px;
+		}
+	}
+
+	&__img-text {
+		@include adaptiv-value-2("font-size", 18, 13, 1920, 992);
+		@include adaptiv-value-2("max-width", 496, 350, 1920, 992);
+		@include adaptiv-value-2("margin-top", 50, 25, 1920, 992);
+		@include font(500, 140%, 18px, #fff);
+		max-width: 496px;
+		margin-top: 50px;
+		@media (max-width: 991.98px) {
+			font-size: 14px;
+		}
+	}
+}
+
+.medical-portal {
+	&__title {
+		@extend %marginBlock-80px;
+	}
+
+	&__text {
+		@extend %marginFromTitle;
+		P {
+			font-size: 20px;
+			@include adaptiv-value-2("font-size", 20, 16, 1920, 992);
+		}
+	}
+}
+.medical-portal-mobile {
+	display: none;
+}
+
+@media (max-width: 991.98px) {
+	.medical-portal__text P {
+		font-size: 18px;
+	}
+}
+@media (max-width: 767.98px) {
+	.medical-portal__img-title {
+		font-size: 20px;
+	}
+	.medical-portal__img-text {
+		font-size: 14px;
+	}
+	.medical-portal__img-content {
+		left: 30px;
+	}
+	.medical-portal__img-text {
+		max-width: 250px;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.medical-portal-mobile {
+		display: block;
+	}
+	.medical-portal-mobile-container {
+		position: relative;
+
+		& img {
+			width: 100%;
+			height: 569px;
+			object-fit: cover;
+			object-position: center 80%;
+		}
+	}
+
+	.medical-portal__img {
+		display: none;
+	}
+	.medical-portal__img-content {
+		left: 40px;
+		top: 70px;
+		margin-top: 0;
+		padding-right: 40px;
+	}
+}

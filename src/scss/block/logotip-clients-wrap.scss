@@ -1,0 +1,53 @@
+.img-wrap {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+
+	top: 0;
+	left: 0;
+	z-index: 0;
+	display: flex;
+
+	&.in,
+	&.out {
+		animation-name: out;
+		animation-duration: 0.15s;
+		animation-timing-function: cubic-bezier(0.55, 0.085, 0.68, 0.53);
+		animation-fill-mode: both;
+	}
+
+	&.in {
+		animation-name: in;
+		animation-duration: 0.7s;
+		animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+	}
+
+	img {
+		margin: auto;
+		object-fit: contain;
+	}
+}
+
+@keyframes in {
+	from {
+		transform: translateY(-10%);
+		opacity: 0;
+	}
+
+	to {
+		transform: translateY(0);
+		opacity: 1;
+	}
+}
+
+@keyframes out {
+	from {
+		transform: translateY(0);
+		opacity: 1;
+	}
+
+	to {
+		transform: translateY(-10%);
+		opacity: 0;
+	}
+}

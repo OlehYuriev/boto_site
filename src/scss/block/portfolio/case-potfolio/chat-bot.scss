@@ -1,0 +1,82 @@
+.e-comirce .our-works.works-portfolio .info__items,
+.mobile-app .our-works.works-portfolio .info__items,
+.crm-page .our-works.works-portfolio .info__items,
+.chat-bot .our-works.works-portfolio .info__items {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-template-rows: repeat(2, 464px);
+	@extend %gap;
+	grid-template-areas:
+		" p-1  p-2 p-2"
+		"p-4 p-4 p-3";
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		grid-template-rows: repeat(2, calc(331px + (464 - 331) * ((100vw - 1366px) / (1920 - 1366))));
+	}
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		grid-template-rows: repeat(2, calc(210px + (331 - 210) * ((100vw - 992px) / (1366 - 992))));
+	}
+	@media (min-width: 575px) and (max-width: 991.98px) {
+		grid-template-rows: repeat(2, calc(257px + (463 - 257) * ((100vw - 576px) / (991 - 576))));
+		grid-template-columns: 1fr 1fr;
+		grid-template-areas:
+			" p-1  p-2 "
+			"p-3 p-4 ";
+	}
+}
+
+.info__items-2 {
+	@include adaptiv-value-2("margin-top", 40, 28, 1920, 1366);
+	@include adaptiv-value-2("margin-top", 28, 20, 1365, 375);
+	margin-top: 40px;
+}
+.e-comirce .our-works.works-portfolio .info__items-2,
+.mobile-app .our-works.works-portfolio .info__items-2,
+.crm-page .our-works.works-portfolio .info__items-2,
+.chat-bot .our-works.works-portfolio .info__items-2 {
+	grid-template-areas:
+		"p-5 p-6 p-7"
+		"p-8 p-9 p-9";
+	@media (min-width: 575px) and (max-width: 991.98px) {
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: repeat(3, calc(257px + (463 - 257) * ((100vw - 576px) / (991 - 576))));
+		grid-template-areas:
+			"p-5 p-6 "
+			"p-8 p-7"
+			"p-9 p-9";
+	}
+}
+
+@media (max-width: 991.98px) {
+	.mobile-app .scrol-sit-bar,
+	.crm-page .scrol-sit-bar,
+	.e-comirce .scrol-sit-bar,
+	.chat-bot .scrol-sit-bar,
+	.portfolio .scrol-sit-bar {
+		display: flex;
+		flex-direction: column;
+	}
+	.mobile-app .block,
+	.e-comirce .block,
+	.crm-page .block,
+	.chat-bot .block,
+	.portfolio .block {
+		margin-top: 0;
+	}
+}
+
+@media (max-width: 650.98px) {
+	.mobile-app .our-works.works-portfolio .info__items,
+	.e-comirce .our-works.works-portfolio .info__items,
+	.crm-page .our-works.works-portfolio .info__items,
+	.chat-bot .our-works.works-portfolio .info__items {
+		display: flex;
+		flex-direction: column;
+		gap: 20px;
+	}
+	.mobile-app .info__item,
+	.crm-page .info__item,
+	.e-comirce .info__item,
+	.chat-bot .info__item {
+		height: 336px;
+	}
+}

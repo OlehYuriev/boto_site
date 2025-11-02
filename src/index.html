@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>Boto</title>
+</head>
+
+<body>
+	<div class="wraper">
+
+		@@include('block/_header.html')
+		@@include('block/_modal-header.html')
+		@@include('block/_modal-form.html')
+		<div class="prelouder">
+
+			<span class="prelouder__logo icon-boto-company"> </span>
+			<picture>
+				<source srcset="@img/ukraine2.png" media="(min-width:992px)">
+
+				<source srcset="@img/ukraine.png" media="(max-width:991.98px)">
+
+				<img src="@img/ukraine2.png" alt="">
+
+			</picture>
+
+		</div>
+
+		<main class="main  index ">
+
+			<div class="first-block">
+				@@include('block/_createproducts.html')
+				@@include('block/_ticker.html')
+			</div>
+			<div class="block">
+
+				<div class="scrol-sit-bar">
+					<div class="scrol__bar">@@include('block/_site-bar.html')</div>
+					<div class="scrol__blocks">
+						@@include('block/_our-works.html')
+						@@include('block/_offer.html')
+						@@include('block/_our-specialization.html')
+						@@include('block/_technologies.html')
+						@@include('block/_guarantees.html')
+						@@include('block/_hello-boto.html')
+						@@include('block/_about-us.html')
+						@@include('block/_reviews.html',{
+						"reviews1": '<span class="anim-title" data-lng-reviews="">Відгуки</span>',
+						"reviews2": '',
+						"reviews3": '',
+						"reviews4": '',
+						"reviews5": '',
+						"reviews6": '',
+						"reviews7": '',
+						})
+						@@include('block/_block-form.html')
+						@@include('block/_blog.html')
+					</div>
+				</div>
+
+			</div>
+
+		</main>
+		@@include('block/_footer.html')
+
+
+	</div>
+
+
+
+	<script src="js/script.min.js"></script>
+
+</body>
+
+</html>

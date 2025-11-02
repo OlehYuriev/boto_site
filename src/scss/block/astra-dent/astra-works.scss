@@ -1,0 +1,67 @@
+.astra-dent .our-works {
+	margin-top: $margin-top180;
+	@extend %marginBlock-180px;
+}
+
+.astra-container-form {
+	max-width: 1470px;
+	margin: 0 auto;
+}
+
+@media (max-width: 1199.98px) {
+	.work-hiden {
+		display: none;
+	}
+}
+
+@media (max-width: 991.98px) {
+	.astra-dent .info__text {
+		padding-right: 20px;
+	}
+	.astra-dent .info__content {
+		bottom: 20px;
+		left: 20px;
+	}
+}
+
+@media (max-width: 767.98px) {
+	.other-projects {
+		background: $black;
+	}
+	.other-projects .our-works__title {
+		color: #fff;
+
+		margin-right: 0;
+	}
+
+	.other-projects__mobile-link {
+		display: flex;
+		padding: 30px 0 40px 0;
+	}
+	.other-projects__mobile-link .our-works__link {
+		background-color: #fff;
+		box-sizing: border-box;
+		border-radius: 5px;
+		width: 100%;
+		justify-content: center;
+		height: 49px;
+		&:active {
+			background-color: $orange;
+
+			& .link {
+				color: #fff;
+			}
+			& .sparow-link {
+				fill: #fff;
+			}
+		}
+	}
+
+	.other-projects__mobile-link .link {
+		color: $black;
+		font-size: 16px;
+	}
+	.other-projects__mobile-link .sparow-link {
+		fill: $black;
+	}
+}

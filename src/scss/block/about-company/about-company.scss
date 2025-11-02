@@ -1,0 +1,200 @@
+.about-company {
+	&__sub-header {
+		border-radius: 10px;
+		background: linear-gradient(270.36deg, #275efe 0%, #81a1ff 100%);
+
+		@extend %marginFromTitle;
+	}
+
+	&__sub-header-container {
+		@include adaptiv-value-2("padding-top", 30, 20, 1920, 767);
+		@include adaptiv-value-2("padding-bottom", 30, 20, 1920, 767);
+		@include adaptiv-value-2("padding-left", 70, 40, 1920, 767);
+		@include adaptiv-value-2("padding-right", 70, 40, 1920, 767);
+		display: flex;
+		justify-content: space-around;
+		padding: 30px 70px;
+	}
+
+	&__sub-title {
+		@include adaptiv-value-2("font-size", 30, 16, 1920, 375);
+		@include adaptiv-value-2("max-width", 950, 550, 1920, 992);
+		@media (max-width: 767.98px) {
+			max-width: 100%;
+		}
+		@include font(bold, 1.2em, 30px, #fff);
+		text-align: center;
+		margin: 0 20px;
+		max-width: 950px;
+	}
+}
+
+.about-company__sub-header-container img {
+	@include adaptiv-value-2("height", 86, 55, 1920, 992);
+	@include adaptiv-value-2("height", 70, 60, 991, 768);
+	height: 86px;
+}
+
+.about-company__content .text,
+.about-company__text .text {
+	@include adaptiv-value-2("font-size", 20, 14, 1920, 992);
+	@include adaptiv-value-2("font-size", 18, 16, 991, 768);
+	font-size: 20px;
+	@media (max-width: 768.98px) {
+		font-size: 14px;
+	}
+}
+
+///ofice**************
+.about-company {
+	&__body-container {
+		display: flex;
+		align-items: center;
+		column-gap: 30px;
+		@media (max-width: 1099.98px) {
+			align-items: initial;
+		}
+	}
+
+	&__office {
+		flex: 0 1 50%;
+		position: relative;
+		& img {
+			width: 100%;
+			border-radius: 10px;
+			object-fit: cover;
+			height: 100%;
+		}
+	}
+
+	&__text {
+		flex: 0 1 50%;
+	}
+}
+.about-company__content,
+.about-company__body-container,
+.about-company .about__result {
+	@include adaptiv-value-2("margin-top", 40, 30, 1920, 375);
+	margin-top: 40px;
+}
+
+/*team********************************************************
+*************************************************************/
+
+.team {
+	@extend %marginBlock-80px;
+
+	&__container {
+		display: flex;
+		@extend %marginFromTitle;
+		@extend %gap;
+	}
+	&__foto-title {
+		@include adaptiv-value-2("margin-top", 30, 15, 1920, 375);
+		margin-top: 30px;
+		& h3 {
+			@include adaptiv-value-2("font-size", 30, 18, 1920, 375);
+			@include montserrat(900, 30px, 120%);
+			text-align: center;
+		}
+	}
+
+	&__foto {
+		flex: 0 1 50%;
+	}
+
+	&__foto-container {
+		display: flex;
+		flex-direction: column;
+	}
+
+	&__img {
+		background-color: #f3f3f3;
+		border-radius: 10px;
+		& img {
+			position: relative;
+			top: 5px;
+			width: 100%;
+			max-height: 100%;
+		}
+	}
+
+	&__sub-title {
+		margin-top: 10px;
+		& p {
+			@include adaptiv-value-2("font-size", 20, 14, 1920, 375);
+			@include font(500, 140%, 20px, #161819);
+			text-align: center;
+		}
+	}
+}
+
+@media (max-width: 1599.98px) {
+	.team {
+		margin-top: $margin1600;
+	}
+	.about-company__content p,
+	.about-company__text p {
+		font-size: 16px;
+	}
+}
+
+@media (max-width: 1399.98px) {
+	.team__container,
+	.about-company__content,
+	.about-company__sub-header {
+		margin-top: $margin1600;
+	}
+	.team__container {
+		column-gap: 20px;
+	}
+}
+@media (min-width: 992px) and (max-width: 1099.98px) {
+	.about-company__text-container p {
+		font-size: 13px;
+	}
+}
+
+@media (max-width: 767.98px) {
+	.about-company__sub-header-container img {
+		display: none;
+	}
+	.about-company__sub-header-container {
+		padding: 40px 25px;
+	}
+	.about-company__content p,
+	.about-company__text p {
+		font-size: 14px;
+	}
+
+	.about-company__body-container {
+		display: flex;
+		flex-direction: column;
+	}
+	.about-company__office {
+		order: 2;
+		margin-top: $margin30px;
+	}
+	.about-company__text {
+		order: 1;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.about-company__text p,
+	.about-company__content p {
+		font-size: 14px;
+	}
+	.about-company__sub-title {
+		font-weight: bold;
+		line-height: 19px;
+		margin: 0;
+	}
+	.team__container {
+		flex-direction: column;
+		row-gap: 20px;
+	}
+	.team__foto-title {
+		margin-top: 15px;
+	}
+}

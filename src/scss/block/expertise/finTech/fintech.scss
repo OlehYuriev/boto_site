@@ -1,0 +1,160 @@
+/************header-block*****************/
+.fintech {
+	& .medical-development__img img {
+		@media (max-width: 575.98px) {
+			object-position: 90%;
+		}
+	}
+
+	& .medical-development__text {
+		max-width: 364px;
+	}
+}
+
+/************why-busines*****************/
+
+.fintech {
+	& .why-business__item-container {
+		@media (max-width: 991.98px) {
+			padding-right: 30px;
+		}
+	}
+	& .why-business__text {
+		@media (max-width: 991.98px) {
+			padding-right: initial;
+		}
+	}
+}
+
+/************finTech product********************************/
+.fintech {
+	& .medical-product__item-content {
+		justify-content: initial;
+	}
+
+	& .medical-product__text {
+		max-width: 970px;
+		& p {
+			@include adaptiv-value-2("margin-top", 60, 20, 1920, 992);
+			@include adaptiv-value-2("margin-top", 40, 20, 991, 768);
+			margin-top: 60px;
+			@media (max-width: 767.98px) {
+				margin-top: 0;
+			}
+		}
+	}
+
+	& .medical-product__item-img-container img {
+		@include adaptiv-value-2("width", 340, 220, 1920, 992);
+
+		width: 340px;
+		@media (max-width: 767.98px) {
+			width: 336px;
+		}
+	}
+}
+
+/************finTech practices********************************/
+
+.fintech {
+	.tech-solution__item {
+		border: none;
+		background: linear-gradient(90.36deg, #5fc3e7 0%, #6ed8ff 100%);
+	}
+	.tech-solution__icon {
+		background: transparent;
+	}
+	.tech-solution__sub-title h4 {
+		color: #fff;
+	}
+	.tech-solution__text {
+		& p {
+			color: #fff;
+		}
+	}
+
+	.tech-solution__icon-container {
+		@include adaptiv-value-2("padding-top", 64, 30, 1920, 992);
+		height: auto;
+		padding-top: 64px;
+		@media (max-width: 991.98px) {
+			padding-top: 53px;
+		}
+	}
+	.tech-solution__content-container {
+		@include adaptiv-value-2("padding-top", 35, 25, 1920, 992);
+		@include adaptiv-value-2("padding-top", 25, 20, 991, 375);
+		padding-top: 35px;
+	}
+}
+
+/************finTech technologies********************************/
+
+.fintech {
+	.medical-technologies__item-container {
+		& img {
+			width: auto;
+		}
+	}
+
+	.medical-technologies__items {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		grid-template-rows: repeat(2, 120px);
+		@media (max-width: 1920.98px) {
+			grid-template-rows: repeat(2, calc(100px + (120 - 100) * ((100vw - 768px) / (1920 - 768))));
+		}
+		@media (min-width: 992px) and (max-width: 1199.98px) {
+			grid-template-columns: repeat(3, 1fr);
+			grid-template-rows: repeat(3, calc(100px + (120 - 100) * ((100vw - 768px) / (1920 - 768))));
+		}
+		@media (max-width: 767.98px) {
+			grid-template-columns: repeat(3, 1fr);
+			grid-template-rows: repeat(3, calc(60px + (100 - 60) * ((100vw - 375px) / (767 - 375))));
+		}
+		@media (max-width: 575.98px) {
+			grid-template-columns: repeat(2, 1fr);
+			grid-template-rows: repeat(4, calc(60px + (100 - 60) * ((100vw - 375px) / (767 - 375))));
+		}
+	}
+
+	.tech-1 {
+		@include adaptiv-value-2("height", 39, 24, 1920, 375);
+		height: 39px;
+	}
+	.tech-2 {
+		@include adaptiv-value-2("height", 45, 23, 1920, 375);
+		height: 45px;
+	}
+	.tech-3 {
+		@include adaptiv-value-2("height", 49, 28, 1920, 375);
+		height: 49px;
+	}
+	.tech-4 {
+		@include adaptiv-value-2("height", 59, 31, 1920, 375);
+		height: 59px;
+	}
+	.tech-5 {
+		@include adaptiv-value-2("height", 28, 19, 1920, 375);
+		height: 28px;
+	}
+	.tech-6 {
+		@include adaptiv-value-2("height", 32, 19, 1920, 375);
+		height: 32px;
+	}
+	.tech-7 {
+		@include adaptiv-value-2("height", 33, 19, 1920, 375);
+		height: 33px;
+	}
+	.tech-8 {
+		@include adaptiv-value-2("height", 54, 33, 1920, 375);
+		height: 54px;
+	}
+}
+
+/************finTech questioins********************************/
+.fintech {
+	.medical-questions__header {
+		background: linear-gradient(90.36deg, #5fc3e7 0%, #6ed8ff 100%);
+	}
+}

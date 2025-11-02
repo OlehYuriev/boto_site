@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>Development online stores</title>
+</head>
+
+<body>
+	<div class="wraper servicess-pages online-stores">
+
+		@@include('block/_header.html')
+		@@include('block/_modal-form.html')
+		@@include('block/_modal-header.html')
+
+		<main class="main ">
+
+
+			<div class="block">
+
+				<div class="scrol-sit-bar">
+					<div class="scrol__bar">@@include('block/services/_services-site-bar.html')</div>
+					<div class="scrol__blocks">
+						@@include('block/services/development-online-stores/_header-block.html')
+						@@include('block/services/development-online-stores/_why-block.html')
+						@@include('block/services/development-online-stores/_create-solutions.html')
+						@@include('block/_reviews.html',{
+						"reviews1": '<span class="anim-title" data-lng-store-reviews1="">Відгуки</span>',
+						"reviews2": '<span class="anim-title" data-lng-store-reviews2="">наших</span>',
+						"reviews3": '<span class="anim-title" data-lng-store-reviews3="">клієнтів</span>',
+						"reviews4": '<span class="anim-title" data-lng-store-reviews4="">про</span>',
+						"reviews5": '<span class="anim-title" data-lng-store-reviews5="">нашу</span>',
+						"reviews6": '<span class="anim-title" data-lng-store-reviews6="">взаємодію</span>',
+						"reviews7": '<span class="anim-title" data-lng-store-reviews7=""></span>',
+						})
+						@@include('block/services/development-online-stores/_development-product.html')
+						@@include('block/services/development-online-stores/_markets.html')
+						@@include('block/services/development-online-stores/_development-questions.html')
+						@@include('block/expertise/_other-projects.html',{
+						"title1": '<span class="anim-title" data-lng-other-see-also1="">Дивіться </span>',
+						"title2": '<span class="anim-title" data-lng-other-see-also2="">також</span>',
+						"title3": '',
+						"title4": '',
+						"title5": '',
+						"title6": '',
+						"title7": '',
+						})
+						@@include('block/_block-form.html')
+					</div>
+				</div>
+
+			</div>
+		</main>
+
+		@@include('block/_footer.html')
+
+	</div>
+
+
+	<script src="js/script.min.js"></script>
+</body>
+
+</html>

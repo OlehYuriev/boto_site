@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>coming-soon</title>
+</head>
+
+<body>
+	<div class="wraper coming-soon-page">
+
+		@@include('block/_header.html')
+		@@include('block/_modal-header.html')
+		@@include('block/_modal-form.html')
+
+		<main class="main">
+			<section class="coming-soon">
+				<div class="coming-soon__container">
+
+					<div class="coming-soon__img">
+						<img src="img/coming-soon/coming-soon.gif" alt="coming-soon">
+					</div>
+					<div class="coming-soon__content">
+						<h3 class="coming-soon__title" data-lng-coming1="">сторінка знаходиться в розробці</h3>
+						<p class="coming-soon__text" data-lng-coming2="">
+							На жаль, ця сторінка ще не готова, наша команада розробників майже не
+							відходить від комп’ютерів щоб виправити цю прикрість. Спробуйте повернутся на сторінку через
+							деякий час.
+						</p>
+						<a href="#" class="coming-soon__link history-hide buttons buttons_size" id="history-button">
+							<span class=" button-statick" data-lng-coming3="">Повернутись назад</span>
+							<span class=" button-hover" data-lng-coming3="">Повернутись назад</span>
+						</a>
+						<a href="index.html" class="coming-soon__link history-hide buttons buttons_size" id="history-main">
+							<span class=" button-statick" data-lng-coming4="">На головну</span>
+							<span class=" button-hover" data-lng-coming4="">На головну</span>
+						</a>
+					</div>
+				</div>
+			</section>
+
+		</main>
+	</div>
+
+
+	<script src="js/script.min.js"></script>
+
+</body>
+
+</html>

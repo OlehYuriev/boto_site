@@ -1,0 +1,171 @@
+/**************************************************************************
+**************************header-bloc*************************************/
+.insurance-company .medical-development__covid {
+	background: #93b96d;
+}
+
+.insurance-company .medical-development__img img {
+	@media (max-width: 575.98px) {
+		object-position: 90%;
+	}
+}
+
+.insurance-company .medical-development__covid {
+	@media (max-width: 575.98px) {
+		display: none;
+	}
+}
+
+.insurance-company {
+	.medical-development__img {
+		.medical-development__title {
+			@media (min-width: 992px) and (max-width: 1099.98px) {
+				max-width: 15em;
+			}
+		}
+	}
+}
+
+/**************************************************************************
+**************************why-busines*************************************/
+
+.insurance-company .why-business__content {
+	max-width: 537px;
+}
+
+@media (min-width: 1250px) and (max-width: 1430.98px) {
+	.insurance-company {
+		& .why__title-img span:nth-child(2) {
+			height: 40px;
+		}
+		& .why-business__text {
+			margin-top: 10px;
+		}
+	}
+}
+@media (max-width: 575.98px) {
+	.insurance-company .why-business__icon {
+		left: -65px;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.insurance-company {
+		& .bi-8,
+		& .bi-5 {
+			position: static;
+		}
+		& .why-business__item-container {
+			padding: 38px 20px 30px 90px;
+		}
+		& & .why-business__text {
+			padding-right: 0;
+		}
+	}
+}
+@media (max-width: 480.98px) {
+	.insurance-company .why-business__icon {
+		height: auto;
+	}
+}
+
+/*******************************************************************************************************************
+****************************************solutiont****************************************************/
+.tech-solution {
+	@extend %marginBlock-80px;
+
+	&__body {
+		@extend %marginFromTitle;
+	}
+
+	&__items {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		grid-template-rows: 1fr;
+		@extend %gap;
+		@media (max-width: 767.98px) {
+			grid-template-columns: 1fr;
+			grid-template-rows: repeat(3, auto);
+		}
+	}
+
+	&__item {
+		border: 1px solid #dddddd;
+		box-sizing: border-box;
+		border-radius: 10px;
+		overflow: hidden;
+	}
+
+	&__icon {
+		background: linear-gradient(90.36deg, #93b96d 0%, #bce790 100%);
+	}
+
+	&__icon-container {
+		@include adaptiv-value-2("height", 140, 80, 1920, 992);
+		@include adaptiv-value-2("padding-left", 45, 23, 1920, 992);
+		height: 140px;
+		display: flex;
+		align-items: center;
+		padding-left: 45px;
+		@media (max-width: 767.98px) {
+			padding-left: 35px;
+			height: 110px;
+		}
+		& img {
+			@include adaptiv-value-2("height", 90, 50, 1920, 992);
+			height: 90px;
+			@media (max-width: 767.98px) {
+				height: 80px;
+			}
+		}
+	}
+
+	&__content-container {
+		@include adaptiv-value-2("padding-left", 40, 20, 1920, 992);
+		@include adaptiv-value-2("padding-right", 40, 15, 1920, 992);
+		@include adaptiv-value-2("padding-top", 40, 30, 1920, 992);
+		@include adaptiv-value-2("padding-bottom", 40, 30, 1920, 992);
+		padding: 50px 40px;
+		@media (max-width: 767.98px) {
+			padding: 40px 25px 40px 30px;
+		}
+	}
+
+	&__sub-title {
+		& h4 {
+			@include adaptiv-value-2("font-size", 24, 16, 1920, 992);
+			@include font(bold, 100%, 24px, $black);
+			@media (max-width: 767.98px) {
+				font-size: 22px;
+			}
+		}
+	}
+
+	&__text {
+		@include adaptiv-value-2("margin-top", 40, 20, 1920, 992);
+		@include adaptiv-value-2("max-width", 384, 276, 425, 375);
+		max-width: 384px;
+		margin-top: 40px;
+		@media (max-width: 767.98px) {
+			margin-top: 30px;
+		}
+		@media (max-width: 370.98px) {
+			max-width: 100%;
+		}
+		& p {
+			@include adaptiv-value-2("font-size", 18, 14, 1920, 1366);
+			@include adaptiv-value-2("font-size", 14, 12, 1365, 992);
+			@include font(500, 140%, 18px, $black);
+			@media (max-width: 767.98px) {
+				font-size: 14px;
+			}
+		}
+	}
+}
+
+/*******************************************************************************************************************
+****************************************questions****************************************************/
+
+.insurance-company .medical-questions__header {
+	background: #93b96d;
+}

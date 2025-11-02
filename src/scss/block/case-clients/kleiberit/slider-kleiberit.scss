@@ -1,0 +1,430 @@
+.horizontal-scroll__inner {
+	@extend %marginFromTitle;
+}
+.kleiberit .horizontal-scroll {
+	overflow: hidden;
+
+	.container {
+		padding: 0;
+		@media (max-width: 1024.98px) {
+			padding: 0 50px;
+		}
+		@media (max-width: 991.98px) {
+			padding: 0 20px;
+		}
+	}
+
+	.swiper-slide {
+		@media (max-width: 1024.98px) {
+			padding: 0;
+			margin-top: 20px;
+			width: 100%;
+			max-width: 100%;
+			&:first-of-type {
+				margin-top: 0;
+			}
+		}
+	}
+}
+
+.horizontal-scroll__inner {
+	display: flex;
+	align-items: center;
+
+	@media (max-width: 1024.98px) {
+		flex-direction: column;
+	}
+}
+
+.kleiberit .astra-bot__item {
+	background: #3300ff;
+}
+.kleiberit {
+	.swiper-slide {
+		padding: 0 20px;
+		@media (max-width: 767.98px) {
+			margin-top: 20px;
+			&:first-of-type {
+				margin-top: 0;
+			}
+		}
+	}
+}
+
+.kleiberit .astra-bot__item {
+	position: relative;
+	@media (max-width: 991.98px) {
+		height: 400px;
+	}
+}
+
+.kleiberit .astra-bot__img {
+	position: static;
+}
+
+.kleiberit .swiper-slide {
+	@include adaptiv-value-2("max-width", 1170, 700, 1920, 768);
+	max-width: 1170px;
+
+	@media (max-width: 767.98px) {
+		width: 100%;
+		max-width: 100%;
+	}
+}
+.kleiberit .swiper-slide.s-3 {
+	@include adaptiv-value-2("max-width", 972, 600, 1920, 768);
+	max-width: 972px;
+	@media (max-width: 767.98px) {
+		width: 100%;
+		max-width: 100%;
+	}
+}
+
+.kleiberit .astra-bot__item-1 .astra-bot__text {
+	@include adaptiv-value-2("margin-top", 75, 25, 1920, 768);
+	@include adaptiv-value-2("max-width", 490, 350, 1920, 1366);
+	max-width: 490px;
+	margin-top: 75px;
+	position: relative;
+	@media (max-width: 1365.98px) {
+		max-width: 350px;
+	}
+	@media (max-width: 991.98px) {
+		max-width: 450px;
+	}
+	@media (min-width: 768px) and (max-width: 1024.98px) {
+		position: absolute;
+	}
+}
+@media (max-width: 767.98px) {
+	.kleiberit .astra-bot__item .astra-bot__text {
+		margin: 0;
+		padding: 40px 25px;
+		max-width: 100%;
+	}
+}
+
+//item-1**********************************************************************************
+.kleiberit .astra-bot__item-1 {
+	@media (max-width: 767.98px) {
+		position: relative;
+		height: auto;
+	}
+
+	align-items: flex-start;
+
+	& .astra-bot__img-mobile-text {
+		@media (max-width: 767.98px) {
+			text-align: left;
+			margin-top: -110px;
+		}
+	}
+
+	& .kleiberit-t-1,
+	& .kleiberit-t-2 {
+		position: absolute;
+		bottom: -15px;
+	}
+	& .astra-bot__img {
+		@media (max-width: 767.98px) {
+			position: relative;
+			width: 100%;
+			height: 100%;
+		}
+	}
+	& .kleiberit-t-2 {
+		@include adaptiv-value-2("height", 500, 200, 1920, 768);
+		left: 0;
+		height: 500px;
+		@media (max-width: 991.98px) {
+			height: 300px;
+		}
+		@media (max-width: 767.98px) {
+			height: auto;
+			bottom: 0;
+			position: relative;
+			max-width: 100%;
+		}
+	}
+	& .kleiberit-t-1 {
+		@include adaptiv-value-2("height", 600, 200, 1920, 768);
+		right: -5px;
+		height: 600px;
+		@media (max-width: 991.98px) {
+			height: 300px;
+		}
+		@media (max-width: 767.98px) {
+			position: relative;
+			height: auto;
+			display: flex;
+			justify-content: flex-start;
+			left: -30px;
+			margin-top: -110px;
+			max-width: 100%;
+		}
+	}
+}
+
+//item-2**********************************************************************************
+
+.kleiberit .astra-bot__item-2 {
+	align-items: flex-start;
+	@media (max-width: 991.98px) {
+		flex-direction: column;
+	}
+	@media (max-width: 767.98px) {
+		height: auto;
+	}
+	& .astra-bot__text {
+		@include adaptiv-value-2("margin-top", 75, 25, 1920, 768);
+		@include adaptiv-value-2("max-width", 970, 730, 1920, 1366);
+		max-width: 970px;
+		margin-top: 75px;
+		padding-top: 0;
+		position: relative;
+		@media (max-width: 1365.98px) {
+			max-width: 730px;
+		}
+	}
+	.astra-bot__img {
+		display: flex;
+		width: 100%;
+		justify-content: space-between;
+		@media (max-width: 1365.98px) {
+			justify-content: center;
+		}
+	}
+
+	& .kleiberit-t-3,
+	& .kleiberit-t-4,
+	& .kleiberit-t-4-2 {
+		@include adaptiv-value-2("height", 391, 250, 1920, 768);
+		@include adaptiv-value-2("bottom", -50, -20, 1920, 768);
+		position: relative;
+		bottom: -50px;
+
+		height: 391px;
+		height: auto;
+	}
+	& .kleiberit-t-3 {
+		left: -15px;
+		@media (max-width: 767.98px) {
+			max-width: 100%;
+			left: 0;
+			bottom: -10px;
+			height: auto;
+			left: -15px;
+		}
+	}
+	& .kleiberit-t-4 {
+		left: -65px;
+		@media (max-width: 767.98px) {
+			display: none;
+		}
+	}
+	& .kleiberit-t-4-2 {
+		right: 110px;
+		@media (max-width: 767.98px) {
+			display: none;
+		}
+	}
+}
+
+//item-3,4**********************************************************************************
+
+.kleiberit .astra-bot__item-3 {
+	align-items: center;
+	display: flex;
+	@media (max-width: 767.98px) {
+		height: auto;
+	}
+	& .astra-bot__text {
+		@include adaptiv-value-2("max-width", 404, 290, 1920, 1366);
+		@include adaptiv-value-2("padding-left", 66, 30, 1920, 768);
+		max-width: 404px;
+		padding-left: 66px;
+		@media (max-width: 1365.98px) {
+			max-width: 290px;
+		}
+	}
+
+	.astra-bot__img {
+		position: relative;
+		height: 100%;
+		width: 100%;
+		@media (max-width: 767.98px) {
+			display: flex;
+			justify-content: center;
+			left: 0;
+		}
+	}
+
+	& .kleiberit-t3-2,
+	& .kleiberit-t3-3,
+	& .kleiberit-t3-1 {
+		position: absolute;
+	}
+	& .kleiberit-t3-1 {
+		@include adaptiv-value-2("height", 593, 250, 1920, 768);
+		@include adaptiv-value-2("left", -40, 0, 1920, 992);
+		@include adaptiv-value-2("top", 20, 5, 1920, 992);
+
+		top: 20px;
+		left: -40px;
+		height: 593px;
+		@media (max-width: 991.98px) {
+			height: 350px;
+			top: 20px;
+			left: 10px;
+		}
+		@media (max-width: 767.98px) {
+			position: relative;
+			max-width: 100%;
+			left: -15px;
+			height: auto;
+		}
+	}
+	& .kleiberit-t3-2 {
+		right: 0;
+		top: -10px;
+	}
+	& .kleiberit-t3-3 {
+		right: -15px;
+		bottom: 0;
+	}
+	& .kleiberit-t3-2,
+	& .kleiberit-t3-3 {
+		@include adaptiv-value-2("height", 330, 170, 1920, 992);
+		height: 330px;
+		@media (max-width: 991.98px) {
+			display: none;
+		}
+	}
+}
+
+//item-5**********************************************************************************
+
+.kleiberit .astra-bot__item-5 {
+	align-items: flex-start;
+	@media (max-width: 991.98px) {
+		flex-direction: column;
+	}
+	@media (max-width: 767.98px) {
+		height: auto;
+	}
+	& .astra-bot__text {
+		@include adaptiv-value-2("max-width", 970, 730, 1920, 1366);
+		@include adaptiv-value-2("padding-left", 85, 50, 1920, 768);
+		max-width: 970px;
+		margin-top: -30px;
+		padding-top: 0;
+		position: relative;
+		padding-left: 85px;
+		@media (max-width: 1365.98px) {
+			max-width: 730px;
+		}
+		@media (max-width: 991.98px) {
+			padding-right: 40px;
+			margin-top: -10px;
+		}
+		@media (max-width: 767.98px) {
+			padding-top: 0;
+		}
+	}
+	.astra-bot__img {
+		display: flex;
+		width: 100%;
+		justify-content: space-between;
+		@media (max-width: 991.98px) {
+			flex: 0 0 auto;
+		}
+		@media (max-width: 767.98px) {
+			justify-content: center;
+		}
+	}
+
+	& .kleiberit-t5-1,
+	& .kleiberit-t5-2,
+	& .kleiberit-t5-3 {
+		@include adaptiv-value-2("height", 391, 230, 1920, 768);
+		@include adaptiv-value-2("bottom", -50, -20, 1920, 768);
+
+		position: relative;
+		top: 0;
+		height: 391px;
+		@media (max-width: 991.98px) {
+			height: 260px;
+		}
+	}
+	& .kleiberit-t5-1 {
+		@media (max-width: 767.98px) {
+			height: auto;
+			left: -15px;
+		}
+	}
+	& .kleiberit-t5-2 {
+		left: -30px;
+		@media (max-width: 767.98px) {
+			display: none;
+		}
+	}
+	& .kleiberit-t5-3 {
+		right: 65px;
+		@media (max-width: 767.98px) {
+			display: none;
+		}
+	}
+}
+
+//item-5**********************************************************************************
+.kleiberit .astra-bot__item-6 {
+	align-items: flex-start;
+	@media (max-width: 400.98px) {
+		height: auto;
+	}
+	& .astra-bot__img {
+		@media (max-width: 400.98px) {
+			width: 100%;
+		}
+	}
+	& .astra-bot__text {
+		@include adaptiv-value-2("max-width", 490, 370, 1920, 1366);
+		@include adaptiv-value-2("margin-top", 75, 25, 1920, 768);
+		@include adaptiv-value-2("padding-left", 75, 50, 1920, 768);
+		max-width: 490px;
+		margin-top: 75px;
+		padding-left: 75px;
+		@media (max-width: 1365.98px) {
+			max-width: 370px;
+		}
+	}
+
+	& .kleiberit-t6 {
+		@include adaptiv-value-2("height", 614, 240, 1920, 992);
+		@include adaptiv-value-2("left", 40, 110, 1920, 992);
+		position: absolute;
+		bottom: 0;
+		left: 40px;
+		height: 614px;
+
+		@media (max-width: 991.98px) {
+			height: 320px;
+			left: 70px;
+		}
+		@media (max-width: 767.98px) {
+			left: 0;
+			height: 280px;
+		}
+		@media (max-width: 767.98px) {
+			left: -90px;
+			height: 280px;
+		}
+		@media (max-width: 400.98px) {
+			height: auto;
+			left: 0;
+			position: relative;
+			width: 100%;
+			top: 10px;
+		}
+	}
+}

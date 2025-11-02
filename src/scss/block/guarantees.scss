@@ -1,0 +1,200 @@
+.guarantees {
+	@extend %marginBlock;
+
+	&__body {
+		@extend %marginFromTitle;
+	}
+
+	&__items {
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr;
+		grid-template-rows: 1fr 1fr;
+		@extend %gap;
+	}
+
+	&__item {
+		border: 1px solid #dddddd;
+		border-radius: 10px;
+		display: flex;
+	}
+
+	&__item-container {
+		padding: 40px 15px 40px 110px;
+		@media (min-width: 1366px) and (max-width: 1920.98px) {
+			padding-left: calc(83px + (110 - 83) * ((100vw - 1366px) / (1920 - 1366)));
+			padding-top: calc(28px + (40 - 28) * ((100vw - 1366px) / (1920 - 1366)));
+			padding-bottom: calc(30px + (40 - 30) * ((100vw - 1366px) / (1920 - 1366)));
+		}
+		@media (min-width: 992px) and (max-width: 1365.98px) {
+			padding-left: calc(65px + (83 - 65) * ((100vw - 992px) / (1365 - 992)));
+			padding-top: calc(20px + (30 - 20) * ((100vw - 992px) / (1365 - 992)));
+			padding-bottom: calc(20px + (30 - 20) * ((100vw - 992px) / (1365 - 992)));
+			padding-right: 10px;
+		}
+		@media (max-width: 1365.98px) {
+			padding: 30px 20px 30px 83px;
+		}
+	}
+
+	&__sub-title {
+		position: relative;
+		/* 	height: 40px; */
+		@media (max-width: 1200px) {
+			height: 29px;
+		}
+	}
+
+	&__list {
+		& li {
+			margin-top: 22px;
+			display: flex;
+			align-items: center;
+			@media (max-width: 1350px) {
+				height: 33px;
+				margin-top: 10px;
+			}
+			@media (min-width: 1366px) and (max-width: 1920.98px) {
+				margin-top: calc(14px + (22 - 14) * ((100vw - 1366px) / (1920 - 1366)));
+			}
+			& img {
+				margin-right: 10px;
+				width: 25px;
+				@media (min-width: 1366px) and (max-width: 1920.98px) {
+					width: calc(17px + (25 - 17) * ((100vw - 1366px) / (1920 - 1366)));
+				}
+				@media (max-width: 1365.98px) {
+					width: 17px;
+				}
+			}
+			&:first-of-type {
+				margin-top: 40px;
+				@media (min-width: 1366px) and (max-width: 1920.98px) {
+					margin-top: calc(29px + (40 - 29) * ((100vw - 1366px) / (1920 - 1366)));
+				}
+				@media (max-width: 1365.98px) {
+					margin-top: 29px;
+				}
+				@media (max-width: 1200.98px) {
+					margin-top: 15px;
+				}
+			}
+		}
+	}
+}
+
+.guarantees__sub-title {
+	position: relative;
+}
+.guarantees__sub-title-icon {
+	position: absolute;
+	left: -70px;
+	top: -5px;
+	width: 45px;
+	height: 37px;
+}
+
+.guarantees__title-img3 .guarantees__sub-title-icon {
+	left: -63px;
+}
+
+@media (max-width: 1770.98px) {
+	.guarantees__items {
+		display: grid;
+	}
+
+	.guarantees__title-img3 {
+		&::before {
+			left: -95px;
+		}
+	}
+}
+
+@media (max-width: 1599.98px) {
+	.guarantees__sub-title-icon {
+		left: -55px;
+		top: -7px;
+	}
+
+	.guarantees__item-container img {
+		transform: scale(0.8);
+	}
+}
+
+@media (max-width: 1099.98px) {
+	.guarantees__items {
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: 1fr 1fr 1fr;
+	}
+}
+@media (max-width: 991.98px) {
+	.guarantees__items {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: 1fr 1fr 1fr;
+		gap: 20px;
+	}
+
+	.guarantees__item {
+		position: relative;
+	}
+
+	.guarantees__item-container {
+		padding: 20px 20px 20px 80px;
+	}
+	.guarantees__sub-title .guarantees__sub-title-icon {
+		left: -55px;
+	}
+}
+@media (max-width: 906.98px) {
+	.guarantees__row {
+		display: block;
+	}
+}
+@media (max-width: 767.98px) {
+	.guarantees__body {
+		margin-top: $margin30px;
+	}
+
+	.guarantees__item-container {
+		padding: 20px 20px 20px 60px;
+	}
+	.guarantees__sub-title .guarantees__sub-title-icon {
+		left: -50px;
+	}
+}
+
+@media (max-width: 599.98px) {
+	.guarantees__items {
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-rows: 1fr 1fr 1fr;
+		gap: 20px;
+	}
+	.guarantees__item-container {
+		padding: 20px 20px 20px 90px;
+	}
+	.guarantees__sub-title .guarantees__sub-title-icon {
+		left: -60px;
+	}
+	.guarantees__list li {
+		height: auto;
+	}
+	.guarantees__row {
+		display: inline;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.guarantees__list li {
+		margin-top: 20px;
+		max-width: auto;
+
+		&:first-of-type {
+			margin-top: 30px;
+		}
+	}
+
+	.guarantees__items {
+		grid-template-rows: 1fr 1fr 1fr;
+	}
+}

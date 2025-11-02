@@ -1,0 +1,163 @@
+.medical-product {
+	@extend %marginBlock-80px;
+	&__item {
+		background: #f3f3f3;
+		border-radius: 10px;
+		@extend %marginFromTitle;
+	}
+
+	&__item-container {
+		display: flex;
+	}
+
+	&__item-content {
+		@include adaptiv-value-2("padding-top", 60, 35, 1920, 1366);
+		@include adaptiv-value-2("padding-bottom", 70, 45, 1920, 1366);
+		@include adaptiv-value-2("padding-left", 50, 30, 1920, 1366);
+		//1365
+		@include adaptiv-value-2("padding-bottom", 45, 30, 1365, 992);
+		@include adaptiv-value-2("padding-top", 35, 25, 1365, 992);
+		@include adaptiv-value-2("padding-top", 35, 25, 1920, 1366);
+
+		//991
+		@include adaptiv-value-2("padding-bottom", 45, 30, 991, 375);
+		@include adaptiv-value-2("padding-top", 35, 25, 991, 375);
+		@include adaptiv-value-2("padding-top", 35, 25, 991, 375);
+		flex: 0 1 70%;
+		padding: 60px 0 70px 50px;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+	}
+
+	&__text {
+		@include adaptiv-value-2("max-width", 814, 633, 1920, 1366);
+
+		max-width: 814px;
+		& p {
+			@include adaptiv-value-2("font-size", 18, 14, 1920, 1366);
+			@include adaptiv-value-2("font-size", 14, 12, 1365, 992);
+			font-size: 18px;
+			@media (max-width: 1199.98px) {
+				margin-top: 20px;
+			}
+			@media (max-width: 991.98px) {
+				font-size: 14px;
+				margin-top: 20px;
+			}
+		}
+	}
+
+	&__link {
+		@include adaptiv-value-2("padding-top", 20, 15, 1920, 992);
+		@include adaptiv-value-2("padding-bottom", 20, 15, 1920, 992);
+		@include adaptiv-value-2("padding-left", 30, 15, 1920, 992);
+		@include adaptiv-value-2("padding-right", 30, 15, 1920, 992);
+		@include adaptiv-value-2("margin-right", 20, 10, 1920, 375);
+		border: 1px solid #343745;
+		border-radius: 5px;
+		padding: 20px 30px;
+		font-weight: 600;
+		margin-right: 20px;
+		margin-top: 20px;
+		@media (max-width: 991.98px) {
+			padding: 14px 18px;
+		}
+		@media (max-width: 575.98px) {
+			margin-top: 10px;
+		}
+		@media (max-width: 374.98) {
+			margin-right: 10px;
+		}
+		&:last-of-type {
+			margin-right: 0;
+		}
+	}
+
+	&__item-img {
+		flex: 0 1 30%;
+		display: flex;
+		justify-content: flex-end;
+		justify-items: center;
+	}
+}
+.medical-product__sub-title.sub-title {
+	font-size: 20px;
+	@media (max-width: 767.98px) {
+		font-size: 18px;
+	}
+}
+.medical-product__item-content {
+	@media (max-width: 1100.98px) {
+		padding-left: 20px;
+	}
+}
+.medical-product__item-img-container {
+	& img {
+		@include adaptiv-value-2("width", 400, 280, 1920, 1366);
+		@include adaptiv-value-2("width", 280, 240, 1366, 992);
+
+		width: 400px;
+		@media (max-width: 767.98px) {
+			width: 336px;
+		}
+	}
+}
+.medical-product__links {
+	cursor: default;
+	display: flex;
+	flex-wrap: wrap;
+	@media (max-width: 1199.98px) {
+		margin-top: 20px;
+	}
+	@media (max-width: 991.98px) {
+		margin-top: 20px;
+	}
+}
+
+@media (max-width: 1099.98px) {
+	.medical-product__link {
+		padding: 15px;
+	}
+}
+
+@media (max-width: 991.98px) {
+	.medical-product {
+		margin-top: 100px;
+	}
+	.medical-product__item {
+		margin-top: 20px;
+		&:first-of-type {
+			margin-top: 30px;
+		}
+	}
+}
+
+@media (max-width: 767.98px) {
+	.medical-product__item-content {
+		padding: 0;
+	}
+	.medical-product__text p {
+		font-size: 14px;
+	}
+	.medical-product__text {
+		margin-top: 20px;
+	}
+	.medical-product__link {
+		font-size: 12px;
+	}
+	.medical-product__item-container {
+		padding: 40px 20px;
+	}
+	.medical-product__item-container {
+		display: flex;
+		flex-direction: column;
+	}
+	.medical-product__item-container {
+		padding: 40px 30px 0 30px;
+	}
+	.medical-product__item-img {
+		justify-content: center;
+		margin-top: 40px;
+	}
+}

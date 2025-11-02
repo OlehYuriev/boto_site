@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>web-development</title>
+</head>
+
+<body>
+	<div class="wraper web-development type-project">
+
+		@@include('block/_header.html')
+		@@include('block/_modal-form.html')
+		@@include('block/_modal-header.html')
+
+		<main class="main medical">
+
+
+			<div class="block">
+
+				<div class="scrol-sit-bar">
+					<div class="scrol__bar">@@include('block/type project/_site-bar-typeProject.html')</div>
+					<div class="scrol__blocks">
+						@@include('block/type project/webDevelopment/_webDevelopment-application.html')
+						@@include('block/type project/webDevelopment/_great-projects.html')
+						@@include('block/expertise/_other-projects.html',{
+						"title1": '<span class="anim-title" data-lng-other-see-also1="">Дивіться </span>',
+						"title2": '<span class="anim-title" data-lng-other-see-also2="">також</span>',
+						"title3": '',
+						"title4": '',
+						"title5": '',
+						"title6": '',
+						"title7": '',
+						})
+						@@include('block/_block-form.html')
+					</div>
+				</div>
+
+
+			</div>
+
+		</main>
+
+		@@include('block/_footer.html')
+
+	</div>
+
+
+	<script src="js/script.min.js"></script>
+</body>
+
+</html>

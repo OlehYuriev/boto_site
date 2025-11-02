@@ -1,0 +1,227 @@
+html,
+body {
+	height: 100%;
+	font-size: 16px;
+}
+
+body {
+	overflow-x: hidden;
+	font-family: "Gilroy";
+	font-style: normal;
+	font-weight: 500;
+	font-size: 18px;
+	line-height: 140%;
+	color: #343745;
+}
+
+.wraper {
+	min-height: 100%;
+	background: #fff;
+	display: flex;
+	flex-direction: column;
+}
+
+.main {
+	flex: 1 1 auto;
+}
+
+.container {
+	max-width: 1920px;
+	margin: 0 auto;
+	padding: 0 75px;
+	position: relative;
+
+	@media (max-width: 1599.98px) {
+		padding: 0 50px;
+	}
+}
+
+.statick-container {
+	.container {
+		position: static;
+	}
+}
+.block {
+	max-width: 1920px;
+	margin: 0 auto;
+	padding: 0 75px;
+	margin-top: 200px;
+
+	@extend %marginBlock;
+
+	@media (max-width: 1599.98px) {
+		padding: 0 50px;
+	}
+	@media (max-width: 374.98px) {
+		margin-top: 98px;
+	}
+}
+.body-content {
+	@extend %marginFromTitle;
+}
+
+.margin-top80 {
+	@extend %marginBlock-80px;
+}
+
+.margin-main100 .block,
+.servicess-pages .block,
+.mobile-app .block,
+.e-comirce .block,
+.crm-page .block,
+.fintech .block,
+.all-directions .block,
+.insurance-company .block,
+.career-page .block,
+.about-company-clients .block,
+.about-company-page .block,
+.about-company-reviews .block,
+.medical .block,
+.chat-bot .block,
+.portfolio .block {
+	@extend %marginBlock-100px;
+}
+
+.scrol-sit-bar {
+	display: grid;
+	grid-template-columns: 14.7% calc(100% - (14.7% + 2.25%));
+	column-gap: 2.25%;
+}
+
+._lock {
+	overflow: hidden;
+}
+
+@media (max-width: 1200.98px) {
+	.scrol-sit-bar {
+		display: grid;
+		grid-template-columns: 170px calc(100% - 190px);
+		column-gap: 20px;
+	}
+}
+
+.main .container {
+	overflow: hidden;
+}
+
+.title {
+	@include montserrat(900, 50px, 120%);
+
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(36px + (50 - 36) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+
+	@media (max-width: 1365.98px) {
+		font-size: calc(24px + (36 - 24) * ((100vw - 375px) / (1366 - 375)));
+	}
+}
+
+.sub-title {
+	@include font(bold, 100%, 20px, #343745);
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(14px + (20 - 14) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (max-width: 1365.98px) {
+		font-size: calc(18px + (14 - 18) * ((100vw - 375px) / (1365 - 375)));
+	}
+}
+
+.text {
+	font-family: "Gilroy";
+	font-style: normal;
+	font-weight: 500;
+	font-size: 16px;
+	line-height: 140%;
+	color: #343745;
+	transition: all 0.2s;
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(12px + (16 - 12) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (max-width: 1365.98px) {
+		font-size: 12px;
+	}
+	@media (max-width: 991.98px) {
+		font-size: 14px;
+	}
+}
+
+.sparow-link {
+	fill: #275efe;
+}
+
+.link {
+	@include font(600, 100%, 18px, #343745);
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(13px + (18 - 13) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (max-width: 1365.98px) {
+		font-size: 13px;
+	}
+	transition: all 0.4s;
+	@media (any-hover: hover) {
+		&:hover {
+			color: #275efe;
+			transition: all 0.4s;
+		}
+	}
+}
+.heart {
+	color: red;
+}
+.scrol__blocks {
+	display: flex;
+	flex-direction: column;
+}
+
+._copy-background {
+	background: #f3f3f3;
+	border: 1px solid #f3f3f3 !important;
+	transition: all 0.4s;
+}
+
+.copy {
+	cursor: pointer;
+}
+
+textarea:focus::placeholder,
+input:focus::placeholder {
+	color: transparent;
+}
+
+@media (max-width: 991.98px) {
+	.scrol__bar {
+		display: none;
+	}
+	.scrol__blocks {
+		max-width: 100%;
+	}
+	.scrol-sit-bar {
+		display: flex;
+	}
+	.astra-container-form .container {
+		padding: 0;
+	}
+
+	.block {
+		padding: 0 20px;
+	}
+	.loyalty .block,
+	.servicess-pages .block,
+	.fintech .block,
+	.insurance-company .block,
+	.about-company-page .block,
+	.about-company-clients .block,
+	.about-company-reviews .block,
+	.career-page .block,
+	.medical .block,
+	.index .block {
+		padding: 0;
+	}
+
+	.block-mobile {
+		padding: 0 20px;
+	}
+	.container {
+		padding: 0 20px;
+	}
+}

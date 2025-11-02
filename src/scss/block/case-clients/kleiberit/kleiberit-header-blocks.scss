@@ -1,0 +1,168 @@
+.kleiberit .astra-sub-header__result-container {
+	@include adaptiv-value-2("left", 130, 20, 1365, 375);
+}
+
+.case-clients__modal {
+	@include adaptiv-value-2("height", 49, 32, 1920, 992);
+	@include adaptiv-value-2("width", 275, 200, 1920, 992);
+	@include adaptiv-value-2("margin-top", 60, 40, 1920, 768);
+	width: 275px;
+	height: 49px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: pointer;
+	border: 1px solid #ffffff;
+	box-sizing: border-box;
+	border-radius: 5px;
+	color: #fff;
+	transition: all 0.4s;
+	margin-top: 60px;
+	@media (max-width: 767.98px) {
+		border: 1px solid $black;
+		width: 100%;
+		height: 49px;
+		margin-top: 20px;
+	}
+	@media (any-hover: hover) {
+		&:hover {
+			background: $black;
+			transition: all 0.4s;
+		}
+	}
+	& .icon-sparow-right1 {
+		@include adaptiv-value-2("font-size", 16, 12, 1920, 992);
+		@include adaptiv-value-2("left", 20, 10, 1920, 992);
+		position: relative;
+		left: 20px;
+		top: 2px;
+		@media (max-width: 767.98px) {
+			font-size: 16px;
+			left: 20px;
+			color: $black;
+		}
+	}
+	& .case-clients__modal-text {
+		@include adaptiv-value-2("font-size", 16, 12, 1920, 992);
+		color: #fff;
+		font-weight: 600;
+		line-height: 1.1875px;
+		@media (max-width: 767.98px) {
+			font-size: 16px;
+			color: $black;
+		}
+	}
+	@media (max-width: 991.98px) {
+		height: 36px;
+	}
+}
+/**********************************************************************************************************
+************************************************ kleiberit astra-about************************************/
+
+.kleiberit .astra-about__content-border {
+	background: #3300ff;
+}
+
+.kleiberit .astra-about__body {
+	background: url(../img/kleiberit/about-kleiberit.png) center / cover no-repeat;
+	@media (max-width: 767.98px) {
+		height: 548px;
+	}
+}
+.kleiberit .astra-about__content {
+	background: rgba(0, 0, 0, 0.7);
+	@media (max-width: 767.98px) {
+		height: 362px;
+	}
+}
+.kleiberit .astra-about__logo .case-icon::before {
+	@media (max-width: 575.98px) {
+		font-size: 47px;
+	}
+
+	@media (max-width: 370.98px) {
+		font-size: 37px;
+	}
+}
+.kleiberit .astra-about__text p {
+	@media (max-width: 370.98px) {
+		font-size: 13px;
+	}
+}
+
+/**********************************************************************************************************
+************************************************ kleiberit astra-task************************************/
+
+.kleiberit .astra-task__lists li::before {
+	background: #3300ff;
+}
+
+.astra-task__footer-text .important {
+	font-weight: bold;
+}
+/**********************************************************************************************************
+************************************************ kleiberit astra-task-solution************************************/
+.kleiberit .astra-task-solution__body {
+	background: #3300ff;
+}
+
+.kleiberit .astra-task-solution__text {
+	@include adaptiv-value-2("max-width", 390, 220, 1920, 992);
+	max-width: 390px;
+	@media (max-width: 991.98px) {
+		max-width: 250px;
+	}
+	@media (max-width: 737.98px) {
+		max-width: 276px;
+	}
+}
+.kleiberit .kleibet-solution__left,
+.kleiberit .kleibet-solution__right {
+	@include adaptiv-value-2("height", 300, 180, 1920, 992);
+	height: 300px;
+	position: absolute;
+	bottom: -10px;
+	width: auto;
+	@media (max-width: 991.98px) {
+		height: 180px;
+	}
+	@media (max-width: 767.98px) {
+		position: relative;
+		height: auto;
+		max-width: 100%;
+	}
+}
+.kleiberit .kleibet-solution__left {
+	@include adaptiv-value-2("right", 340, 220, 1920, 992);
+	right: 340px;
+	@media (max-width: 991.98px) {
+		right: 220px;
+	}
+	@media (max-width: 767.98px) {
+		display: flex;
+		right: 5px;
+		order: 1;
+	}
+	@media (max-width: 419.98px) {
+		right: 0;
+	}
+}
+.kleiberit .kleibet-solution__right {
+	@media (max-width: 767.98px) {
+		@include adaptiv-value-2("right", 70, 40, 767, 420);
+		right: 70px;
+	}
+	@media (max-width: 419.98px) {
+		right: 0;
+	}
+}
+.kleiberit .astra-task-solution__img {
+	@media (max-width: 767.98px) {
+		display: flex;
+		justify-content: space-between;
+	}
+	@media (max-width: 767.98px) {
+		display: flex;
+		justify-content: space-between;
+	}
+}

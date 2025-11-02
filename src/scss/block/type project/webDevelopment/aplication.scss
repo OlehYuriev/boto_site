@@ -1,0 +1,76 @@
+.web-development .medical-development__img img {
+	min-height: 150px;
+
+	@media (max-width: 575.98px) {
+		object-fit: cover;
+		object-position: 90%;
+	}
+}
+
+.web-development .medical-development__text {
+	@include adaptiv-value-2("max-width", 380, 276, 1920, 375);
+	max-width: 380px;
+}
+
+/****************************************************************************************************************************************
+****************************************web dev medical-portal*********************************************************************************/
+.web-development .medical-portal {
+	margin-top: 40px;
+	@media (max-width: 991.98px) {
+		margin-top: 100px;
+	}
+}
+.web-development .medical-portal__img-title,
+.web-development .medical-portal__img-text {
+	color: $black;
+}
+.web-development .medical-portal__img-text {
+	@include adaptiv-value-2("max-width", 596, 480, 1920, 1366);
+	@include adaptiv-value-2("max-width", 480, 296, 1365, 375);
+	max-width: 596px;
+}
+.web-development .medical-portal__img-content {
+	@media (max-width: 1250.98px) {
+		top: 40%;
+	}
+
+	@media (max-width: 991.98px) {
+		top: 80px;
+		left: 160px;
+		left: calc(50px + (160 - 50) * ((100vw - 575px) / (991 - 575)));
+	}
+	@media (max-width: 575.98px) {
+		padding-right: 0;
+		left: auto;
+		top: 130px;
+	}
+}
+.web-development .medical-portal__img img {
+	@media (max-width: 767.98px) {
+		height: 350px;
+		object-fit: cover;
+	}
+}
+.medical-portal-mobile__content {
+	@media (max-width: 575.98px) {
+		display: flex;
+		justify-content: center;
+	}
+}
+.web-development .medical-portal-mobile-container img {
+	@media (max-width: 575.98px) {
+		height: auto;
+	}
+}
+
+/*******************************************************************************************************************
+****************************************web dev medical-product****************************************************/
+.web-development .medical-product {
+	margin-top: 0;
+}
+
+@media (max-width: 1199.98px) {
+	.web-development .medical-product__links {
+		margin-top: 20px;
+	}
+}

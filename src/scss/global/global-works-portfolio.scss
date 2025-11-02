@@ -1,0 +1,209 @@
+//сетка-работ
+.Viessmann {
+	grid-area: viessmann;
+	background: url(../img/viessmann.png) center / cover no-repeat;
+}
+.KLEIBERIT {
+	grid-area: KLEIBERIT;
+	background: url(../img/kleiberit.png) center / cover no-repeat;
+}
+.w8Shipping {
+	grid-area: w8Shipping;
+	background: url(../img/W8.png) center / cover no-repeat;
+}
+.Freedom {
+	grid-area: Freedom;
+	background: url(../img/freeedom-finance.png) center / cover no-repeat;
+}
+
+.info-works {
+	grid-area: info-works;
+	border: 1px solid #dddddd;
+	border-radius: 10px;
+}
+.tbt-broker {
+	grid-area: tbt-broker;
+	background: url(../img/tbt-broker.png) center / cover no-repeat;
+}
+
+.our-works__info .info__item.astra {
+	background: url(../img/portfolio-astra.png) center / cover no-repeat;
+}
+
+.our-works__info .info__item.pod {
+	background: url(../img/portfolio-pod.png) center / cover no-repeat;
+}
+.our-works__info .info__item.portfolio-jewerly {
+	background: url(../img/portfolio-jewelry.png) center / cover no-repeat;
+
+	.info__title,
+	.info__text {
+		color: $black;
+	}
+	@media (max-width: 575.98px) {
+		background: url(../img/portfolio-jewelry.png) right / cover no-repeat;
+	}
+	@media (max-width: 370.98px) {
+		background: url(../img/portfolio-jewelry.png) left / cover no-repeat;
+	}
+	.info__logo .info__logo-icon {
+		@include adaptiv-value-2("font-size", 70, 25, 1920, 375);
+		font-size: 70px;
+	}
+}
+
+.info__item a {
+	display: block;
+	height: 100%;
+	width: 100%;
+}
+
+.info-works a {
+	display: inline;
+}
+
+.our-works__info .info__item.portfolio-rmnv {
+	background: url(../img/portfolio-rmnv.png) center / cover no-repeat;
+	width: 100%;
+
+	.info__text span {
+		display: block;
+	}
+}
+
+//portfolio grid
+
+.p-1 {
+	grid-area: p-1;
+}
+.p-2 {
+	grid-area: p-2;
+}
+.p-3 {
+	grid-area: p-3;
+}
+.p-4 {
+	grid-area: p-4;
+}
+.p-5 {
+	grid-area: p-5;
+}
+.p-6 {
+	grid-area: p-6;
+}
+
+.p-7 {
+	grid-area: p-7;
+}
+.p-8 {
+	grid-area: p-8;
+}
+.p-9 {
+	grid-area: p-9;
+}
+.p-10 {
+	grid-area: p-10;
+}
+.p-11 {
+	grid-area: p-11;
+}
+.p-12 {
+	grid-area: p-12;
+}
+
+@media (any-hover: hover) {
+	.info__item.tbt-broker :hover .info__title,
+	.info__item.tbt-broker :hover .info__text,
+	.info__item.Freedom:hover .info__title,
+	.info__item.Freedom:hover .info__text,
+	.info__item.portfolio-jewerly:hover .info__title,
+	.info__item.portfolio-jewerly:hover .info__text {
+		color: #fff;
+		transition: all 0.4s;
+	}
+}
+
+.info__clients-bot {
+	background: #343745;
+	position: relative;
+	z-index: 1;
+	width: 100%;
+	height: 100%;
+	border-radius: 10px;
+	opacity: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: all 0.6s;
+}
+.clients-bot {
+	&__text {
+		position: absolute;
+		top: 40px;
+		right: 40px;
+		& p {
+			@include font(500, 100%, 16px, #fff);
+		}
+	}
+
+	&__img {
+		@include adaptiv-value-2("height", 60, 40, 1920, 992);
+		@include adaptiv-value-2("font-size", 60, 40, 1920, 992);
+		height: 60px;
+		color: #fff;
+		font-size: 60px;
+	}
+}
+
+@media (max-width: 1099.98px) {
+	.info__clients-bot {
+		display: none;
+	}
+}
+
+.rmnv .our-works .info__items,
+.jewelry .our-works .info__items,
+.the-pod .our-works .info__items,
+.kleiberit .our-works .info__items,
+.astra-dent .our-works .info__items {
+	@extend %gap;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr 1fr;
+	grid-template-rows: 413px;
+	grid-template-areas: "p-1 p-2   p-3   p-4 ";
+
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		grid-template-rows: repeat(1, calc(296px + (413 - 296) * ((100vw - 1366px) / (1920 - 1366))));
+	}
+	@media (min-width: 1200px) and (max-width: 1365.98px) {
+		grid-template-rows: repeat(1, calc(255px + (296 - 255) * ((100vw - 1200px) / (1365 - 1200))));
+	}
+	@media (min-width: 992px) and (max-width: 1199.98px) {
+		grid-template-rows: repeat(1, calc(281px + (350 - 281) * ((100vw - 992px) / (1199 - 992))));
+		grid-template-columns: 1fr 1fr 1fr;
+		grid-template-areas: " p-1 p-2  p-3";
+	}
+
+	@media (min-width: 768px) and (max-width: 991.98px) {
+		grid-template-rows: repeat(1, calc(220px + (292 - 220) * ((100vw - 768px) / (991 - 768))));
+		grid-template-columns: 1fr 1fr 1fr;
+		grid-template-areas: " p-1 p-2   p-3   ";
+	}
+}
+
+@media (max-width: 767.98px) {
+	.rmnv .our-works .info__items,
+	.jewelry .our-works .info__items,
+	.the-pod .our-works .info__items,
+	.kleiberit .our-works .info__items,
+	.astra-dent .our-works .info__items {
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-rows: 336px 336px 336px;
+		gap: 20px;
+		grid-template-areas:
+			"p-1 "
+			"p-2"
+			" p-3";
+	}
+}

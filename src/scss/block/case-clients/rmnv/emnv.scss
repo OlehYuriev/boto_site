@@ -1,0 +1,329 @@
+/*rmnv header-block******************************************/
+.rmnv {
+	.astra-sub-header__link-container {
+		display: flex;
+		align-items: center;
+	}
+	.astra-sub-header__link-span:first-of-type {
+		margin-left: 0;
+	}
+	.sub-header__conteiner-link-span {
+		@include adaptiv-value-2("margin-left", 30, 15, 1920, 1366);
+		margin-left: 30px;
+
+		@media (max-width: 1365.98px) {
+			margin-left: 15px;
+		}
+		& span {
+			white-space: nowrap;
+			display: inline-flex;
+			align-items: center;
+			height: 20px;
+		}
+	}
+	.astra-sub-header__result-container {
+		@include adaptiv-value-2("margin-top", -132, -90, 1920, 992);
+		@include adaptiv-value-2("margin-top", -90, -25, 991, 375);
+		margin-top: -132px;
+		@include adaptiv-value-2("left", 130, 30, 1365, 375);
+	}
+	.astra-sub-header__result-logo {
+		.rmnv-logo {
+			@include adaptiv-value-2("width", 249, 150, 1920, 992);
+			@include adaptiv-value-2("width", 150, 77, 991, 375);
+			width: 249px;
+		}
+	}
+}
+
+/******************************************************************************
+*****************************rmnv header-block********************************/
+.rmnv {
+	.astra-about__body {
+		background: url(../img/case-clients/rmnv/rmnv-about.png) center / cover no-repeat;
+		@media (max-width: 575.98px) {
+			height: 548px;
+			background: url(../img/case-clients/rmnv/rmnv-about-mob.png) center / cover no-repeat;
+		}
+		.astra-about__text p {
+			@include adaptiv-value-2("max-width", 349, 270, 1920, 1366);
+			max-width: 349px;
+			@media (max-width: 1365.98px) {
+				max-width: 270px;
+			}
+		}
+		.astra-about__content {
+			background: rgba(0, 0, 0, 0.7);
+			@media (max-width: 767.98px) {
+				height: 240px;
+			}
+		}
+		.astra-about__content-border {
+			background: #ac94d8;
+		}
+		.rmnv-logo {
+			@include adaptiv-value-2("width", 182, 102, 1920, 375);
+			width: 182px;
+		}
+	}
+}
+
+/**********************************************************************************************************
+******************************************************emnv task*********************************/
+
+.rmnv {
+	.astra-task__lists li::before {
+		background: #ac94d8;
+	}
+	.astra-task__list {
+		@include adaptiv-value-2("max-width", 830, 600, 1920, 992);
+		max-width: 830px;
+		@media (max-width: 991.98px) {
+			max-width: 650px;
+		}
+	}
+}
+
+/**********************************************************************************************************
+******************************************************emnv solution*********************************/
+
+.rmnv {
+	.astra-task-solution__body {
+		background: #ac94d8;
+	}
+	.astra-task-solution__text {
+		@include adaptiv-value-2("max-width", 490, 250, 1920, 992);
+		@include adaptiv-value-2("padding-left", 95, 40, 1920, 767);
+		max-width: 490px;
+		padding-left: 95px;
+		@media (max-width: 1365px) {
+			max-width: 344px;
+		}
+	}
+	.astra-task-solution__img {
+		& img {
+			right: 120px;
+			@media (max-width: 767.98px) {
+				right: 0;
+			}
+			@media (max-width: 370px) {
+				max-width: 100%;
+				right: 15px;
+			}
+		}
+	}
+}
+/**********************************************************************************************************
+************************************************ rmnv general************************************/
+.rmnv {
+	.astra-task-general__item-container {
+		@include adaptiv-value-2("padding-left", 38, 29, 1920, 1366);
+		@include adaptiv-value-2("padding-right", 28, 19, 1920, 1366);
+		@include adaptiv-value-2("padding-left", 29, 20, 1365, 992);
+		@include adaptiv-value-2("padding-right", 29, 20, 1365, 992);
+		padding-right: 28px;
+		padding-left: 38px;
+		@media (max-width: 991.98px) {
+			padding: 30px 25px 30px 30px;
+		}
+	}
+}
+/**********************************************************************************************************
+************************************************ rmnv course************************************/
+.rmnv {
+	.case-i1 {
+		img {
+			min-height: 500px;
+			@media (max-width: 575.98px) {
+				min-height: auto;
+				max-height: 1000px;
+			}
+		}
+
+		.case-images__img-icon {
+			& .case-i1__icon {
+				@include adaptiv-value-2("width", 90, 50, 1920, 992);
+				width: 90px;
+				min-height: auto;
+				@media (max-width: 991.98px) {
+					width: 80px;
+				}
+			}
+		}
+
+		.case-images__text {
+			@include adaptiv-value-2("max-width", 750, 500, 1920, 992);
+			@include adaptiv-value-2("max-width", 500, 276, 991, 375);
+			@include adaptiv-value-2("left", 120, 40, 1920, 992);
+			@include adaptiv-value-2("margin-top", -210, -125, 1920, 992);
+			margin-top: -210px;
+			max-width: 750px;
+			left: 120px;
+			@media (max-width: 991.98px) {
+				top: 40px;
+				margin-top: 0;
+				left: 30px;
+			}
+			& p {
+				@include adaptiv-value-2("margin-top", 60, 30, 1920, 992);
+				@include adaptiv-value-2("margin-top", 40, 30, 991, 375);
+				margin-top: 60px;
+			}
+		}
+	}
+}
+
+/**********************************************************************************************************
+************************************************ rmnv id************************************/
+.rmnv {
+	.case-i2 {
+		background: url(../img/case-clients/rmnv/rmnv-backround.png) center / cover no-repeat;
+		background-color: #ac94d8;
+		overflow: hidden;
+
+		.case-company__img {
+			flex: 1 1 40%;
+			display: flex;
+			flex-direction: column;
+			justify-content: flex-end;
+			position: relative;
+
+			@media (max-width: 991.98px) {
+				flex: 0 0 31%;
+			}
+			.case-i2__code {
+				display: none;
+				@media (max-width: 575.98px) {
+					display: block;
+					position: relative;
+					top: 26px;
+					left: 103px;
+				}
+			}
+			& img {
+				max-width: 100%;
+				position: relative;
+				bottom: -5px;
+			}
+		}
+		.case-company__content {
+			flex: 0 0 60%;
+			@media (max-width: 991.98px) {
+				flex: 0 0 70%;
+			}
+		}
+		.case-company__item-container {
+			@include adaptiv-value-2("padding-left", 50, 20, 1920, 992);
+			padding: 40px 40px 0 50px;
+			@media (max-width: 991.98px) {
+				padding-left: 20px;
+			}
+			@media (max-width: 767.98px) {
+				padding-top: 60px;
+				padding-left: 30px;
+			}
+		}
+		.case-company__text {
+			@include adaptiv-value-2("max-width", 720, 600, 1920, 1366);
+			margin-top: 0;
+			max-width: 720px;
+		}
+
+		.case-company__content-container {
+			@include adaptiv-value-2("padding-left", 100, 40, 1920, 992);
+			display: flex;
+			padding-left: 100px;
+			padding-bottom: 40px;
+			@media (max-width: 991.98px) {
+				padding-left: 30px;
+			}
+			@media (max-width: 767.98px) {
+				padding: 0;
+			}
+		}
+	}
+}
+/**********************************************************************************************************
+************************************************ rmnv application processing************************************/
+.rmnv {
+	.case-i3 {
+		background: url(../img/case-clients/rmnv/rmnv-backround.png) center / cover no-repeat;
+		background-color: #ac94d8;
+		overflow: hidden;
+		@media (max-width: 767.98px) {
+			background: url(../img/case-clients/rmnv/rmnv-backround.png) right bottom / cover no-repeat;
+			background-color: #ac94d8;
+		}
+		.case-company__item-container {
+			padding-bottom: 0;
+		}
+		.case-company__img {
+			display: flex;
+			align-items: flex-end;
+			@media (max-width: 991.98px) {
+				flex: 1 1 30%;
+			}
+
+			@media (max-width: 575.98px) {
+				justify-content: center;
+			}
+			& img {
+				@include adaptiv-value-2("width", 517, 250, 2060, 992);
+				width: 517px;
+				position: relative;
+				bottom: -5px;
+				@media (max-width: 767.98px) {
+					width: 100%;
+				}
+				@media (max-width: 575.98px) {
+					right: 0;
+				}
+			}
+			.case-i3__left {
+				@media (max-width: 991.98px) {
+					display: none;
+				}
+			}
+			.case-i3__right {
+				@include adaptiv-value-2("right", 100, 50, 2060, 992);
+
+				position: relative;
+				right: 100px;
+				@media (max-width: 767.98px) {
+					right: 80px;
+				}
+				@include adaptiv-value-2("right", 20, 15, 575, 375);
+			}
+		}
+		.case-company__content {
+			@media (max-width: 991.98px) {
+				flex: 0 0 70%;
+			}
+		}
+		.case-company__content-container {
+			@include adaptiv-value-2("padding-left", 90, 20, 1920, 992);
+			padding-left: 90px;
+			max-width: 742px;
+			padding-bottom: 40px;
+			margin-top: 0;
+			@media (max-width: 991.98px) {
+				padding-right: 30px;
+			}
+			@media (max-width: 767.98px) {
+				padding: 0;
+			}
+			@media (max-width: 575.98px) {
+				padding: 0 30px 0 30px;
+			}
+		}
+
+		.case-company__text {
+			margin-top: 0;
+		}
+		.case-company__item-container {
+			@media (max-width: 575.98px) {
+				padding: 60px 0 0 0;
+			}
+		}
+	}
+}

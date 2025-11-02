@@ -1,0 +1,78 @@
+<form action="send.php" method="POST" class="form" enctype="multipart/form-data">
+	<div class="form__items">
+		<div class="form__name-email">
+			<div class="form__item">
+				<div class="mame__header name__hide" data-lng-name="">Ваше ім’я*</div>
+				<input type="text" class="input__name input " name="name" placeholder="Ваше ім’я*">
+				<div class="onvalid-input onvalid-name"></div>
+			</div>
+			<div class="form__item email">
+				<div class="mame__header email__hide" data-lng-email="">Ваш телефон або email*</div>
+				<input type="text" class="input__email input " name="phone" placeholder="Ваш телефон або email*">
+				<div class="onvalid-input onvalid-email-phone"></div>
+
+
+			</div>
+		</div>
+		<div>
+
+			<div class="form__item textarea">
+				<div class="mame__header textarea__hide" data-lng-textarea="">Розкажіть про Ваш проект*</div>
+				<textarea class="form__textarea input" name="text" placeholder="Розкажіть про Ваш проект"></textarea>
+			</div>
+			<div class="form__item item__file">
+
+				<div class="file__add-name">
+					<span class="file__add-name-img"> <img src="img/file-name.svg" alt="file"></span>
+					<div class="file__name">
+						<div class="file__name-new text"> <span class="file__name-new-span"></span> <span
+								class="file__name-closed"></span> </div>
+						<div class="file__name-size"></div>
+					</div>
+				</div>
+
+				<div class="file__item-container">
+					<div class="form__label" data-lng-file="">Прикріпити файл</div>
+					<div class="file">
+						<div class="file__item">
+							<input type="file" class="file__input" name="file">
+
+							<div class="file__buttom"><img src="img/pluss.svg" alt="pluss"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="form__item ">
+			<div class="item__button">
+				<div class="form__preview">
+					<p class="text">
+						<span data-lng-politics1="">Натискаючи на кнопку, ви даєте згоду на обробку</span>
+						<a href="" class="preview__link" data-lng-politics2="">персональних даних</a>
+						<span data-lng-politics3=""> та погоджуєтеся з</span>
+						<a href="" class="preview__link" data-lng-politics4="">політикою конфіденційності.</a>
+					</p>
+				</div>
+				<div class="form__button">
+					<button class="button__input buttons buttons_size" name='button' type="submit">
+						<span class=" visible-button button-statick" data-lng-Leave-request="">Залишити заявку</span>
+						<span class=" visible-button button-hover" data-lng-Leave-request="">Залишити заявку</span>
+						<span class=" hide-button button-statick" data-lng-write-to-us="">Написати нам</span>
+						<span class=" hide-button button-hover" data-lng-write-to-us="">Написати нам</span>
+					</button>
+				</div>
+
+				<div class=" form__preview form__preview-mobile">
+					<p class="text">
+						<span data-lng-politics1=""> Натискаючи на кнопку, ви даєте згоду на обробку</span>
+						<a href="" class="preview__link" data-lng-politics2="">
+							персональних даних</a>
+						<span data-lng-politics3=""> та погоджуєтеся з</span>
+						<a href="" class="preview__link" data-lng-politics4="">політикою
+							конфіденційності.</a>
+					</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</form>

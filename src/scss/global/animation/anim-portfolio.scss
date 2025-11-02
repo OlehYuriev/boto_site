@@ -1,0 +1,56 @@
+//animation portdolio**********************************************************************
+.info__items .info__item {
+	transform: scale(1.1);
+	opacity: 0;
+}
+@media (min-width: 575px) and (max-width: 991.98px) {
+	.index .info__items .info__item {
+		transform: scale(1);
+		opacity: 1;
+	}
+}
+@media (min-width: 767.98px) {
+	.info__items._active-animation .info__item {
+		transform: scale(1);
+		opacity: 1;
+		transition: transform 1s ease, opacity 1s ease;
+	}
+	.info__items._active-animation .info__item:nth-of-type(1) {
+		transition: transform 0.8s ease, opacity 0.8s ease;
+	}
+	.info__items._active-animation .info__item:nth-of-type(2) {
+		transition: transform 1.2s ease 0.2s, opacity 1.2s ease 0.2s;
+	}
+	.info__items._active-animation .info__item:nth-of-type(3) {
+		transition: transform 1.6s ease 0.4s, opacity 1.6s ease 0.4s;
+	}
+	.info__items._active-animation .info__item:nth-of-type(4) {
+		transition: transform 1.8s ease 0.6s, opacity 1.8s ease 0.6s;
+	}
+	.info__items._active-animation .info__item:nth-of-type(5) {
+		transition: transform 2s ease 0.8s, opacity 2s ease 0.8s;
+	}
+	.info__items._active-animation .info__item:nth-of-type(6) {
+		transition: transform 2s ease 1s, opacity 2s ease 1s;
+	}
+	.info__items._active-animation .info__item:nth-of-type(7) {
+		transition: transform 2s ease 1.2s, opacity 2s ease 1.2s;
+	}
+	.info__items._active-animation .info__item:nth-of-type(7) {
+		transition: transform 2s ease 1.4s, opacity 2s ease 1.4s;
+	}
+	.info__items._active-animation .info__item:nth-of-type(8) {
+		transition: transform 2s ease 1.6s, opacity 2s ease 1.6s;
+	}
+	.info__items._active-animation .info__item:nth-of-type(9) {
+		transition: transform 2s ease 1.8s, opacity 2s ease 1.8s;
+	}
+}
+
+@media (max-width: 767.98px) {
+	._anim-items._active-animation.anim-mob-portfolio {
+		transform: scale(1);
+		opacity: 1;
+		transition: transform 1s ease, opacity 1s ease;
+	}
+}

@@ -1,0 +1,14 @@
+//animation madal**********************************************************************
+
+.modal-qr__container,
+.modal__container,
+.modal-form__container {
+	position: relative;
+	top: 200px;
+	transition: top 1.2s ease 0.4s;
+}
+
+._anim-container {
+	top: 0;
+	transition: top 1.2s ease 0.2s;
+}

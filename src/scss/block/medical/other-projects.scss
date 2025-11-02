@@ -1,0 +1,111 @@
+.other-projects {
+	@include adaptiv-value-2("margin-top", 180, 100, 1920, 992);
+	@media (max-width: 991.98) {
+		margin-top: 100px;
+	}
+}
+
+.other-projects .info__items {
+	@extend %gap;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-template-rows: 464px;
+
+	grid-template-areas: "p-1 p-2 p-3";
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		grid-template-rows: repeat(1, calc(331px + (464 - 331) * ((100vw - 1366px) / (1920 - 1366))));
+	}
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		grid-template-rows: repeat(1, calc(210px + (331 - 210) * ((100vw - 992px) / (1366 - 992))));
+	}
+}
+.other-projects .our-works__link {
+	width: 240px;
+	display: flex;
+	justify-content: flex-end;
+}
+.other-projects .our-works__title {
+	margin-right: 50px;
+}
+.other-projects__mobile-link {
+	display: none;
+}
+
+@media (max-width: 1150.98px) {
+	.other-projects .our-works__title {
+		margin-right: 0;
+	}
+	.other-projects .our-works__link {
+		width: 220px;
+	}
+}
+
+@media (max-width: 991.98px) {
+	.our-works.other-projects {
+		margin-top: 100px;
+	}
+	.other-projects .info__items {
+		display: grid;
+		grid-template-columns: 1fr 1fr 1fr;
+		grid-template-rows: calc(227px + (300 - 227) * ((100vw - 768px) / (991 - 768)));
+		grid-template-areas: "p-1 p-2 p-3";
+	}
+	.other-projects .info__text {
+		padding-right: 20px;
+	}
+	.other-projects .info__content {
+		bottom: 20px;
+		left: 20px;
+	}
+}
+
+@media (max-width: 767.98px) {
+	.other-projects {
+		background: $black;
+	}
+	.other-projects .our-works__title {
+		color: #fff;
+		padding-top: 40px;
+		margin-right: 0;
+	}
+	.other-projects .info__items {
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-rows: 336px 336px 336px;
+		grid-template-areas:
+			"p-1 "
+			"p-2"
+			" p-3 ";
+	}
+	.astra-projects__mobile-link {
+		display: flex;
+		padding: 30px 0 40px 0;
+	}
+	.astra-projects__mobile-link .our-works__link {
+		border: 1px solid #ffffff;
+		box-sizing: border-box;
+		border-radius: 5px;
+		width: 100%;
+		justify-content: center;
+		height: 49px;
+	}
+	.astra-projects__mobile-link .link {
+		color: #fff;
+		font-size: 16px;
+	}
+	.astra-projects__mobile-link .sparow-link {
+		fill: #fff;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.other-projects .info__items {
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-rows: 336px 336px 336px;
+		grid-template-areas:
+			"p-1 "
+			"p-2"
+			" p-3 ";
+	}
+}

@@ -1,0 +1,34 @@
+.portfolio .portfolio-site-bar li:nth-of-type(1) {
+	@extend %active-site-bar;
+	& a {
+		color: $black;
+	}
+}
+
+.chat-bot .portfolio-site-bar li:nth-of-type(2) {
+	@extend %active-site-bar;
+	& a {
+		color: $black;
+	}
+}
+
+.crm-page .portfolio-site-bar li:nth-of-type(3) {
+	@extend %active-site-bar;
+	& a {
+		color: $black;
+	}
+}
+
+.e-comirce .portfolio-site-bar li:nth-of-type(4) {
+	@extend %active-site-bar;
+	& a {
+		color: $black;
+	}
+}
+
+.mobile-app .portfolio-site-bar li:nth-of-type(5) {
+	@extend %active-site-bar;
+	& a {
+		color: $black;
+	}
+}

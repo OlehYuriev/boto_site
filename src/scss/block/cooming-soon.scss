@@ -1,0 +1,203 @@
+.coming-soon-page {
+	background: #2687d6;
+	.header,
+	.sub-menu {
+		background: #2687d6;
+	}
+	.nav-container .Dropdown-bg {
+		background: #2687d6;
+	}
+	.sub-item__link-text {
+		color: #fff;
+	}
+
+	.header-mobile__icon span::before,
+	.header-mobile__icon span::after {
+		background: #fff;
+		transition: all 0.4s;
+	}
+
+	.project__img {
+		border: 1px solid rgba(255, 255, 255, 0.1);
+		@media (max-width: 1300.98px) {
+			border: none;
+		}
+	}
+
+	.sub-language__code,
+	.project__img .icon-call::before,
+	.header__logo .icon-boto::before,
+	.header__project .project__phone,
+	.header__menu .item__link {
+		color: #fff;
+		transition: all 0.4s;
+	}
+	.item__link,
+	.sub-item__link {
+		transition: all 0.4s;
+	}
+	@media (any-hover: hover) {
+		.project__img:hover .icon-call::before,
+		.item__link:hover {
+			color: $black;
+			transition: all 0.4s;
+		}
+		.sub-item__link:hover {
+			color: #fff;
+			transition: all 0.4s;
+		}
+
+		.header__menu .language:hover {
+			border-bottom: 1px solid $black;
+			transition: all 0.4s;
+		}
+	}
+
+	.header__menu .language {
+		border-bottom: 1px solid #fff;
+		transition: all 0.4s;
+	}
+	.header__modal {
+		background: #2687d6;
+
+		.contact__name {
+			color: #fff;
+		}
+		.modal__close::before,
+		.modal__close::after {
+			background: #fff;
+		}
+	}
+}
+._lock .coming-soon-page {
+	.header-mobile__icon span::before,
+	.header-mobile__icon span::after {
+		background: $black;
+		transition: all 0.4s;
+	}
+	.project__img .icon-call::before,
+	.header__logo .icon-boto::before,
+	.header__project .project__phone {
+		color: $black;
+		transition: all 0.4s;
+	}
+}
+
+._lock .coming-soon-page {
+	.header-mobile__icon span::before,
+	.header-mobile__icon span::after {
+		background: $black;
+		transition: all 0.4s;
+	}
+}
+.coming-soon {
+	margin: 0 auto;
+	max-width: 876px;
+	padding: 0 13px;
+
+	&__img {
+		@include adaptiv-value-2("margin-top", -35, 0, 1920, 992);
+		text-align: center;
+		margin-top: -35px;
+		@media (max-width: 991.98px) {
+			margin-top: 85px;
+		}
+		& img {
+			@include adaptiv-value-2("height", 700, 300, 1920, 1366);
+			@include adaptiv-value-2("height", 400, 300, 1365, 992);
+			@include adaptiv-value-2("height", 350, 328, 991, 375);
+			height: 700px;
+			max-width: 100%;
+			position: relative;
+			left: 13px;
+			@media (max-width: 575.98px) {
+				height: auto;
+			}
+		}
+	}
+
+	&__content {
+		@include adaptiv-value-2("top", -70, -20, 1920, 992);
+		@include adaptiv-value-2("top", -30, -20, 991, 375);
+		text-align: center;
+		position: relative;
+		top: -70px;
+	}
+
+	&__title {
+		@include adaptiv-value-2("font-size", 40, 24, 1920, 992);
+		@include montserrat(900, 40px, 110%);
+		color: #fff;
+		text-align: center;
+		@media (max-width: 991.98px) {
+			font-size: 24px;
+		}
+	}
+
+	&__text {
+		@include adaptiv-value-2("max-width", 743, 650, 1920, 992);
+		@include adaptiv-value-2("font-size", 16, 13, 1920, 992);
+		@include adaptiv-value-2("margin-top", 30, 20, 1920, 375);
+		@include font(500, 19px, 16px, #fff);
+		max-width: 743px;
+		text-align: center;
+		margin: 30px auto 40px auto;
+		@media (max-width: 991.98px) {
+			font-size: 14px;
+			line-height: 140%;
+		}
+		@media (max-width: 575.98px) {
+			max-width: 100%;
+		}
+	}
+
+	.history-hide {
+		display: none;
+	}
+}
+/*coming-suun*****************************************************************************/
+
+.cooming-soon-text {
+	position: absolute;
+	right: 10px;
+	top: 10px;
+	background: #275efe;
+	border-radius: 25.5px;
+	padding: 5px 10px;
+	z-index: 3;
+
+	@include font(bold, 100%, 9px, #fff);
+}
+.specialization {
+	.cooming-soon-text {
+		left: 10px;
+		top: 5px;
+		right: initial;
+	}
+}
+
+.mobile__menu .cooming-soon-text {
+	left: 70%;
+	top: 27px;
+	position: absolute;
+	display: inline-block;
+	right: initial;
+	padding: 2px 3px;
+	font-size: 13px;
+	border-radius: 3px;
+}
+
+.expertise .cooming-soon-text {
+	padding: 2px 3px;
+	font-size: 13px;
+	border-radius: 3px;
+}
+.footer .cooming-soon-text {
+	right: 0;
+	top: 0;
+	opacity: 0.8;
+	padding: 2px 3px;
+	font-size: 13px;
+	border-radius: 3px;
+	right: -15px;
+}

@@ -1,0 +1,196 @@
+.medical-questions {
+	@extend %marginBlock-80px;
+
+	&__header {
+		background: #a2cdd8;
+		border-radius: 10px;
+		display: flex;
+		justify-content: space-between;
+		overflow: hidden;
+	}
+
+	&__header-content {
+		display: flex;
+		align-items: center;
+		padding-left: 50px;
+		@media (max-width: 991.98px) {
+			padding-left: 25px;
+		}
+	}
+
+	&__title {
+		max-width: 507px;
+		position: relative;
+		left: -30px;
+		& h2 {
+			@include adaptiv-value-2("font-size", 30, 20, 1920, 992);
+			@include montserrat(900, 30px, 120%);
+			color: #fff;
+			@media (max-width: 991.98px) {
+				font-size: 20px;
+			}
+		}
+	}
+}
+
+.medical-questions__header-img {
+	& img {
+		@include adaptiv-value-2("height", 263, 150, 1920, 992);
+		@include adaptiv-value-2("right", 120, 0, 1920, 992);
+		@include adaptiv-value-2("height", 170, 130, 991, 575);
+		height: 263px;
+		position: relative;
+		right: 120px;
+		@media (max-width: 991.98px) {
+			height: 170px;
+			right: 0;
+		}
+	}
+}
+.medical-questions__question {
+	& img {
+		@include adaptiv-value-2("height", 190, 130, 1920, 992);
+		@include adaptiv-value-2("height", 130, 100, 991, 575);
+		height: 190px;
+		@media (max-width: 991.98px) {
+			height: 130px;
+		}
+	}
+}
+.medical-questions {
+	&__body {
+		@include adaptiv-value-2("margin-top", 80, 20, 1920, 375);
+		margin-top: $margin-top-pages;
+	}
+
+	&__items {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: repeat(4, 180px);
+		@extend %gap;
+		@media (min-width: 992px) and (max-width: 1920.98px) {
+			grid-template-rows: repeat(4, calc(140px + (180 - 140) * ((100vw - 992px) / (1920 - 992))));
+		}
+		@media (min-width: 992px) and (max-width: 1199.98px) {
+			grid-template-columns: 1fr;
+			grid-template-rows: repeat(7, calc(140px + (180 - 140) * ((100vw - 992px) / (1920 - 992))));
+		}
+	}
+
+	&__item {
+		background: #f3f3f3;
+		border-radius: 10px;
+		display: flex;
+		align-items: center;
+	}
+
+	&__item-container {
+		@include adaptiv-value-2("padding-left", 72, 30, 1920, 992);
+		padding: 0px 20px 0px 72px;
+	}
+
+	&__item-text {
+		display: flex;
+		align-items: center;
+		max-width: 550px;
+		& span {
+			@include adaptiv-value-2("margin-left", 40, 15, 1920, 992);
+			@include adaptiv-value-2("margin-left", 18, 16, 1920, 992);
+			font-size: 18px;
+			margin-left: 40px;
+		}
+	}
+}
+
+@media (max-width: 991.98px) {
+	.medical-questions {
+		margin-top: 100px;
+	}
+	.medical-questions__items {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: repeat(4, 180px);
+	}
+	.medical-questions__item-container {
+		padding: 20px 20px 20px 50px;
+	}
+	.medical-questions__item-text span {
+		margin-left: 20px;
+		font-size: 14px;
+	}
+}
+@media (max-width: 767.98px) {
+	.medical-questions__items {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: repeat(4, 140px);
+	}
+	.medical-questions__item-container {
+		padding: 20px 20px 20px 25px;
+	}
+
+	.medical-questions__body {
+		margin-top: 20px;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.medical-questions__items {
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-rows: repeat(7, 120px);
+	}
+	.medical-questions__question img {
+		height: 144px;
+	}
+	.medical-questions__header {
+		display: flex;
+		flex-direction: column;
+		height: 275px;
+		position: relative;
+		overflow: hidden;
+	}
+	.medical-questions__header-img img {
+		height: auto;
+		position: absolute;
+		right: 0;
+		bottom: 0;
+	}
+	.medical-questions__header-img {
+		display: flex;
+		justify-content: flex-end;
+	}
+
+	.medical-questions__header-content {
+		position: static;
+		padding-left: 30px;
+	}
+	.medical-questions__title {
+		left: 0;
+		top: 10px;
+		max-width: 271px;
+	}
+	.medical-questions__question {
+		position: absolute;
+		top: 30px;
+		left: 30px;
+	}
+	.medical-questions__title h2 {
+		top: 71px;
+		position: relative;
+		left: 3px;
+	}
+}
+
+@media (max-width: 360.98px) {
+	.medical-questions__header-content {
+		padding-left: 20px;
+	}
+	.medical-questions__question {
+		left: 20px;
+		top: 20px;
+	}
+	.medical-questions__title {
+		top: 0;
+	}
+}

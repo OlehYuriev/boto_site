@@ -1,0 +1,312 @@
+.company-reviews__body {
+	@extend %marginFromTitle;
+}
+
+.company-reviews__items {
+	@extend %gap;
+	display: flex;
+}
+
+.company-reviews__items .reviews__item {
+	@include adaptiv-value-2("margin-top", 40, 28, 1920, 1366);
+	@include adaptiv-value-2("margin-top", 28, 20, 1365, 375);
+	margin-top: 40px;
+	&:first-of-type {
+		margin-top: 0;
+	}
+}
+
+.company-reviews__items .reviews__frame {
+	height: 164px;
+}
+
+.company-reviews__items .frame__container {
+	padding: 50px 80px;
+}
+
+.company-reviews__items .frame__clutch {
+	transform: scale(1.5);
+	padding-left: 40px;
+	padding-top: 10px;
+}
+
+.company-reviews__items .frame__google .google-reviews {
+	transform: scale(1.4);
+	top: -5px;
+}
+
+@media (max-width: 1840.98px) {
+	.company-reviews__items .frame__container {
+		padding: 50px 60px;
+	}
+}
+
+@media (max-width: 1750.98px) {
+	.company-reviews__items .frame__clutch {
+		transform: scale(1);
+		padding-left: 0;
+		padding-top: 10px;
+	}
+	.company-reviews__items .frame__container {
+		padding: 20px 0 20px 20px;
+	}
+
+	.company-reviews__items .frame__google .google-reviews {
+		transform: scale(1);
+		top: -10px;
+	}
+	.company-reviews__items .reviews__frame {
+		height: 92px;
+	}
+}
+
+.company-reviews__start-reviews {
+	@include adaptiv-value-2("margin-top", 40, 28, 1920, 1366);
+	@include adaptiv-value-2("margin-top", 28, 20, 1365, 375);
+	background: $black;
+	@extend %borderRadius;
+	position: relative;
+	margin-top: 40px;
+}
+.start-reviews {
+	&__container {
+		@include adaptiv-value-2("padding-top", 50, 30, 1920, 768);
+		@include adaptiv-value-2("padding-bottom", 50, 30, 1920, 768);
+		@include adaptiv-value-2("padding-right", 40, 25, 1920, 768);
+		@include adaptiv-value-2("padding-left", 40, 30, 1920, 768);
+		padding: 50px 50px 40px 50px;
+	}
+
+	&__title {
+		@include adaptiv-value-2("font-size", 26, 18, 1920, 992);
+		@include montserrat(900, 26px, 120%);
+		color: #fff;
+		max-width: 459px;
+		position: relative;
+		z-index: 1;
+		@media (max-width: 991.98px) {
+			font-size: 20px;
+		}
+	}
+
+	&__link {
+		@include adaptiv-value-2("margin-top", 40, 25, 1920, 768);
+		margin-top: 40px;
+		position: relative;
+		z-index: 1;
+		& a {
+			@include adaptiv-value-2("width", 213, 150, 1920, 768);
+			@include adaptiv-value-2("height", 49, 36, 1920, 768);
+			display: inline-flex;
+			width: 213px;
+			height: 49px;
+			align-items: center;
+			justify-content: center;
+			box-sizing: border-box;
+			border-radius: 5px;
+		}
+	}
+
+	&__img {
+		position: absolute;
+		right: 50px;
+		top: 50px;
+		z-index: 0;
+	}
+}
+.start-reviews-mobile {
+	display: none;
+}
+
+.start-reviews__img {
+	@include adaptiv-value-2("right", 50, 30, 1920, 1400);
+	@include adaptiv-value-2("top", 50, 80, 1920, 1400);
+	@media (max-width: 1399.98px) {
+		right: 20px;
+		top: 80px;
+	}
+	& img {
+		@include adaptiv-value-2("height", 154, 80, 1920, 992);
+		@media (max-width: 991.98px) {
+			height: 80px;
+		}
+		height: 154px;
+	}
+}
+
+@media (min-width: 768px) and (max-width: 1399.98px) {
+	.company-reviews .frame__clutch {
+		position: relative;
+		left: -25px;
+		top: -10px;
+		margin-top: 0;
+		transform: scale(0.8);
+		flex: 0 0 70%;
+	}
+	.company-reviews .frame__google {
+		margin-top: 0;
+		transform: scale(0.7);
+		flex: 0 0 30%;
+		position: relative;
+		left: -60px;
+		top: -5px;
+	}
+}
+@media (min-width: 992px) and (max-width: 1099.98px) {
+	.company-reviews .frame__container .frame__google {
+		margin-top: 0;
+		transform: scale(0.6);
+		flex: 0 0 30%;
+		position: relative;
+		left: -70px;
+		top: -5px;
+	}
+}
+
+@media (max-width: 767.98px) {
+	.company-reviews__items {
+		flex-direction: column;
+	}
+	.company-reviews__item1 {
+		margin-top: 20px;
+		order: 2;
+	}
+
+	.company-reviews__item2 {
+		order: 1;
+	}
+
+	.start-reviews-desctop {
+		display: none;
+	}
+	.start-reviews-mobile {
+		display: block;
+		position: relative;
+		height: 142px;
+	}
+	.start-reviews__container {
+		padding: 30px 20px;
+	}
+	.start-reviews__title {
+		font-size: 24px;
+	}
+	.start-reviews__title p {
+		@include font(500, 19px, 16px, #fff);
+		margin-top: 10px;
+		text-transform: lowercase;
+	}
+
+	.start-reviews__link-mobile {
+		position: absolute;
+		right: 30px;
+		bottom: 30px;
+	}
+	.start-reviews__link-mobile .icon-sparow-right {
+		margin-left: 0;
+	}
+
+	.start-reviews__link-mobile .icon-sparow-right::before {
+		color: #fff;
+	}
+
+	.start-reviews__link-mobile a {
+		display: inline-flex;
+		width: 36px;
+		height: 36px;
+		border-radius: 50%;
+		justify-content: center;
+		align-items: center;
+		border: 1.5px solid #ffffff;
+		box-sizing: border-box;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.reviews__frame {
+		overflow: hidden;
+	}
+	.about-company-reviews .reviews__item-text {
+		padding-bottom: 0;
+	}
+	.about-company-reviews .item__sparow {
+		position: relative;
+		bottom: 0;
+		margin-top: 30px;
+	}
+}
+@media (max-width: 480.98px) {
+	.frame__google {
+		margin-top: $margin30px;
+	}
+}
+
+@media (max-width: 480.98px) {
+	.company-reviews .reviews__frame,
+	.reviews__frame {
+		height: 67px;
+	}
+
+	.company-reviews .frame__clutch,
+	.frame__container .frame__clutch {
+		position: relative;
+		left: -35px;
+		top: -20px;
+		margin-top: 0;
+		transform: scale(0.7);
+		flex: 0 0 70%;
+	}
+	.online-stores .reviews__frame .frame__clutch,
+	.index .reviews__frame .frame__clutch {
+		top: -14px;
+	}
+	.frame__container {
+		align-items: normal;
+	}
+
+	.frame__container .frame__google {
+		margin-top: 0;
+		transform: scale(0.6);
+		flex: 0 0 30%;
+		position: relative;
+		left: -80px;
+		top: -17px;
+	}
+
+	.frame__google .google-reviews {
+		position: relative;
+		left: 0;
+	}
+}
+
+@media (max-width: 360.98px) {
+	.company-reviews__items .frame__container,
+	.frame__container {
+		flex-direction: column;
+		padding: 0;
+		align-items: center;
+	}
+
+	.company-reviews .reviews__frame,
+	.reviews__frame {
+		height: auto;
+	}
+
+	.company-reviews .frame__clutch,
+	.frame__container .frame__clutch {
+		position: relative;
+		left: 40px;
+		top: 0;
+		margin-top: 0;
+		transform: scale(0.7);
+		margin-top: 20px;
+	}
+
+	.frame__container .frame__google {
+		margin-top: 0;
+		transform: scale(0.6);
+
+		position: relative;
+		left: 0px;
+		top: 0px;
+	}
+}

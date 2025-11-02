@@ -1,0 +1,88 @@
+.about-our-clients {
+	&__body {
+		@extend %marginFromTitle;
+	}
+	&__sub-title {
+		& h4 {
+			@include font(600, 26px, 22px, #161819);
+		}
+	}
+
+	&__body_margin {
+		@include adaptiv-value-2("margin-top", 120, 100, 1920, 375);
+		margin-top: 120px;
+	}
+
+	&__items {
+		@include adaptiv-value-2("margin-top", 30, 20, 991, 375);
+		margin-top: 30px;
+		display: grid;
+		grid-template-columns: repeat(5, 1fr);
+		grid-template-rows: repeat(auto-fit, 1fr);
+		@extend %gap;
+		@media (max-width: 1199.98px) {
+			grid-template-columns: repeat(4, 1fr);
+		}
+		@media (max-width: 767.98px) {
+			grid-template-columns: repeat(3, 1fr);
+		}
+
+		@media (max-width: 575.98px) {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+
+	&__logo {
+		@include adaptiv-value-2("height", 90, 70, 1920, 1200);
+		@include adaptiv-value-2("height", 70, 60, 1199, 992);
+		@include adaptiv-value-2("height", 90, 80, 991, 768);
+		@include adaptiv-value-2("height", 90, 65, 767, 375);
+		background: #f3f3f3;
+		border-radius: 10px;
+		height: 90px;
+		position: relative;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+	&__sparow {
+		position: absolute;
+		top: 10px;
+		right: 10px;
+		transform: rotate(-45deg);
+	}
+
+	&__text {
+		text-align: center;
+		margin-top: 10px;
+	}
+}
+.about-our-clients__sparow.icon-sparow-right1 {
+	color: $orange;
+	font-size: 16px;
+	@media (max-width: 767.98px) {
+		font-size: 14px;
+	}
+}
+
+.about-our-clients__text .text {
+	@include adaptiv-value-2("font-size", 14, 12, 991, 375);
+}
+.about-our-clients__logo-container {
+	& img {
+		@include adaptiv-value-2("max-width", 140, 100, 1920, 1200);
+		@include adaptiv-value-2("max-width", 100, 80, 1199, 992);
+		@include adaptiv-value-2("max-width", 130, 80, 991, 575);
+		max-width: 140px;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.about-our-clients__text p {
+		font-size: 12px;
+	}
+	.about-our-clients__logo-container img {
+		max-width: 80px;
+	}
+}

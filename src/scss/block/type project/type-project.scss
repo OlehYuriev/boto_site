@@ -1,0 +1,14 @@
+@import "site-bar";
+@import "webDevelopment/aplication";
+@import "webDevelopment/great-projects";
+@import "loyalty/loyalty-program";
+@import "loyalty/order-bot";
+@import "loyalty/imdividual-disigner";
+@import "loyalty/message";
+@import "loyalty/magazine";
+@import "loyalty/reference";
+@import "loyalty/analytics";
+@import "loyalty/form";
+.type-project .medical-development__body {
+	@extend %marginFromTitle;
+}

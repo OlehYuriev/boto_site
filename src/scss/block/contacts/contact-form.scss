@@ -1,0 +1,513 @@
+.contacts-form {
+	margin-top: 80px;
+	position: relative;
+
+	&__body {
+		display: grid;
+		grid-template-columns: 958px 1fr;
+		@media (min-width: 1366px) and (max-width: 1920.98px) {
+			grid-template-columns: calc(687px + (958 - 687) * ((100vw - 1366px) / (1920 - 1366))) 1fr;
+		}
+		@media (min-width: 992px) and (max-width: 1365.98px) {
+			grid-template-columns: calc(550px + (687 - 550) * ((100vw - 992px) / (1365 - 992))) 1fr;
+		}
+		overflow: hidden;
+		position: relative;
+		@extend %marginFromTitle;
+	}
+
+	&__information {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		background: linear-gradient(270.36deg, #275efe 0%, #81a1ff 100%);
+		column-gap: 3px;
+		border-radius: 10px 10px 0 0;
+		padding: 50px 80px;
+		justify-items: end;
+		@media (min-width: 1366px) and (max-width: 1920.98px) {
+			padding-right: calc(65px + (80 - 65) * ((100vw - 1366px) / (1920 - 1366)));
+			padding-left: calc(65px + (80 - 65) * ((100vw - 1366px) / (1920 - 1366)));
+		}
+		@media (max-width: 1365.98px) {
+			padding-right: calc(30px + (65 - 30) * ((100vw - 375px) / (1365 - 375)));
+			padding-left: calc(30px + (65 - 30) * ((100vw - 375px) / (1365 - 375)));
+			padding-top: calc(40px + (50 - 40) * ((100vw - 375px) / (1365 - 375)));
+			padding-bottom: calc(40px + (50 - 40) * ((100vw - 375px) / (1365 - 375)));
+		}
+	}
+
+	.contacts-form__company {
+		margin-top: 37px;
+	}
+
+	.contacts-form__street {
+		max-width: 393px;
+	}
+
+	&__links {
+		background: $black;
+		border-radius: 0 0 10px 10px;
+		padding: 30px 80px 50px 80px;
+		@media (min-width: 1366px) and (max-width: 1920.98px) {
+			padding-right: calc(65px + (80 - 65) * ((100vw - 1366px) / (1920 - 1366)));
+			padding-left: calc(65px + (80 - 65) * ((100vw - 1366px) / (1920 - 1366)));
+			padding-top: calc(20px + (30 - 20) * ((100vw - 1366px) / (1920 - 1366)));
+			padding-bottom: calc(30px + (50 - 30) * ((100vw - 1366px) / (1920 - 1366)));
+		}
+		@media (max-width: 1365.98px) {
+			padding-right: calc(30px + (65 - 30) * ((100vw - 375px) / (1365 - 375)));
+			padding-left: calc(30px + (65 - 30) * ((100vw - 375px) / (1365 - 375)));
+			padding-top: calc(20px + (30 - 20) * ((100vw - 375px) / (1365 - 375)));
+			padding-bottom: calc(20px + (50 - 20) * ((100vw - 375px) / (1365 - 375)));
+		}
+	}
+
+	&__items {
+		display: flex;
+		justify-content: space-between;
+	}
+
+	&__name {
+		@include font(600, 100%, 18px, #fff);
+		opacity: 0.5;
+		margin-bottom: 10px;
+		margin: 0 auto;
+	}
+
+	&__item {
+		display: inline-flex;
+		border: 1px solid rgba(255, 255, 255, 0.4);
+		box-sizing: border-box;
+		border-radius: 5px;
+		width: 60px;
+		height: 60px;
+		justify-content: center;
+		align-items: center;
+		margin-top: 10px;
+		transition: all 0.4s;
+		@media (min-width: 1366px) and (max-width: 1920.98px) {
+			width: calc(43px + (60 - 43) * ((100vw - 1366px) / (1920 - 1366)));
+			height: calc(43px + (60 - 43) * ((100vw - 1366px) / (1920 - 1366)));
+		}
+		@media (max-width: 1365.98px) {
+			width: 43px;
+			height: 43px;
+		}
+	}
+}
+
+//email copy
+.container__contacts-links {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.contacts-form__item .icon::before {
+	font-size: 20px;
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(16px + (20 - 16) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (max-width: 1920.98px) {
+		font-size: 16px;
+	}
+}
+
+.contact__adress .icon-telegram::before {
+	color: #fff;
+	transition: all 0.4s;
+}
+
+.contacts-form__company-icon .modal__telegram {
+	position: relative;
+
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		height: calc(32px + (46 - 32) * ((100vw - 1366px) / (1920 - 1366)));
+		width: calc(32px + (46 - 32) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (max-width: 1920.98px) {
+		height: 32px;
+		width: 32px;
+	}
+}
+
+.contacts-form__company-icon .modal__telegram .icon-telegram::before {
+	position: relative;
+	font-size: 20px;
+	top: 0.5px;
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(16px + (20 - 16) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		font-size: 16px;
+	}
+}
+
+@media (any-hover: hover) {
+	.contacts-form__company .modal__telegram:hover {
+		background: #fff;
+		transition: all 0.4s;
+	}
+	.contacts-form__company .modal__telegram:hover .icon-telegram::before {
+		color: $black;
+		transition: all 0.4s;
+	}
+	.information__email:hover.icon-copy::before {
+		color: $black;
+		transition: all 0.4s;
+	}
+	.information__email:hover {
+		background: #fff;
+		transition: all 0.4s;
+	}
+}
+
+.c-1 {
+	order: 1;
+	width: 100%;
+	display: flex;
+	justify-content: flex-start;
+}
+.c-2 {
+	order: 3;
+
+	display: flex;
+	justify-content: flex-end;
+}
+.c-3 {
+	order: 2;
+
+	display: flex;
+	justify-content: flex-end;
+}
+.c-4 {
+	order: 4;
+
+	display: flex;
+	justify-content: flex-end;
+}
+
+.information {
+	&__adress {
+		flex: 0 1 50%;
+	}
+
+	&__tell {
+		flex: 0 1 50%;
+		display: flex;
+		flex-direction: column;
+		align-items: flex-end;
+	}
+}
+.contacts-form__information .contact__name {
+	color: #fff;
+	opacity: 0.5;
+	font-size: 18px;
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(13px + (18 - 13) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (max-width: 1920.98px) {
+		font-size: 13px;
+	}
+}
+
+.contacts-form .form__rocket {
+	display: none;
+}
+.contacts-form .modal__telegram {
+	top: 0;
+}
+.contacts-form__information .contact__adress {
+	color: #fff;
+	display: flex;
+	align-items: center;
+	font-size: 26px;
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(18px + (26 - 18) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+}
+
+.contacts-form .contact__adress {
+	margin: 0;
+}
+.contacts-form .contacts-form__street {
+	margin-top: 5px;
+}
+.contacts-form__information .modal__email {
+	background: rgba(255, 255, 255, 0);
+	border: 1px solid #ffffff;
+}
+.contacts-form__information .modal__telegram {
+	position: relative;
+	/* 	top: -3px; */
+	transition: all 0.4s;
+}
+.information__email {
+	margin-left: 20px;
+	width: 45px;
+	height: 45px;
+	border: 1px solid #ffffff;
+	box-sizing: border-box;
+	border-radius: 5px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	opacity: 0;
+	transition: all 0.4s;
+	position: relative;
+
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		width: calc(32px + (45 - 32) * ((100vw - 1366px) / (1920 - 1366)));
+		height: calc(32px + (45 - 32) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+
+	@media (max-width: 1920.98px) {
+		width: 32px;
+		height: 32px;
+	}
+}
+
+.information__email.icon-copy {
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(12px + (16 - 12) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		font-size: 12px;
+	}
+}
+
+.contacts-form__information .container__contacts-links:hover .information__email {
+	opacity: 1;
+	transition: all 0.4s;
+}
+
+//form
+
+.contacts-form {
+	&__form-container {
+		padding: 0 0 0 40px;
+		height: 100%;
+	}
+}
+// переопределение стилей формы
+.contacts-form .input__email,
+.contacts-form .input__name {
+	width: 100%;
+}
+.contacts-form__company-icon {
+	display: flex;
+	justify-content: space-between;
+
+	@media (min-width: 370px) and (max-width: 767.98px) {
+		width: 280px;
+	}
+}
+
+.contacts-form .form__items {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	margin-top: 10px;
+}
+
+.contacts-form .form__item {
+	width: 100%;
+	display: flex;
+	align-items: flex-end;
+}
+
+.contacts-form .item__button {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+}
+
+.contacts-form .form__preview p {
+	max-width: 770px;
+	margin-bottom: 30px;
+}
+
+.contacts-form .form__button {
+	max-width: 236px;
+	margin-bottom: 10px;
+}
+
+.contacts-form .form__textarea {
+	height: 130px;
+}
+
+.contacts-form__item .icon:before {
+	color: #fff;
+	transition: all 0.4s;
+}
+@media (any-hover: hover) {
+	.contacts-form__item:hover {
+		background: #fff;
+		transition: all 0.4s;
+	}
+	.contacts-form__item:hover .icon:before {
+		color: $black;
+		transition: all 0.4s;
+	}
+}
+
+//adaptive
+
+@media (max-width: 1365.98px) {
+	.contacts-form__information {
+		grid-template-columns: 1fr;
+		justify-items: start;
+		padding-top: 20px;
+		padding-bottom: 20px;
+	}
+	.contacts-form__links {
+		padding-top: 20px;
+		padding-bottom: 20px;
+	}
+
+	.contacts-form .contacts-form__company {
+		&:first-of-type {
+			margin-top: 0;
+		}
+	}
+
+	.contacts-form-container .contacts-form__body {
+		grid-template-columns: 1fr 1fr;
+	}
+	.c-1 {
+		order: 1;
+	}
+	.c-2 {
+		order: 4;
+	}
+	.c-3 {
+		order: 2;
+	}
+	.c-4 {
+		order: 3;
+	}
+	.contacts-form__items {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, 65px);
+	}
+}
+@media (min-width: 768px) and (max-width: 991.98px) {
+	.contacts-form__information {
+		grid-template-columns: 1fr 1fr;
+		justify-items: center;
+		padding: 40px 30px 40px 30px;
+		gap: 10px;
+	}
+	.c-1 {
+		order: 1;
+	}
+	.c-2 {
+		order: 3;
+	}
+	.c-3 {
+		order: 4;
+	}
+	.c-4 {
+		order: 2;
+	}
+
+	.contacts-form .contacts-form__company {
+		margin-top: 0;
+		width: 290px;
+	}
+}
+@media (max-width: 991.98px) {
+	.contacts-form-mobile-container {
+		margin-top: calc(30px + (35 - 30) * ((100vw - 375px) / (1366 - 375)));
+	}
+	.contacts-form__form-container {
+		padding: 0 0 0 20px;
+	}
+	.contacts-form__information .contact__adress {
+		font-size: 20px;
+	}
+	.contacts-form__information .contact__name {
+		font-size: 14px;
+	}
+	.contacts-form__information {
+		padding: 40px 40px 40px 30px;
+		height: 100%;
+		justify-content: space-around;
+		border-radius: 10px;
+	}
+
+	.contacts-form__links {
+		display: none;
+	}
+	.contacts-form-container .contacts-form__body {
+		display: flex;
+		flex-direction: column;
+	}
+	.contacts-form__company-icon .modal__telegram,
+	.information__email {
+		width: 35px;
+		height: 35px;
+	}
+
+	.contacts-form__company-icon .modal__telegram {
+		border: 1px solid #fff;
+	}
+	.contacts-form__company-icon .modal__telegram .icon-telegram::before {
+		font-size: 16px;
+	}
+
+	.information__email {
+		display: none;
+	}
+	.contacts-form__form {
+		margin-top: 50px;
+	}
+}
+@media (max-width: 767.98px) {
+	.contacts-form__information .modal__telegram {
+		position: relative;
+	}
+	.main-contact .contacts-form__body {
+		margin-top: 0;
+	}
+	.contacts-form__form-container {
+		padding: 0;
+	}
+
+	.contacts-form .contact__name {
+		margin: 0;
+	}
+
+	/*links***************************/
+
+	/*form****************/
+	.contacts-form__body {
+		grid-template-columns: 1fr;
+	}
+
+	.contacts-form .form__button {
+		max-width: 100%;
+	}
+}
+
+@media (max-width: 575.98px) {
+	/*links***************************/
+	.contacts-form__items {
+		justify-content: center;
+	}
+	.contacts-form__company {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.contacts-form .form__preview p {
+		margin-bottom: 20px;
+	}
+}
+
+@media (max-width: 370.98px) {
+	.contacts-form__information .contact__adress {
+		font-size: 16px;
+	}
+}

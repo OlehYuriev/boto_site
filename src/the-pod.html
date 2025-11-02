@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>the pod</title>
+</head>
+
+<body>
+	<div class="wraper the-pod">
+
+		@@include('block/_header.html')
+		@@include('block/_modal-form.html')
+		@@include('block/_modal-header.html')
+		@@include('block/case-clients/the-pod/_modal-pod.html')
+
+		<main class="main ">
+			<div class="container">
+				@@include('block/case-clients/the-pod/_pod-header-block.html')
+				@@include('block/case-clients/the-pod/_pod-images.html')
+				@@include('block/case-clients/the-pod/_pod-text.html')
+			</div>
+			@@include('block/case-clients/_astra__works.html')
+
+			<div class="astra-container-form">
+				<div class="container">
+					@@include('block/_block-form.html')
+				</div>
+			</div>
+		</main>
+
+
+		@@include('block/_footer.html')
+
+	</div>
+
+
+	<script src="js/script.min.js"></script>
+</body>
+
+</html>

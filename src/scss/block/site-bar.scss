@@ -1,0 +1,70 @@
+.site-bar {
+	@include adaptiv-value-2("padding-top", 30, 20, 1920, 992);
+	position: sticky;
+	top: 0;
+	z-index: 2;
+	padding-top: 30px;
+	&__items {
+		& li {
+			margin-top: 10px;
+			border-radius: 5px;
+			cursor: pointer;
+			position: relative;
+			&:first-of-type {
+				margin-top: 0;
+			}
+		}
+	}
+
+	&__link {
+		@include font(600, 100%, 17px, #6b7898);
+		@media (min-width: 1366px) and (max-width: 1920.98px) {
+			font-size: calc(12px + (17 - 12) * ((100vw - 1366px) / (1920 - 1366)));
+		}
+		@media (max-width: 1365.98px) {
+			font-size: 0.75rem;
+		}
+		display: block;
+		border-radius: 5px;
+		padding: 15px 30px 15px 20px;
+		transition: all 0.4s;
+		&:hover {
+			color: #343745;
+			transition: all 0.4s;
+		}
+		&:hover {
+			background: rgba(39, 94, 254, 0.03);
+			transition: all 0.4s;
+		}
+		&:active {
+			background: rgba(39, 94, 254, 0.03);
+		}
+	}
+}
+
+.navigation-page {
+	@extend %active-site-bar;
+}
+
+.active-site-bar {
+	@extend %active-site-bar;
+}
+
+.site-bar__logo {
+	& img {
+		@include adaptiv-value-2("width", 84, 65, 1920, 992);
+		width: 84px;
+	}
+
+	padding-left: 15px;
+}
+.site-bar__items {
+	@include adaptiv-value-2("margin-top", 48, 24, 1920, 992);
+	margin-top: 48px;
+}
+
+@media (max-width: 1600.98px) {
+	.site-bar__link {
+		padding: 10px 35px 10px 15px;
+	}
+}

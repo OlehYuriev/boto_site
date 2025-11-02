@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>career</title>
+</head>
+
+<body>
+	<div class="wraper career-page">
+
+		@@include('block/_header.html')
+		@@include('block/_modal-form.html')
+		@@include('block/_modal-header.html')
+
+		<main class="main ">
+
+
+			<div class="block">
+
+				<div class="scrol-sit-bar">
+					<div class="scrol__bar">@@include('block/about-company/_about-company-site-bar.html')</div>
+					<div class="scrol__blocks">
+						@@include('block/about-company/_career.html')
+						@@include('block/_about-us.html')
+						@@include('block/about-company/_career-form.html')
+
+					</div>
+				</div>
+
+			</div>
+		</main>
+
+		@@include('block/_footer.html')
+
+	</div>
+
+
+	<script src="js/script.min.js"></script>
+</body>
+
+</html>

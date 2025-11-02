@@ -1,0 +1,46 @@
+.individual-disigner {
+	&__text {
+		@media (max-width: 767.98px) {
+			font-size: 14px;
+		}
+	}
+}
+
+.sparow-loyalty {
+	cursor: pointer;
+	transition: all 0.4s;
+
+	color: $orange;
+	@media (max-width: 991.98px) {
+		margin-top: 30px;
+	}
+	&:active {
+		color: $black;
+	}
+	@media (any-hover: hover) {
+		&:hover {
+			color: $black;
+		}
+	}
+}
+
+.loyaltySlider {
+	@include adaptiv-value-2("margin-top", 40, 20, 1365, 375);
+	margin-top: 40px;
+
+	&__item {
+		img {
+			width: 100%;
+		}
+	}
+	.icon-long-sparow-right {
+		margin-left: 30px;
+	}
+}
+
+.sparow-container-loyalty {
+	display: flex;
+	@media (max-width: 991.98px) {
+		justify-content: center;
+	}
+}

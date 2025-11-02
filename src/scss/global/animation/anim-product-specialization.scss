@@ -1,0 +1,39 @@
+@media (min-width: 992px) {
+	.card__flex,
+	.panel-container {
+		transform: perspective(400px) rotateX(0deg) rotateY(0deg);
+		transform-style: preserve-3d;
+	}
+
+	@media (any-hover: hover) {
+		.product-card:hover .panel-content {
+			transform: translateZ(120px) scale(1.1);
+			transform-style: preserve-3d;
+			overflow-wrap: break-word;
+			transition: all 0.5s;
+			position: relative;
+			left: 65px;
+			transition: all 0.5s;
+		}
+		.specialization__card:hover .panel-content {
+			transform: translateZ(100px) scale(0.8);
+			transform-style: preserve-3d;
+			overflow-wrap: break-word;
+			transition: all 0.5s;
+			.sub-title,
+			.text {
+				transition: all 0.5s;
+			}
+		}
+	}
+	.product-card .panel-content,
+	.specialization__card .panel-content {
+		left: 0;
+		position: relative;
+		transition: all 0.5s;
+		.sub-title,
+		.text {
+			transition: all 0.5s;
+		}
+	}
+}

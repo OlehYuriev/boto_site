@@ -1,0 +1,34 @@
+//animation create-block*************************************************************************
+.create__content._anim-items .anim-left {
+	position: relative;
+	left: -50px;
+	opacity: 0;
+}
+
+.create__content._anim-items .anim-bottom {
+	transform: translate(0, 50px);
+	opacity: 0;
+}
+.create__text {
+	overflow: hidden;
+	height: 40px;
+}
+.create__content._anim-items .anim-right {
+	position: relative;
+	left: 100px;
+	opacity: 0;
+}
+.create__content._anim-items._active-animation .anim-bottom {
+	transform: translate(0, 0);
+	transition: transform 1.2s ease 2.6s, opacity 0.4s ease 2.6s;
+	opacity: 1;
+}
+.create__content._anim-items._active-animation .create__link.anim-bottom {
+	transition: transform 1.2s ease 2.8s, opacity 2s ease 2.8s;
+}
+.create__content._anim-items._active-animation .anim-right,
+.create__content._anim-items._active-animation .anim-left {
+	opacity: 1;
+	left: 0;
+	transition: left 1.2s ease 2.4s, opacity 2s 2.4s;
+}

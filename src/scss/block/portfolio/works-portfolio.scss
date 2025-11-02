@@ -1,0 +1,268 @@
+/*animation*************************************************/
+
+.works-portfolio {
+	@include adaptiv-value-2("margin-top", 120, 80, 1920, 992);
+	margin-top: 120px;
+	&:first-of-type {
+		margin: 0;
+	}
+}
+
+._heart-color {
+	stroke: #fff;
+	transition: all 0.2s linear 0.2s;
+}
+.our-works.works-portfolio .info__items {
+	@extend %gap;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-template-rows: 464px 464px;
+	grid-template-areas:
+		" p-5 p-2 p-1 "
+		"p-4 p-4 p-3";
+
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		grid-template-rows: repeat(2, calc(331px + (464 - 331) * ((100vw - 1366px) / (1920 - 1366))));
+	}
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		grid-template-rows: repeat(2, calc(210px + (331 - 210) * ((100vw - 992px) / (1366 - 992))));
+	}
+	@media (min-width: 767px) and (max-width: 991.98px) {
+		grid-template-rows: repeat(2, calc(227px + (300 - 227) * ((100vw - 768px) / (991 - 768))));
+		grid-template-columns: 1fr 1fr 1fr;
+		grid-template-areas:
+			" p-5 p-2 p-1"
+			"p-4 p-4 p-3 ";
+	}
+	@media (min-width: 576px) and (max-width: 767.98px) {
+		grid-template-rows: repeat(3, calc(257px + (352 - 257) * ((100vw - 576px) / (767 - 576))));
+		grid-template-columns: 1fr 1fr;
+		grid-template-areas:
+			"  p-2 p-2"
+			" p-4 p-4"
+			"p-3 p-1";
+	}
+}
+
+.works-portfolio .reviews__clients {
+	margin-top: 0;
+	height: 100%;
+	border: none;
+}
+
+.works-portfolio .clients__number p {
+	font-size: 22px;
+	font-weight: bold;
+	margin-top: 10px;
+
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(16px + (22 - 16) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		font-size: calc(13px + (16 - 13) * ((100vw - 992px) / (1365 - 992)));
+	}
+	@media (max-width: 1365.98px) {
+		font-size: 13px;
+	}
+}
+
+.works-portfolio .clients__text {
+	@include montserrat(900, 50px, 100%);
+	color: #fff;
+	max-width: 100%;
+	margin-top: 20px;
+
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(36px + (50 - 36) * ((100vw - 1366px) / (1920 - 1366)));
+		margin-top: calc(15px + (20 - 15) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		font-size: calc(20px + (36 - 20) * ((100vw - 992px) / (1365 - 992)));
+		margin-top: 15px;
+	}
+	@media (max-width: 1365.98px) {
+		font-size: 20px;
+		margin-top: 15px;
+	}
+}
+
+.works-portfolio .clients__watch a {
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		font-size: calc(10px + (14 - 10) * ((100vw - 992px) / (1365 - 992)));
+	}
+	@media (min-width: 768px) and (max-width: 991.98px) {
+		font-size: 12px;
+	}
+}
+.works-portfolio .icon-long-sparow-right.clients__sparow-img::before {
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		font-size: calc(10px + (12 - 10) * ((100vw - 992px) / (1365 - 992)));
+	}
+}
+.works-portfolio .clients__cirkle {
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		width: calc(85px + (100 - 85) * ((100vw - 992px) / (1365 - 992)));
+		height: calc(85px + (100 - 85) * ((100vw - 992px) / (1365 - 992)));
+	}
+}
+.works-portfolio .clients__sparow-img {
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		bottom: calc(40px + (49 - 40) * ((100vw - 992px) / (1365 - 992)));
+		right: calc(43px + (47 - 43) * ((100vw - 992px) / (1365 - 992)));
+	}
+}
+.works-portfolio .clients__watch {
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		bottom: calc(18px + (30 - 18) * ((100vw - 992px) / (1365 - 992)));
+	}
+	@media (min-width: 768px) and (max-width: 991.98px) {
+		bottom: 29px;
+	}
+}
+.works-portfolio .info__content {
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		bottom: calc(20px + (30 - 20) * ((100vw - 992px) / (1365 - 992)));
+		left: calc(20px + (30 - 20) * ((100vw - 992px) / (1365 - 992)));
+	}
+}
+
+.works-portfolio .clients__heart {
+	top: 0;
+	left: 0;
+	max-height: 195px;
+	margin-top: 30px;
+	max-width: 171px;
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		max-width: calc(130px + (171 - 130) * ((100vw - 1366px) / (1920 - 1366)));
+		max-height: calc(140px + (195 - 140) * ((100vw - 1366px) / (1920 - 1366)));
+		margin-top: calc(20px + (30 - 20) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		max-width: calc(90px + (130 - 90) * ((100vw - 992px) / (1365 - 992)));
+		max-height: calc(80px + (140 - 80) * ((100vw - 992px) / (1365 - 992)));
+		margin-top: 10px;
+	}
+	@media (min-width: 768px) and (max-width: 991.98px) {
+		max-width: calc(90px + (100 - 90) * ((100vw - 768px) / (991 - 768)));
+		max-height: calc(70px + (100 - 70) * ((100vw - 768px) / (991 - 768)));
+		margin-top: 20px;
+	}
+}
+
+//crm-sistem**************
+
+.works-portfolio .clients__text .clients__text-lowercase {
+	text-transform: lowercase;
+}
+
+//mobile-app
+.works-portfolio.portfolio-mobile-app .info__items {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-template-rows: 464px;
+
+	grid-template-areas: " info-works  tbt-broker tbt-broker";
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		grid-template-rows: calc(331px + (464 - 331) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		grid-template-rows: calc(210px + (331 - 210) * ((100vw - 992px) / (1366 - 992)));
+	}
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		grid-template-rows: calc(210px + (331 - 210) * ((100vw - 992px) / (1366 - 992)));
+	}
+	@media (min-width: 767px) and (max-width: 991.98px) {
+		grid-template-columns: 1fr 1fr 1fr;
+		grid-template-rows: calc(227px + (300 - 227) * ((100vw - 768px) / (991 - 768)));
+		grid-template-areas: " info-works  tbt-broker tbt-broker";
+	}
+	@media (min-width: 576px) and (max-width: 767.98px) {
+		grid-template-rows: repeat(1, calc(257px + (352 - 257) * ((100vw - 576px) / (767 - 576))));
+		grid-template-columns: 1fr;
+		grid-template-areas: " tbt-broker";
+	}
+}
+
+.tbt-broker .info__title,
+.tbt-broker .info__text {
+	color: $black;
+}
+.title-mobile {
+	display: none;
+}
+.mobile-link__portfolio {
+	display: none;
+}
+
+//media*******************************
+
+@media (max-width: 991.98px) {
+	.title-desctop {
+		display: none;
+	}
+	.title-mobile {
+		display: block;
+	}
+	.works-portfolio {
+		margin-top: 100px;
+		&:first-of-type {
+			margin-top: 10px;
+		}
+	}
+}
+
+@media (max-width: 767.98px) {
+	.portfolio .info-works {
+		display: none;
+	}
+
+	.mobile-link__portfolio {
+		display: flex;
+		margin-top: 20px;
+	}
+	#portdolio-all-works {
+		margin-top: $margin30px;
+	}
+	.mobile-link__portfolio-buttom {
+		display: flex;
+		border: 1px solid $black;
+		box-sizing: border-box;
+		border-radius: 5px;
+		justify-content: center;
+		align-items: center;
+		height: 49px;
+		width: 100%;
+		& .icon-sparow-right {
+			margin-left: 20px;
+		}
+		& span {
+			font-weight: 600;
+		}
+		& .icon-sparow-right::before {
+			color: $black;
+		}
+	}
+}
+@media (max-width: 575.98px) {
+	.our-works.works-portfolio .info__items {
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-rows: repeat(4, 336px);
+		gap: 20px;
+		grid-template-areas:
+			"  p-1 "
+			"  p-2"
+			" p-3"
+			" p-4";
+	}
+
+	/*mobile-app-----------------*/
+
+	.works-portfolio.portfolio-mobile-app .info__items {
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-rows: 336px;
+		gap: 20px;
+		grid-template-areas: "  tbt-broker ";
+	}
+}

@@ -1,0 +1,15 @@
+//header-block
+.online-stores {
+	.medical-development__text {
+		max-width: auto;
+		.text {
+			max-width: 18.2em;
+		}
+	}
+
+	@media (max-width: 575.98px) {
+		.medical-development__img img {
+			object-position: 90%;
+		}
+	}
+}

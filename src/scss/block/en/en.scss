@@ -1,0 +1,12 @@
+html[lang="en"] {
+	.create__link {
+		@include adaptiv-value-2("width", 225, 150, 1920, 1366);
+		width: 220px;
+		@media (max-width: 1365.98px) {
+			width: 150px;
+		}
+		@media (max-width: 991.98px) {
+			width: 170px;
+		}
+	}
+}

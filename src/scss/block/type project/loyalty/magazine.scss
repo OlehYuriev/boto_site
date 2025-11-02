@@ -1,0 +1,121 @@
+.evaluation {
+	&__body-container {
+		display: flex;
+		@extend %gap;
+		@media (max-width: 767.98px) {
+			flex-direction: column;
+		}
+	}
+}
+
+.item-evaluation {
+	background: #459cd1;
+	border-radius: 10px;
+	display: flex;
+	flex: 1 1 55%;
+	align-items: center;
+
+	position: relative;
+	overflow: hidden;
+	@media (max-width: 767.98px) {
+		flex-direction: column;
+	}
+	&__content {
+		flex: 1 1 60%;
+		margin: 30px 20px 0 0px;
+	}
+
+	&__text {
+		transform: translate(0, -10px);
+		@include adaptiv-value-2("font-size", 20, 14, 1920, 1366);
+		font-size: 20px;
+		line-height: 140%;
+		color: #fcfcfc;
+		padding-left: 2em;
+		max-width: 17.1em;
+		@media (max-width: 991.98px) {
+			font-size: 14px;
+			transform: translate(0, 0);
+		}
+	}
+
+	&__img {
+		flex: 1 1 40%;
+		img {
+			@include adaptiv-value-2("max-height", 228, 150, 1920, 1366);
+			max-height: 228px;
+			position: absolute;
+			bottom: 0;
+			right: 20px;
+			@media (max-width: 991.98px) {
+				position: relative;
+				max-height: 200px;
+				bottom: -10px;
+			}
+			@media (max-width: 575.98px) {
+				max-width: 100%;
+				right: 40px;
+			}
+		}
+	}
+}
+.evaluation-img {
+	overflow: hidden;
+	flex: 1 1 45%;
+	position: relative;
+	border-radius: 10px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	img {
+		max-width: 100%;
+	}
+}
+@media (max-width: 991.98px) {
+	.evaluation-img_display_none {
+		display: none;
+	}
+}
+
+.evaluation-img_backgound_grey {
+	background: #f3f3f3;
+}
+//nearby-stores*************************************************************
+.nearby-stores__itrm-img {
+	background: #459cd1;
+	img {
+		position: absolute;
+		bottom: -10px;
+		right: -5px;
+		@media (max-width: 767.98px) {
+			position: relative;
+			right: -10px;
+		}
+	}
+}
+
+.nearby-stores {
+	flex: 1 1 55%;
+	display: flex;
+	flex-direction: column;
+	@extend %gap;
+	&__content {
+		flex: 1 1 auto;
+	}
+
+	&__text {
+		@include adaptiv-value-2("font-size", 20, 14, 1920, 375);
+		font-size: 20px;
+		line-height: 140%;
+		color: #161819;
+	}
+
+	&__img {
+		border-radius: 10px;
+
+		img {
+			width: 100%;
+			height: 100%;
+		}
+	}
+}

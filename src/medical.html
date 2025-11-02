@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>Medical</title>
+</head>
+
+<body>
+	<div class="wraper">
+
+		@@include('block/_header.html')
+		@@include('block/_modal-form.html')
+		@@include('block/_modal-header.html')
+
+		<main class="main medical">
+
+
+			<div class="block">
+
+				<div class="scrol-sit-bar">
+					<div class="scrol__bar">
+						@@include('block/expertise/_medical-site-bar.html')
+					</div>
+					<div class="scrol__blocks">
+						@@include('block/expertise/medical/_medical-development.html')
+						@@include('block/expertise/medical/_medical-why.html')
+						@@include('block/expertise/medical/_medical-product.html')
+						@@include('block/expertise/medical/_medical-portal.html')
+						@@include('block/expertise/medical/_medical-technologies.html')
+						@@include('block/expertise/medical/_medical-questions.html')
+						@@include('block/expertise/_other-projects.html',{
+						"title1": '<span class="anim-title" data-lng-other-projects1="">Проекти</span>',
+						"title2": '<span class="anim-title" data-lng-other-projects2="">по</span>',
+						"title3": '<span class="anim-title" data-lng-other-projects3="">напрямку</span>',
+						"title4": '<span class="anim-title" data-lng-other-projects-medical1="">медицина</span>',
+						"title5": '<span class="anim-title" data-lng-other-projects-medical2=""></span>',
+						"title6": '<span class="anim-title" data-lng-other-projects-medical3=""></span>',
+						"title7": '',
+						})
+						@@include('block/_block-form.html')
+					</div>
+				</div>
+
+			</div>
+		</main>
+
+		@@include('block/_footer.html')
+
+	</div>
+
+
+	<script src="js/script.min.js"></script>
+</body>
+
+</html>

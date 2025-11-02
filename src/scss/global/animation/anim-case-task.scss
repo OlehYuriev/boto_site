@@ -1,0 +1,42 @@
+//animation case task**************************************************************
+._anim-items ._case-task {
+	transform: translate(0, 100px);
+	opacity: 0;
+}
+._anim-items._active-animation ._case-task {
+	transform: translate(0, 0);
+	opacity: 1;
+}
+._anim-items._active-animation ._case-task:nth-of-type(1) {
+	transition: transform 0.6s ease 0.2s, opacity 1s 0.2s;
+}
+._anim-items._active-animation ._case-task:nth-of-type(2) {
+	transition: transform 0.6s ease 1.2s, opacity 1s 1.2s;
+}
+
+._anim-items ._anim-list {
+	transform: translate(-100px, 0);
+	opacity: 0;
+}
+._anim-items._active-animation ._anim-list {
+	transform: translate(0, 0);
+	opacity: 1;
+}
+._anim-items._active-animation ._anim-list:nth-of-type(1) {
+	transition: transform 0.6s ease 0.4s, opacity 1s 0.4s;
+}
+._anim-items._active-animation ._anim-list:nth-of-type(2) {
+	transition: transform 0.6s ease 0.6s, opacity 1s 0.6s;
+}
+._anim-items._active-animation ._anim-list:nth-of-type(3) {
+	transition: transform 0.6s ease 0.8s, opacity 1s 0.8s;
+}
+._anim-items._active-animation ._anim-list:nth-of-type(4) {
+	transition: transform 0.6s ease 1s, opacity 1s 1s;
+}
+._anim-items._active-animation ._anim-list:nth-of-type(5) {
+	transition: transform 0.6s ease 1.2s, opacity 1s 1.2s;
+}
+._anim-items._active-animation ._anim-list:nth-of-type(6) {
+	transition: transform 0.6s ease 1.4s, opacity 1s 1.4s;
+}

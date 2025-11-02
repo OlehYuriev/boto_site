@@ -1,0 +1,85 @@
+.online-stores {
+	.tech-solution__item-container {
+		@include adaptiv-value-2("padding-left", 40, 20, 1920, 992);
+		@include adaptiv-value-2("padding-right", 40, 20, 1920, 992);
+		@include adaptiv-value-2("padding-top", 60, 30, 1920, 992);
+		padding: 60px 40px 30px 40px;
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		height: auto;
+		height: calc(100% - 90px);
+		@media (max-width: 1920px) {
+			height: calc(100% - (60px + (90 - 60) * ((100vw - 992px) / (1920 - 992))));
+		}
+		@media (max-width: 767.98px) {
+			padding: 50px 30px 30px 30px;
+			height: initial;
+		}
+	}
+	.tech-solution__item-1 {
+		.tech-solution__imges-items {
+			@media (max-width: 767.98px) {
+				grid-template-rows: repeat(1, 60px);
+			}
+		}
+	}
+	.tech-solution__content-container {
+		padding: 0;
+	}
+
+	.tech-solution {
+		&__imges {
+			margin-top: 50px;
+			@media (max-width: 991.98px) {
+				margin-top: 40px;
+			}
+		}
+		&__imges-items {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			grid-template-rows: 85px 85px;
+			@media (max-width: 1920px) {
+				grid-template-rows: repeat(2, calc(50px + (85 - 55) * ((100vw - 1366px) / (1920 - 1366))));
+			}
+			gap: 10px;
+			@media (max-width: 1399.98px) {
+				grid-template-columns: 1fr;
+				grid-template-rows: repeat(4, 70px);
+			}
+			@media (max-width: 767.98px) {
+				grid-template-columns: 1fr 1fr;
+				grid-template-rows: repeat(2, 60px);
+			}
+			@media (max-width: 575.98px) {
+				display: initial;
+			}
+		}
+
+		&__img {
+			background: #f8f8f8;
+			border-radius: 10px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			@media (max-width: 575.98px) {
+				margin-top: 10px;
+				height: 67px;
+				&:first-of-type {
+					margin-top: 0;
+				}
+			}
+			.tech-solution__img-container {
+				@media (max-width: 1699.98px) {
+					transform: scale(0.7);
+				}
+				@media (max-width: 1399.98px) {
+					transform: scale(0.8);
+				}
+				@media (max-width: 767.98px) {
+					transform: scale(0.9);
+				}
+			}
+		}
+	}
+}

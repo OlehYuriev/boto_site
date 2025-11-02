@@ -1,0 +1,85 @@
+/***************************pod-header************************/
+
+.the-pod {
+	& .astra-sub-header__result-container {
+		@include adaptiv-value-2("left", 130, 20, 1365, 375);
+	}
+	& .astra-fon {
+		object-fit: cover;
+		object-position: 90%;
+	}
+}
+/**********************************************************************************************************
+************************************************pod about-company************************************/
+.the-pod {
+	& .astra-about__content-border {
+		background: #1218d0;
+	}
+
+	& .astra-about__body {
+		background: url(../img/case-clients/the-pod/about-company.png) right;
+		@media (max-width: 767.98px) {
+			height: 548px;
+			background: url(../img/case-clients/the-pod/about-company.png) right/ cover;
+		}
+		& .astra-about__content {
+			background: rgba(0, 0, 0, 0.7);
+			@media (max-width: 767.98px) {
+				height: 306px;
+			}
+		}
+
+		& .astra-about__text {
+			max-width: 395px;
+		}
+	}
+}
+
+/**********************************************************************************************************
+************************************************ pod astra-task************************************/
+
+.the-pod {
+	.astra-task__list {
+		max-width: 842px;
+	}
+	.astra-task__lists li::before {
+		background: #151515;
+	}
+}
+
+/**********************************************************************************************************
+************************************************ solution astra-task************************************/
+
+.the-pod {
+	& .astra-task-solution__body {
+		background: #151515;
+	}
+
+	& .astra-task-solution__text {
+		@include adaptiv-value-2("max-width", 609, 450, 1920, 1366);
+		max-width: 609px;
+		@media (max-width: 1365.98px) {
+			max-width: 450px;
+		}
+	}
+
+	.kleibet-solution__left {
+		@include adaptiv-value-2("right", 115, 30, 1920, 992);
+		right: 115px;
+
+		@media (max-width: 991.98px) {
+			right: 30px;
+		}
+		@media (max-width: 767.98px) {
+			bottom: -4px;
+		}
+		@media (max-width: 419.98px) {
+			right: 0;
+		}
+		@media (max-width: 370.98px) {
+			width: auto;
+			max-width: 100%;
+			right: 15px;
+		}
+	}
+}

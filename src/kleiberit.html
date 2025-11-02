@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>kleiberit</title>
+</head>
+
+<body>
+	<div class="wraper ">
+
+		@@include('block/_header.html')
+		@@include('block/_modal-form.html')
+		@@include('block/_modal-header.html')
+		@@include('block/case-clients/kleiberit/_modal-kleiberit.html')
+
+
+		<main class="main kleiberit">
+			<div class="container">
+				@@include('block/case-clients/kleiberit/_kleiberit-header-blocks.html')
+			</div>
+			@@include('block/case-clients/kleiberit/_slider-kleiberit.html')
+			@@include('block/case-clients/kleiberit/_kleibert-admin.html')
+			@@include('block/case-clients/_astra__works.html')
+
+
+
+			<div class="astra-container-form">
+				<div class="container">
+					@@include('block/_block-form.html')
+				</div>
+			</div>
+		</main>
+
+		@@include('block/_footer.html')
+
+	</div>
+
+
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js"></script>
+	<script src="js/script.min.js"></script>
+</body>
+
+</html>

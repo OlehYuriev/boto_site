@@ -1,0 +1,27 @@
+.about-company-page .about-company-site-bar li:nth-of-type(1) {
+	@extend %active-site-bar;
+	& a {
+		color: #343745;
+	}
+}
+
+.about-company-clients .about-company-site-bar li:nth-of-type(2) {
+	@extend %active-site-bar;
+	& a {
+		color: #343745;
+	}
+}
+
+.about-company-reviews .about-company-site-bar li:nth-of-type(3) {
+	@extend %active-site-bar;
+	& a {
+		color: #343745;
+	}
+}
+
+.career-page .about-company-site-bar li:nth-of-type(4) {
+	@extend %active-site-bar;
+	& a {
+		color: #343745;
+	}
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>insurance-company</title>
+</head>
+
+<body>
+	<div class="wraper insurance-company">
+
+		@@include('block/_header.html')
+		@@include('block/_modal-form.html')
+		@@include('block/_modal-header.html')
+
+		<main class="main ">
+
+
+			<div class="block">
+
+				<div class="scrol-sit-bar">
+					<div class="scrol__bar">
+						@@include('block/expertise/_medical-site-bar.html')
+					</div>
+					<div class="scrol__blocks">
+						@@include('block/expertise/insurance company/_header-block.html')
+						@@include('block/expertise/insurance company/_why-busines.html')
+						@@include('block/expertise/insurance company/_insurance-product.html')
+						@@include('block/expertise/insurance company/_solution.html')
+						@@include('block/expertise/insurance company/_qustions.html')
+						@@include('block/expertise/_other-projects.html',{
+						"title1": '<span class="anim-title" data-lng-other-projects1="">Проекти</span>',
+						"title2": '<span class="anim-title" data-lng-other-projects2="">по</span>',
+						"title3": '<span class="anim-title" data-lng-other-projects3="">напрямку</span>',
+						"title4": '<span class="anim-title" data-lng-other-insurance-companies1="">страхових</span>',
+						"title5": '<span class="anim-title" data-lng-other-insurance-companies2=""> компаній</span>',
+						"title6": '<span class="anim-title" data-lng-other-insurance-companies3=""></span>',
+						"title7": '<span class="anim-title" data-lng-other-insurance-companies4=""></span>',
+						})
+
+						@@include('block/_block-form.html')
+
+					</div>
+				</div>
+
+			</div>
+		</main>
+
+		@@include('block/_footer.html')
+
+	</div>
+
+
+	<script src="js/script.min.js"></script>
+</body>
+
+</html>

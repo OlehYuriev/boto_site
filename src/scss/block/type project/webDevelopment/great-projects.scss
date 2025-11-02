@@ -1,0 +1,294 @@
+.great-projects {
+	@extend %marginBlock-80px;
+
+	&__body {
+		@extend %marginFromTitle;
+
+		@include font(500, 140%, 18px, #fff);
+	}
+
+	&__items {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: repeat(3, auto);
+		@extend %gap;
+		@media (max-width: 767.98px) {
+			grid-template-columns: 1fr;
+			grid-template-rows: repeat(6, auto);
+		}
+	}
+
+	&__item {
+		border-radius: 10px;
+		position: relative;
+		overflow: hidden;
+	}
+
+	&__item-container {
+		@include adaptiv-value-2("padding", 40, 15, 1920, 992);
+		padding: 40px;
+		@media (max-width: 991.98px) {
+			padding: 40px 30px;
+		}
+		@media (max-width: 575.98px) {
+			padding: 40px 0 30px 0;
+		}
+	}
+	&__content {
+		@media (max-width: 575.98px) {
+			padding: 0 30px;
+		}
+	}
+	&__icon {
+		&::before {
+			@include adaptiv-value-2("font-size", 55, 30, 1920, 992);
+			color: #fff;
+			font-size: 55px;
+			@media (max-width: 991.98px) {
+				font-size: 50px;
+			}
+		}
+	}
+	&__img {
+		@include adaptiv-value-2("margin-top", 40, 10, 1920, 992);
+		text-align: center;
+		margin-top: 40px;
+		@media (max-width: 991.98px) {
+			margin-top: 30px;
+		}
+		& img {
+			width: 612px;
+			max-width: 100%;
+		}
+	}
+
+	&__title {
+		@include adaptiv-value-2("margin-top", 20, 0, 1920, 992);
+		margin-top: 20px;
+		@media (max-width: 991.98px) {
+			margin-top: 20px;
+		}
+	}
+
+	&__name {
+		@include adaptiv-value-2("font-size", 16, 11, 1920, 992);
+		font-weight: normal;
+		font-size: 16px;
+		@media (max-width: 991.98px) {
+			font-size: 14px;
+		}
+	}
+
+	&__name-company {
+		@include adaptiv-value-2("font-size", 24, 18, 1920, 992);
+		font-weight: bold;
+		font-size: 24px;
+		line-height: 100%;
+		@media (max-width: 991.98px) {
+			font-size: 22px;
+		}
+	}
+
+	&__text {
+		@include adaptiv-value-2("max-width", 635, 500, 1920, 1366);
+		@include adaptiv-value-2("margin-top", 30, 10, 1920, 992);
+		margin-top: 30px;
+		min-height: 96px;
+
+		max-width: 635px;
+		@media (max-width: 991.98px) {
+			margin-top: 30px;
+			min-height: 140px;
+		}
+		@media (max-width: 767.98px) {
+			grid-template-columns: 1fr;
+			max-width: 100%;
+			min-height: auto;
+		}
+		& p {
+			@include adaptiv-value-2("font-size", 18, 13, 1920, 1366);
+			@include adaptiv-value-2("font-size", 14, 12, 1365, 992);
+			font-size: 18px;
+			line-height: 1.38em;
+			@media (max-width: 1365.98px) {
+				font-size: 12px;
+			}
+			@media (max-width: 991.98px) {
+				font-size: 14px;
+			}
+		}
+	}
+	&__item-1 {
+		background: linear-gradient(147.87deg, #e37e6c 0%, #faa99a 100%);
+	}
+
+	&__item-2 {
+		background: linear-gradient(147.87deg, #e3004f 0%, #fd659a 100%);
+	}
+	&__item-3 {
+		background: linear-gradient(328.56deg, #ff8c47 0%, #f75b5f 100.57%);
+	}
+	&__item-4 {
+		background: linear-gradient(148.94deg, #519025 0%, #87db4c 100%);
+		position: relative;
+		& .great-projects__item-container {
+			@media (max-width: 767.98px) {
+				padding-bottom: 0;
+			}
+		}
+		& .great-projects__img {
+			position: absolute;
+			bottom: -10px;
+			@media (max-width: 767.98px) {
+				position: relative;
+			}
+			& img {
+				@include adaptiv-value-2("width", 503, 250, 1920, 992);
+				width: 503px;
+				@media (max-width: 991.98px) {
+					width: 300px;
+					position: relative;
+					left: 20px;
+					left: calc(-40px + (20 - (-40)) * ((100vw - 768px) / (992 - 768)));
+				}
+				@media (max-width: 767.98px) {
+					width: 400px;
+					max-width: 100%;
+					left: -50px;
+				}
+				@media (max-width: 767.98px) {
+					left: -38px;
+				}
+			}
+		}
+	}
+	&__item-5 {
+		background: linear-gradient(98.01deg, #c11718 0%, #ff494a 100%);
+	}
+
+	&__item-6 {
+		background: linear-gradient(90.36deg, #275efe 0%, #81a1ff 100%);
+
+		.great-projects__item-container {
+			@include adaptiv-value-2("padding-top", 80, 30, 1920, 992);
+			@include adaptiv-value-2("padding-right", 50, 30, 1920, 992);
+			@include adaptiv-value-2("padding-left", 50, 30, 1920, 992);
+			//991
+			@include adaptiv-value-2("padding-right", 40, 30, 991, 375);
+			@include adaptiv-value-2("padding-left", 40, 30, 991, 375);
+			@include adaptiv-value-2("padding-top", 60, 50, 991, 375);
+			padding: 80px 50px;
+			@media (max-width: 991.98px) {
+				padding-bottom: 30px;
+			}
+		}
+		.great-projects__text {
+			@include adaptiv-value-2("margin-top", 40, 30, 1920, 992);
+			@include adaptiv-value-2("max-width", 515, 400, 1920, 1366);
+			@include adaptiv-value-2("margin-top", 40, 30, 991, 375);
+			max-width: 515px;
+			min-height: auto;
+			margin-top: 40px;
+			@media (max-width: 1365.98px) {
+				max-width: 100%;
+			}
+			@media (max-width: 991.98px) {
+				max-width: 290px;
+			}
+			@media (max-width: 991.98px) {
+				max-width: 500px;
+			}
+		}
+		.great-projects__img {
+			@media (max-width: 767.98px) {
+				margin-top: 15px;
+			}
+			& img {
+				@include adaptiv-value-2("width", 323, 140, 1920, 992);
+				@include adaptiv-value-2("right", 100, 30, 1920, 992);
+				@include adaptiv-value-2("width", 170, 140, 991, 768);
+				width: 323px;
+				position: absolute;
+				top: 40%;
+				right: 100px;
+				@media (max-width: 991.98px) {
+					position: relative;
+					right: 0;
+					top: 0;
+				}
+				@media (max-width: 767.98px) {
+					width: 211px;
+				}
+			}
+		}
+	}
+
+	&__item-title {
+		@include adaptiv-value-2("font-size", 50, 28, 1920, 992);
+		@include adaptiv-value-2("font-size", 35, 28, 991, 375);
+		@include montserrat(900, 50px, 120%);
+		color: #fff;
+	}
+
+	&__link {
+		@include adaptiv-value-2("margin-top", 60, 40, 1920, 992);
+		margin-top: 60px;
+		@media (max-width: 767.98px) {
+			margin-top: 15px;
+		}
+	}
+	&__buttom {
+		@include adaptiv-value-2("height", 49, 32, 1920, 992);
+		@include adaptiv-value-2("width", 213, 130, 1920, 992);
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		width: 213px;
+		height: 49px;
+		border-radius: 5px;
+		@media (any-hover: hover) {
+			&:hover {
+				background: $black;
+			}
+		}
+		@media (max-width: 991.98px) {
+			height: 49px;
+			width: 100%;
+		}
+		& span {
+			@include adaptiv-value-2("font-size", 16, 12, 1920, 992);
+			@include font(600, 1.1875em, 16px, $black);
+			@media (max-width: 991.98px) {
+				font-size: 16px;
+			}
+		}
+	}
+}
+
+/*************************************************web dev questions********************************************/
+
+.web-development .medical-questions__item-text .text {
+	@media (max-width: 575.98px) {
+		max-width: 206px;
+	}
+}
+
+.web-development .development__text {
+	@include adaptiv-value-2("font-size", 20, 16, 1920, 992);
+	@include font(500, 140%, 20px, $black);
+	@media (max-width: 991.98px) {
+		.medical-portal__text P {
+			font-size: 18px;
+		}
+	}
+}
+
+.web-development .medical-questions__body {
+	margin-top: 50px;
+	@extend %marginFromTitle;
+}
+
+.web-development .medical-questions__items {
+	@include adaptiv-value-2("margin-top", 80, 30, 1920, 375);
+	margin-top: 80px;
+}

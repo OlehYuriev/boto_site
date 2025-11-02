@@ -1,0 +1,64 @@
+.public-agreement-page {
+	max-width: 1410px;
+	margin: 0 auto;
+}
+
+.public-agreement {
+	@extend %marginBlock-100px;
+
+	ol {
+		counter-reset: li;
+	}
+
+	li:before {
+		counter-increment: li;
+		content: counters(li, ".") ". ";
+	}
+
+	&__sub-lists {
+		margin-top: 1.5em;
+	}
+	&__title {
+		@extend %marginBlock-80px;
+		&:first-of-type {
+			margin-top: 0;
+		}
+		@include adaptiv-value-2("font-size", 40, 21, 1920, 375);
+		font-size: 40px;
+	}
+
+	&__body {
+		@extend %marginFromTitle;
+	}
+	&__link {
+		color: $orange;
+		@media (any-hover: hover) {
+		}
+	}
+	&__items {
+		margin-top: 1.5em;
+		padding-left: 0;
+	}
+	&__item {
+		@include adaptiv-value-2("font-size", 20, 16, 1920, 375);
+		margin-top: 0.2em;
+		font-size: 20px;
+		line-height: 140%;
+		color: #343745;
+	}
+
+	&__text {
+		text-transform: none;
+		font-family: Gilroy;
+		font-style: normal;
+		font-weight: 500;
+		@include adaptiv-value-2("font-size", 20, 16, 1920, 375);
+		margin-top: 1.5em;
+		font-size: 20px;
+		line-height: 140%;
+		color: #343745;
+		&:first-of-type {
+			margin-top: 0;
+		}
+	}
+}

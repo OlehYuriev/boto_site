@@ -1,0 +1,6 @@
+.web-development .type-project li:nth-of-type(1) {
+	@extend %active-site-bar;
+	& a {
+		color: $black;
+	}
+}

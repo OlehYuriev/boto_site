@@ -1,0 +1,21 @@
+.online-stores main {
+	.medical-product {
+		@include adaptiv-value-2("margin-top", 80, 50, 1920, 1366);
+		@include adaptiv-value-2("margin-top", 50, 40, 1365, 992);
+		margin-top: 80px;
+		@media (max-width: 991.98px) {
+			margin-top: 35px;
+		}
+	}
+	.medical-product__item-content {
+		justify-content: center;
+	}
+	.medical-product__text {
+		max-width: 51.25em;
+	}
+	@media (min-width: 1200px) {
+		.medical-product__text p {
+			margin-top: 40px;
+		}
+	}
+}

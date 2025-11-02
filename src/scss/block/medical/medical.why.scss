@@ -1,0 +1,148 @@
+.medical-why {
+	@extend %marginBlock-80px;
+}
+.why-business {
+	&__body {
+		@extend %marginFromTitle;
+	}
+
+	&__items {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: 1fr 1fr;
+		@extend %gap;
+		@media (max-width: 1249.98px) {
+			grid-template-columns: 1fr;
+			grid-template-rows: repeat(4, auto);
+		}
+	}
+
+	&__item {
+		border: 1px solid #dddddd;
+		border-radius: 10px;
+		position: relative;
+		display: flex;
+	}
+
+	&__icon {
+		position: absolute;
+		display: inline-flex;
+		align-items: center;
+		width: 80px;
+		height: 34px;
+
+		left: -80px;
+		@include adaptiv-value-2("left", -80, -55, 1920, 992);
+		@media (max-width: 1249.98px) {
+			left: -60px;
+		}
+	}
+
+	&__item-container {
+		@include adaptiv-value-2("padding-top", 60, 30, 1920, 992);
+		@include adaptiv-value-2("padding-bottom", 60, 30, 1920, 992);
+		@include adaptiv-value-2("padding-left", 140, 80, 1920, 992);
+
+		display: flex;
+		align-items: flex-start;
+		padding: 60px 20px 50px 140px;
+		@media (max-width: 991.98px) {
+			padding: 38px 20px 30px 80px;
+		}
+	}
+
+	&__content {
+		@include adaptiv-value-2("max-width", 490, 420, 1920, 1366);
+
+		max-width: 490px;
+	}
+
+	&__text {
+		@include adaptiv-value-2("margin-top", 40, 20, 1920, 375);
+		margin-top: 40px;
+	}
+}
+.sub-title.why__title-img {
+	@include adaptiv-value-2("font-size", 20, 18, 1920, 1366);
+	font-size: 20px;
+	display: flex;
+	align-items: center;
+	position: relative;
+	@media (max-width: 1365.98px) {
+		font-size: 18px;
+	}
+}
+.why-business__text.text {
+	@include adaptiv-value-2("font-size", 18, 16, 1920, 1366);
+	@include adaptiv-value-2("font-size", 16, 12, 1365, 992);
+
+	@media (max-width: 991.98px) {
+		font-size: 14px;
+		max-width: 427px;
+	}
+	font-size: $fz18;
+}
+.why-clients {
+	margin-top: $margin-top-pages;
+}
+
+@media (max-width: 991.98px) {
+	.why-business__item {
+		align-items: flex-start;
+	}
+}
+
+@media (max-width: 767.98px) {
+	.why-business__icon {
+		left: -55px;
+		top: 0;
+	}
+
+	.medical-why__business .sub-title {
+		line-height: 140%;
+	}
+
+	.why-business__text {
+		padding-right: 20px;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.sub-title.why__title-img {
+		font-size: 18px;
+	}
+
+	.why-business__items {
+		display: flex;
+		flex-direction: column;
+	}
+
+	.bi-5 {
+		position: relative;
+		left: -13px;
+	}
+
+	.bi-8 {
+		position: relative;
+		left: -13px;
+		top: 3px;
+	}
+}
+
+@media (max-width: 440.98px) {
+	.bi-1 {
+		top: 8px;
+	}
+}
+
+@media (max-width: 424.98px) {
+	.bi-3 {
+		top: 10px;
+	}
+}
+
+@media (max-width: 350.98px) {
+	.why-business__text {
+		top: 115px;
+	}
+}

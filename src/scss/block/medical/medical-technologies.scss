@@ -1,0 +1,45 @@
+.medical-technologies {
+	@extend %marginBlock-80px;
+	&__items {
+		@include adaptiv-value-2("gap", 40, 28, 1920, 1366);
+		@include adaptiv-value-2("gap", 28, 10, 1365, 375);
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		grid-template-rows: repeat(3, 120px);
+		gap: 40px;
+		@extend %marginFromTitle;
+		@media (max-width: 1920.98px) {
+			grid-template-rows: repeat(3, calc(100px + (120 - 100) * ((100vw - 768px) / (1920 - 768))));
+		}
+		@media (max-width: 767.98px) {
+			grid-template-columns: repeat(2, 1fr);
+			grid-template-rows: repeat(4, calc(60px + (100 - 60) * ((100vw - 375px) / (767 - 375))));
+		}
+	}
+
+	&__item {
+		background: #f3f3f3;
+		border-radius: 10px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+}
+.medical-technologies__item-container {
+	& img {
+		width: 230px;
+		@include adaptiv-value-2("width", 230, 150, 1920, 992);
+		@include adaptiv-value-2("width", 200, 120, 991, 768);
+		@include adaptiv-value-2("width", 170, 100, 767, 375);
+	}
+}
+@media (max-width: 991.98px) {
+	.medical-technologies {
+		margin-top: 100px;
+	}
+}
+@media (max-width: 767.98px) {
+	.medical-technologies__items {
+		margin-top: 30px;
+	}
+}

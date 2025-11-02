@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>404</title>
+</head>
+
+<body>
+	<div class="wraper error-page">
+
+		@@include('block/_header.html')
+		@@include('block/_modal-header.html')
+		@@include('block/_modal-form.html')
+
+		<main class="main">
+
+
+			<section class="error">
+				<div class="container">
+					<div class="error__container">
+						<div class="error__number">
+							<span>404</span>
+						</div>
+						<div class="error__img">
+							<img src="img/error.gif" alt="error">
+						</div>
+						<div class="error__content">
+							<h3 class="error__title" data-lng-error1="">Такої сторінки не існує</h3>
+							<p class="error__text" data-lng-error2="">
+								На жаль, така сторінка не існує на нашому сайті, але ви можете зв'язатися з
+								нами і ми відповімо на ваші запитання.
+							</p>
+							<a href="contacts.html" class="error__link buttons buttons_size">
+								<span class="button-statick" data-lng-error3="">Зв’язатись з нами</span>
+								<span class="button-hover" data-lng-error3="">Зв’язатись з нами</span>
+								<span></span>
+							</a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+		</main>
+		@@include('block/_footer.html')
+
+
+
+	</div>
+
+
+	<script src="js/script.min.js"></script>
+</body>
+
+</html>

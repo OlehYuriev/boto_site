@@ -1,0 +1,245 @@
+.create {
+	&__container {
+		margin-top: 185px;
+		@media (min-width: 1699px) and (max-width: 1920.98px) {
+			margin-top: calc(143px + (185 - 143) * ((100vw - 1699px) / (1920 - 1699)));
+		}
+		@media (min-width: 992px) and (max-width: 1365.98px) {
+			margin-top: calc(110px + (143 - 110) * ((100vw - 992px) / (1365 - 992)));
+		}
+		@media (min-width: 375px) and (max-width: 991.98px) {
+			margin-top: calc(165px + (210 - 165) * ((100vw - 375px) / (992 - 375)));
+		}
+
+		@media (max-width: 1699.98px) {
+			margin-top: 143px;
+		}
+		margin-top: 150px;
+
+		display: flex;
+	}
+
+	&__content {
+		position: relative;
+		z-index: 2;
+		@media (min-width: 991.98px) {
+			padding-bottom: 10px;
+		}
+	}
+
+	&__title {
+		@include montserrat(900, 65px, 110%);
+		@media (min-width: 1700px) and (max-width: 1700.98px) {
+			font-size: calc(48px + (65 - 48) * ((100vw - 1700px) / (1920 - 1700)));
+		}
+		@media (max-width: 1699.98px) {
+			font-size: 48px;
+		}
+		@media (min-width: 375px) and (max-width: 1365.98px) {
+			font-size: calc(32px + (48 - 32) * ((100vw - 375px) / (1366 - 375)));
+		}
+
+		@media (max-width: 374.98px) {
+			font-size: 32px;
+		}
+
+		& .create__title-color {
+			color: #275efe;
+		}
+	}
+
+	&__text {
+		@include font(500, 26px, 22px, #343745);
+		line-height: 1.2em;
+		margin-top: 20px;
+		@media (min-width: 1366px) and (max-width: 1920.98px) {
+			font-size: calc(14px + (22 - 14) * ((100vw - 1366px) / (1920 - 1366)));
+			margin-top: calc(14px + (20 - 14) * ((100vw - 1366px) / (1920 - 1366)));
+		}
+
+		@media (max-width: 1365.98px) {
+			font-size: 14px;
+			margin-top: 14px;
+		}
+
+		@media (max-width: 991.98px) {
+			font-size: 1rem;
+			margin-top: 20px;
+		}
+	}
+
+	&__link {
+		@include adaptiv-value-2("width", 180, 130, 1920, 1366);
+		display: inline-flex;
+		margin-top: 60px;
+		@include font(600, 1.2em, 20px, #343745);
+		position: relative;
+		left: -25px;
+		top: -5px;
+		padding: 0 25px;
+		border-radius: 26.5px;
+		height: 26px;
+		align-items: center;
+		transition: all 0.4s;
+		position: relative;
+		cursor: pointer;
+		width: 180px;
+		transition: all 0.5s;
+		@media (max-width: 1365.98px) {
+			width: 130px;
+		}
+		@media (max-width: 991.98px) {
+			width: 140px;
+			padding: 10px 25px;
+		}
+		@media (any-hover: hover) {
+			&:hover .sparow__span {
+				width: 100%;
+				transition: all 0.5s;
+				border-radius: 26.5px;
+			}
+			&:hover .icon-sparow-right1::before {
+				transition: all 0.5s;
+				color: $orange;
+			}
+		}
+
+		@media (min-width: 1366px) and (max-width: 1920.98px) {
+			font-size: calc(14px + (20 - 14) * ((100vw - 1366px) / (1920 - 1366)));
+			margin-top: calc(42px + (60 - 42) * ((100vw - 1366px) / (1920 - 1366)));
+		}
+
+		@media (max-width: 1365.98px) {
+			font-size: 0.875rem;
+		}
+		@media (max-width: 991.98px) {
+			font-size: 1rem;
+			margin-top: 30px;
+		}
+		@media (min-width: 375px) and (max-width: 1365.98px) {
+			margin-top: calc(30px + (50 - 30) * ((100vw - 375px) / (1366 - 375)));
+		}
+		.create__estimate {
+			position: relative;
+			z-index: 2;
+		}
+
+		& span {
+			pointer-events: none;
+		}
+	}
+}
+.create__link .icon-sparow-right1::before {
+	@include adaptiv-value-2("right", 13, 11, 1920, 992);
+	position: absolute;
+	right: 13px;
+	font-size: 16px;
+	transition: all 0.5s;
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		font-size: calc(10px + (16 - 10) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+
+	@media (max-width: 1365.98px) {
+		font-size: 10px;
+	}
+	@media (max-width: 991.98px) {
+		font-size: 14px;
+		right: 10px;
+	}
+}
+.sparow__span {
+	width: 46px;
+	height: 46px;
+	border-radius: 50%;
+	background: #f3f3f3;
+	margin-left: 15px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+	right: 0;
+	transition: all 0.5s;
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		width: calc(34px + (46 - 34) * ((100vw - 1366px) / (1920 - 1366)));
+		height: calc(34px + (46 - 34) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+
+	@media (max-width: 1365.98px) {
+		width: 34px;
+		height: 34px;
+	}
+}
+
+@media (min-width: 768px) {
+	.create-block-text {
+		display: block;
+	}
+}
+@media (min-width: 992px) {
+	.create__link .sparow__span:focus {
+		outline: 2px solid #275efe;
+		width: 100%;
+		border-radius: 26.5px;
+		&.icon-sparow-right1::before {
+			color: $orange;
+		}
+	}
+
+	.create__link:active {
+		background: #275efe;
+		& .sparow__span {
+			background: $orange;
+			transition: background 0s;
+			width: 100%;
+			border-radius: 26.5px;
+		}
+
+		& .icon-sparow-right1::before,
+		& .create__estimate {
+			color: #fff;
+		}
+	}
+}
+
+@media (max-width: 1699.98px) {
+	.create__container {
+		display: flex;
+	}
+}
+@media (max-width: 1400.98px) {
+	.create__link {
+		margin-top: 30px;
+	}
+}
+
+@media (max-width: 991.98px) {
+	.create__container {
+		margin-top: 165px;
+	}
+
+	.create__content {
+		flex: 0 1 100%;
+	}
+
+	.sparow__span {
+		width: 36px;
+		height: 36px;
+	}
+	.create__sparow {
+		height: 10px;
+		fill: $orange;
+		margin-left: -11px;
+	}
+	.create__link {
+		line-height: 19px;
+		font-size: 16px;
+		background: #f3f3f3;
+		left: 0;
+	}
+}
+
+@media (max-width: 350.98px) {
+	.create__title {
+		font-size: 25px;
+	}
+}

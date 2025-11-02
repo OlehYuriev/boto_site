@@ -1,0 +1,94 @@
+.error {
+	margin: 0 auto;
+	max-width: 913px;
+
+	&__number {
+		@include adaptiv-value-2("top", 90, 50, 1920, 992);
+		@include adaptiv-value-2("top", 50, 20, 1920, 375);
+		text-align: center;
+		position: relative;
+		top: 90px;
+		z-index: 2;
+		& span {
+			@include adaptiv-value-2("font-size", 100, 50, 1920, 992);
+			@include adaptiv-value-2("font-size", 70, 60, 991, 375);
+			@include montserrat(900, 100px, 100%);
+			text-shadow: 8px -6px #fff, 8px -6px 3px #000;
+		}
+	}
+
+	&__img {
+		text-align: center;
+		& img {
+			@include adaptiv-value-2("height", 572, 350, 1920, 992);
+			@include adaptiv-value-2("height", 450, 340, 991, 375);
+			max-width: 100%;
+			position: relative;
+			left: 13px;
+			@media (max-width: 575.98px) {
+				height: auto;
+			}
+		}
+	}
+
+	&__content {
+		@include adaptiv-value-2("top", -100, -70, 1920, 992);
+		@include adaptiv-value-2("top", -90, -40, 991, 375);
+		text-align: center;
+		position: relative;
+		top: -100px;
+	}
+
+	&__title {
+		@include adaptiv-value-2("font-size", 40, 24, 1920, 992);
+		@include montserrat(900, 40px, 110%);
+		text-align: center;
+		@media (max-width: 991.98px) {
+			font-size: 24px;
+		}
+	}
+
+	&__text {
+		@include adaptiv-value-2("max-width", 463, 390, 1920, 992);
+		@include adaptiv-value-2("font-size", 16, 13, 1920, 992);
+		@include adaptiv-value-2("margin-top", 30, 20, 1920, 992);
+		@include adaptiv-value-2("margin-bottom", 40, 25, 1920, 992);
+		@include font(500, 1.1875em, 16px, $black);
+		max-width: 463px;
+		text-align: center;
+		margin: 30px auto 40px auto;
+		@media (max-width: 991.98px) {
+			font-size: 14px;
+		}
+	}
+	&__link {
+		margin: 0 auto;
+		@media (max-width: 767.98px) {
+			width: 100%;
+			max-width: 370px;
+		}
+	}
+}
+
+@media (max-width: 991.98px) {
+	.error {
+		margin-top: 135px;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.error__title {
+		padding: 0 45px;
+	}
+
+	.error__text {
+		margin: 20px auto 30px auto;
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 360.98px) {
+	.error__title {
+		padding: 0 25px;
+	}
+}

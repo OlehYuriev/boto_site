@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="css/style.min.css">
+	<title>chat-bot</title>
+</head>
+
+<body>
+	<div class="wraper ">
+
+		@@include('block/_header.html')
+		@@include('block/_modal-form.html')
+		@@include('block/_modal-header.html')
+
+		<main class="main  crm-page">
+			@@include('block/portfolio/crm/_mobile-link.html')
+			<div class="block">
+
+				<div class="scrol-sit-bar">
+					<div class="scrol__bar">@@include('block/portfolio/_site-bar-portfolio.html')</div>
+					<div class="scrol__blocks">
+						@@include('block/portfolio/crm/_crm.html')
+
+					</div>
+				</div>
+
+			</div>
+		</main>
+
+		@@include('block/_footer.html')
+
+	</div>
+
+
+	<script src="js/script.min.js"></script>
+</body>
+
+</html>

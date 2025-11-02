@@ -1,0 +1,142 @@
+@mixin font($weigh, $line, $fz, $color) {
+	font-family: "Gilroy";
+	font-style: normal;
+	font-weight: $weigh;
+	line-height: $line;
+	font-size: $fz;
+	color: $color;
+}
+
+@mixin montserrat($weigh, $fonsize, $lineheight) {
+	font-family: "Montserrat";
+	font-style: normal;
+	font-weight: $weigh;
+	font-size: $fonsize;
+	line-height: $lineheight;
+	text-transform: uppercase;
+	color: #343745;
+}
+
+$maxWidth: 1920;
+$maxWidthContainer: 1770;
+
+@mixin adaptiv-value($property, $startSize, $minSize, $type) {
+	$addSize: $startSize - $minSize;
+	@if $type==1 {
+		//Только если меньше контейнера
+		#{$property}: $startSize + px;
+		@media (max-width: #{$maxWidthContainer + px}) {
+			#{$property}: calc(#{$minSize + px} + #{$addSize} * ((100vw - 375px) / #{$maxWidthContainer - 375}));
+		}
+	} @else if $type==2 {
+		//Только если больше контейнера
+		#{$property}: $startSize + px;
+		@media (min-width: #{$maxWidthContainer + px}) {
+			#{$property}: calc(#{$minSize + px} + #{$addSize} * ((100vw - 375px) / #{$maxWidth - 375}));
+		}
+	} @else {
+		//Всегда
+		#{$property}: calc(#{$minSize + px} + #{$addSize} * ((100vw - 375px) / #{$maxWidth - 375}));
+	}
+}
+
+@mixin adaptiv-value-2($property, $startSize, $minSize, $maxDisplay, $minDisplay) {
+	$addSize: $startSize - $minSize;
+
+	//Только если меньше контейнера
+	#{$property}: $startSize + px;
+	@media (max-width: #{$maxDisplay + px}) {
+		#{$property}: calc(
+			#{$minSize + px} + #{$addSize} * ((100vw - #{$minDisplay + px}) / #{$maxDisplay - $minDisplay})
+		);
+	}
+}
+
+/* 	font-size: calc(15px + (70 - 15) * ((100vw - 375px) / (1920 - 375))); */
+/* @include adaptiv-value("font-size", 70, 10, 1); */
+
+$orange: #275efe;
+$black: #343745;
+$white: #fff;
+$margin-top: 50px;
+$margin-block: 200px;
+$margin-top-pages: 80px;
+$margin1600: 40px;
+$fz18: 18px;
+$fz20: 20px;
+$margin30px: 30px;
+$margin-top180: 180px;
+$margin100: 100px;
+
+%borderRadius {
+	border-radius: 10px;
+}
+
+%active-site-bar {
+	background: rgba(39, 94, 254, 0.1);
+	color: #343745;
+	transition: all 0.4s;
+}
+/*отступ блоков***********************************************************/
+%marginBlock {
+	margin-top: 200px;
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		margin-top: calc(140px + (200 - 140) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (max-width: 1365.98px) {
+		margin-top: calc(98px + (140 - 98) * ((100vw - 375px) / (1366 - 375)));
+	}
+}
+
+/*отступ от заголовка***********************************************************/
+%marginFromTitle {
+	margin-top: 50px;
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		margin-top: calc(35px + (50 - 35) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (max-width: 1365.98px) {
+		margin-top: calc(30px + (35 - 30) * ((100vw - 375px) / (1366 - 375)));
+	}
+}
+
+/************************************************************************************/
+%gap {
+	@include adaptiv-value-2("gap", 40, 28, 1920, 1366);
+	@include adaptiv-value-2("gap", 28, 20, 1365, 375);
+	gap: 40px;
+}
+
+/*отступ блоков 100px***********************************************************/
+
+%marginBlock-100px {
+	margin-top: 100px;
+	@media (min-width: 1366px) and (max-width: 1920.98px) {
+		margin-top: calc(80px + (100 - 80) * ((100vw - 1366px) / (1920 - 1366)));
+	}
+	@media (min-width: 992px) and (max-width: 1365.98px) {
+		margin-top: calc(50px + (80 - 50) * ((100vw - 992px) / (1365 - 992)));
+	}
+	@media (max-width: 991.98px) {
+		margin-top: 130px;
+	}
+}
+
+/*отступ блоков 80px***********************************************************/
+%marginBlock-80px {
+	@include adaptiv-value-2("margin-top", 80, 50, 1920, 1366);
+	@include adaptiv-value-2("margin-top", 50, 40, 1365, 992);
+	margin-top: 80px;
+	@media (max-width: 991.98px) {
+		margin-top: 100px;
+	}
+}
+
+/*отступ блоков 180px***********************************************************/
+%marginBlock-180px {
+	margin-top: 180px;
+	@include adaptiv-value-2("margin-top", 180, 130, 1920, 1366);
+	@include adaptiv-value-2("margin-top", 130, 110, 1365, 992);
+	@media (max-width: 991.98px) {
+		margin-top: 100px;
+	}
+}

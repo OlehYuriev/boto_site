@@ -1,0 +1,311 @@
+/* jewelry-header-block**********************************************/
+.jewelry {
+	.astra-sub-header__result-container {
+		@include adaptiv-value-2("left", 130, 40, 1365, 375);
+	}
+	.astra-sub-header__result-logo .case-logo-header::before {
+		@include adaptiv-value-2("font-size", 66, 22, 1365, 375);
+	}
+}
+
+/**********************************************************************************************************
+******************************************************jewelry-header-block*********************************/
+.jewelry {
+	.astra-about__body {
+		background: url(../img/case-clients/jewelry/jewelry-about.png) center / cover no-repeat;
+		@media (max-width: 575.98px) {
+			height: 548px;
+			background: url(../img/case-clients/jewelry/jewelry-mobile.png) center / cover no-repeat;
+		}
+	}
+	.astra-about__content {
+		background: rgba(0, 0, 0, 0.7);
+		@media (max-width: 767.98px) {
+			height: 322px;
+		}
+	}
+	.astra-about__content-border {
+		background: #fba9b3;
+	}
+}
+
+/**********************************************************************************************************
+******************************************************jewelry task*********************************/
+
+.jewelry {
+	.astra-task__lists li::before {
+		background: #fba9b3;
+	}
+	.astra-task__list {
+		@include adaptiv-value-2("max-width", 830, 610, 1920, 1366);
+		max-width: 830px;
+		@media (max-width: 991.98px) {
+			max-width: 100%;
+		}
+	}
+}
+
+/**********************************************************************************************************
+************************************************ jewelry astra-task-solution************************************/
+.jewelry {
+	.astra-task-solution__body {
+		background: #fba9b3;
+	}
+
+	.astra-task-solution__text {
+		@include adaptiv-value-2("max-width", 325, 240, 1920, 992);
+		max-width: 325px;
+		@media (max-width: 1365.98px) {
+			max-width: 240px;
+		}
+		@media (max-width: 737.98px) {
+			max-width: 276px;
+		}
+	}
+	.kleibet-solution__left,
+	.kleibet-solution__right {
+		@include adaptiv-value-2("height", 300, 170, 1920, 992);
+		height: 300px;
+		position: absolute;
+		width: auto;
+
+		@media (max-width: 991.98px) {
+			height: 180px;
+		}
+		@media (max-width: 767.98px) {
+			position: relative;
+			height: auto;
+			max-width: 100%;
+			bottom: -5px;
+		}
+	}
+	.kleibet-solution__left {
+		@include adaptiv-value-2("right", 380, 230, 1920, 992);
+		right: 380px;
+		@media (max-width: 991.98px) {
+			right: 240px;
+		}
+		@media (max-width: 767.98px) {
+			display: flex;
+			right: 5px;
+			order: 1;
+		}
+		@media (max-width: 419.98px) {
+			left: 0;
+		}
+	}
+	.kleibet-solution__right {
+		@media (max-width: 767.98px) {
+			@include adaptiv-value-2("right", 70, 40, 767, 420);
+			right: 70px;
+		}
+		@media (max-width: 419.98px) {
+			right: 0;
+		}
+	}
+	.astra-task-solution__img {
+		@media (max-width: 767.98px) {
+			display: flex;
+			justify-content: space-between;
+		}
+		@media (max-width: 767.98px) {
+			display: flex;
+			justify-content: space-between;
+		}
+	}
+}
+
+/**********************************************************************************************************
+************************************************ jewelry general************************************/
+.jewelry {
+	.astra-task-general__item-container {
+		@include adaptiv-value-2("padding-left", 38, 29, 1920, 1366);
+		@include adaptiv-value-2("padding-right", 28, 19, 1920, 1366);
+		@include adaptiv-value-2("padding-left", 29, 20, 1365, 992);
+		@include adaptiv-value-2("padding-right", 29, 20, 1365, 992);
+		padding-right: 28px;
+		padding-left: 38px;
+		@media (max-width: 991.98px) {
+			padding: 30px 25px 30px 30px;
+		}
+	}
+}
+
+/**********************************************************************************************************
+************************************************ jewelry images************************************/
+.jewelry {
+	.case-i1 {
+		background: url(../img/case-clients/jewelry/fon.png) center / cover no-repeat;
+		.case-images__text {
+			@include adaptiv-value-2("left", 120, 35, 1920, 992);
+			@include adaptiv-value-2("max-width", 708, 590, 1920, 1365);
+			@include adaptiv-value-2("max-width", 510, 360, 991, 575);
+			@include adaptiv-value-2("margin-top", -120, -55, 1920, 992);
+			@include adaptiv-value-2("margin-top", -95, -110, 991, 767);
+			margin-top: -120px;
+			max-width: 708px;
+			left: 120px;
+			@media (max-width: 991.98px) {
+				left: 20px;
+			}
+			@media (max-width: 575.98px) {
+				margin-top: 0;
+				left: 30px;
+				top: 60px;
+				max-width: 276px;
+			}
+		}
+	}
+
+	.case-i2 {
+		background: url(../img/case-clients/jewelry/backround-Feedback.png) center / cover no-repeat;
+		.case-company__img {
+			flex: 1 1 37%;
+			@media (max-width: 991.98px) {
+				flex: 0 0 30%;
+			}
+			& img {
+				@include adaptiv-value-2("left", -60, -40, 767, 575);
+				max-width: 100%;
+				position: relative;
+				bottom: -5px;
+				@media (max-width: 991.98px) {
+					left: -30px;
+				}
+				@media (max-width: 767.98px) {
+					left: -60px;
+				}
+				@media (max-width: 575.98px) {
+					left: 0;
+				}
+			}
+		}
+		.case-company__content {
+			flex: 0 0 63%;
+			@media (max-width: 991.98px) {
+				flex: 0 0 70%;
+			}
+		}
+		.case-company__item-container {
+			@include adaptiv-value-2("padding-left", 100, 0, 1920, 992);
+			padding: 40px 40px 0 100px;
+			@media (max-width: 767.98px) {
+				padding-top: 60px;
+			}
+		}
+		.case-company__text {
+			margin-top: 0;
+			max-width: 739px;
+		}
+
+		.case-company__content-container {
+			@include adaptiv-value-2("padding-left", 270, 40, 1920, 992);
+			display: flex;
+			padding-left: 270px;
+			@media (max-width: 991.98px) {
+				padding-left: 30px;
+			}
+			@media (max-width: 575.98px) {
+				padding-right: 0;
+			}
+		}
+	}
+}
+
+/**********************************************************************************************************
+************************************************ jewelry deep************************************/
+
+.jewelry-deep {
+	@extend %marginBlock-180px;
+}
+.jewelry-deep {
+	&__img {
+		@extend %marginFromTitle;
+		& img {
+			width: 100%;
+		}
+	}
+
+	&__text {
+		@extend %marginFromTitle;
+	}
+}
+/**********************************************************************************************************
+************************************************ jewelry bot************************************/
+.jewelry {
+	.case-i3 {
+		background: url(../img/case-clients/jewelry/backround-Feedback.png) center / cover no-repeat;
+		@media (max-width: 767.98px) {
+			background: url(../img/case-clients/jewelry/backround-Feedback.png) right bottom / cover no-repeat;
+		}
+		.case-company__item-container {
+			padding-top: 0;
+		}
+		.case-company__img {
+			@media (max-width: 991.98px) {
+				flex: 1 1 30%;
+			}
+			display: flex;
+			@media (max-width: 767.98px) {
+				order: 1;
+			}
+			& img {
+				@include adaptiv-value-2("width", 517, 250, 2060, 992);
+				width: 517px;
+				@media (max-width: 767.98px) {
+					width: 100%;
+				}
+			}
+			.case-i3__left {
+				@media (max-width: 991.98px) {
+					display: none;
+				}
+			}
+			.case-i3__right {
+				@include adaptiv-value-2("right", 100, 50, 2060, 992);
+
+				position: relative;
+
+				@media (max-width: 767.98px) {
+					top: -50px;
+					right: 80px;
+				}
+				@include adaptiv-value-2("right", 20, 15, 575, 375);
+				right: 100px;
+				@media (max-width: 575.98px) {
+					top: -30px;
+				}
+			}
+		}
+		.case-company__content {
+			@media (max-width: 991.98px) {
+				flex: 0 0 70%;
+			}
+			@media (max-width: 767.98px) {
+				order: 2;
+			}
+		}
+		.case-company__content-container {
+			@include adaptiv-value-2("padding-left", 90, 20, 1920, 992);
+			padding-left: 90px;
+		}
+		.case-company__text {
+			max-width: 742px;
+			@media (max-width: 991.98px) {
+				padding-right: 30px;
+			}
+			@media (max-width: 767.98px) {
+				padding: 0px 0px 40px 30px;
+				margin-top: -50px;
+			}
+		}
+		.case-company__text {
+			margin-top: 0;
+		}
+		.case-company__item-container {
+			@media (max-width: 575.98px) {
+				padding-bottom: 0;
+			}
+		}
+	}
+}

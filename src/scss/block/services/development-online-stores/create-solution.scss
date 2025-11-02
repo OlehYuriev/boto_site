@@ -1,0 +1,61 @@
+.create-solution {
+	@extend %marginBlock-80px;
+
+	&__body {
+		@extend %marginFromTitle;
+		background: url("../img//services/online-stores/create.png") center/cover no-repeat;
+		border-radius: 10px;
+	}
+
+	&__body-container {
+		@include adaptiv-value-2("font-size", 30, 20, 1920, 992);
+		padding: 2em 2.3333em;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		font-size: 30px;
+		@media (max-width: 767.98px) {
+			flex-direction: column;
+			padding: 70px 30px 40px 30px;
+		}
+	}
+
+	&__sub-title {
+		font-family: Montserrat;
+		font-style: normal;
+		font-weight: 900;
+		line-height: 120%;
+		text-transform: uppercase;
+		color: #fff;
+		@media (max-width: 991.98px) {
+			font-size: 20px;
+		}
+	}
+
+	&__sub-text {
+		@include adaptiv-value-2("font-size", 20, 16, 1920, 992);
+		@include font(500, 140%, 20px, #fff);
+		margin-top: 25px;
+		@media (max-width: 991.98px) {
+			font-size: 16px;
+		}
+	}
+
+	&__button {
+		margin-left: 30px;
+		border-radius: 5px;
+
+		span {
+			transition: all 0.4s;
+			white-space: nowrap;
+		}
+		@media (max-width: 991.98px) {
+			font-size: 16px;
+		}
+		@media (max-width: 767.98px) {
+			margin-top: 100px;
+			margin-left: 0;
+			max-width: 100%;
+		}
+	}
+}

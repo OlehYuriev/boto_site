@@ -1,0 +1,34 @@
+.career-form .career__form-img {
+	width: 100%;
+}
+.career-form .logotips__container {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 100%;
+}
+
+@media (max-width: 1299.98px) {
+	.career-form .career__form-img {
+		width: 100%;
+		height: 250px;
+	}
+	.career-form .logotips__container {
+		padding: 0;
+	}
+}
+
+@media (max-width: 991.98px) {
+	.career-form .career__form-img {
+		height: 350px;
+	}
+	.block-form__logotips {
+		border-radius: 0;
+	}
+}
+
+@media (max-width: 991.98px) {
+	.career-form .career__form-img {
+		width: auto;
+	}
+}

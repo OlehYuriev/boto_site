@@ -1,0 +1,396 @@
+.our-works__info {
+	@extend %marginFromTitle;
+}
+.our-works {
+	&__link {
+		display: flex;
+		align-items: center;
+	}
+
+	&__header-link {
+		margin-left: 20px;
+		position: relative;
+		top: 2px;
+	}
+	.info {
+		&__items {
+			@extend %gap;
+			display: grid;
+			grid-template-columns: 1fr 1fr 1fr;
+			grid-template-rows: 464px 1fr;
+
+			@media (min-width: 1366px) and (max-width: 1920.98px) {
+				grid-template-rows: calc(331px + (464 - 331) * ((100vw - 1366px) / (1920 - 1366))) 1fr;
+			}
+			@media (min-width: 1151px) and (max-width: 1365.98px) {
+				grid-template-rows: calc(265px + (331 - 265) * ((100vw - 1151px) / (1366 - 1151))) 1fr;
+			}
+
+			grid-template-areas:
+				"viessmann KLEIBERIT w8Shipping"
+				"Freedom Freedom info-works";
+		}
+
+		&__item {
+			border-radius: 10px;
+			position: relative;
+			overflow: hidden;
+			@media (any-hover: hover) {
+				&:hover .info__clients-bot {
+					top: 0;
+					opacity: 0.9;
+					transition: all 0.6s;
+				}
+			}
+		}
+
+		&__content {
+			position: absolute;
+			z-index: 1;
+			bottom: 40px;
+			left: 40px;
+			@media (min-width: 1366px) and (max-width: 1920.98px) {
+				left: calc(30px + (40 - 30) * ((100vw - 1366px) / (1920 - 1366)));
+				bottom: calc(30px + (40 - 30) * ((100vw - 1366px) / (1920 - 1366)));
+			}
+			@media (max-width: 1365.98px) {
+				bottom: 30px;
+				left: 30px;
+			}
+		}
+
+		&__title {
+			cursor: pointer;
+			@include font(700, 100%, 20px, #fff);
+			@media (min-width: 1366px) and (max-width: 1920.98px) {
+				font-size: calc(14px + (20 - 14) * ((100vw - 1366px) / (1920 - 1366)));
+			}
+
+			@media (max-width: 1365.98px) {
+				font-size: 0.875rem;
+			}
+			@media (max-width: 991.98px) {
+				font-size: 1.125rem;
+			}
+			@media (max-width: 1599.98px) {
+				margin-bottom: 8px;
+			}
+			text-transform: uppercase;
+			margin-bottom: 10px;
+		}
+
+		&__text {
+			cursor: pointer;
+			@include font(500, 100%, 16px, #fff);
+			@media (min-width: 1366px) and (max-width: 1920.98px) {
+				font-size: calc(12px + (16 - 12) * ((100vw - 1366px) / (1920 - 1366)));
+			}
+			@media (max-width: 1365.98px) {
+				font-size: 0.75rem;
+			}
+			@media (max-width: 991.98px) {
+				font-size: 0.875rem;
+			}
+			padding-right: 20px;
+		}
+
+		&__bot {
+			position: absolute;
+			z-index: 1;
+			right: 40px;
+			top: 40px;
+			@include font(500, 100%, 16px, #fff);
+		}
+
+		&__logo {
+			position: absolute;
+			top: 40px;
+			left: 40px;
+			@media (min-width: 1366px) and (max-width: 1920.98px) {
+				left: calc(30px + (40 - 30) * ((100vw - 1366px) / (1920 - 1366)));
+				bottom: calc(30px + (40 - 30) * ((100vw - 1366px) / (1920 - 1366)));
+			}
+			@media (max-width: 1365.98px) {
+				bottom: 30px;
+				left: 30px;
+			}
+			& img {
+				height: 47;
+				@media (min-width: 1366px) and (max-width: 1920.98px) {
+					height: calc(32px + (47 - 32) * ((100vw - 1366px) / (1920 - 1366)));
+				}
+				@media (max-width: 1365.98px) {
+					height: calc(27px + (32 - 27) * ((100vw - 375px) / (1365 - 375)));
+				}
+			}
+		}
+
+		&__company {
+			position: relative;
+			padding: 25px 30px;
+			display: grid;
+			grid-template-columns: 80px 1fr;
+			column-gap: 15px;
+			border-bottom: 1px solid #dddddd;
+			@media (min-width: 1366px) and (max-width: 1920.98px) {
+				grid-template-columns: calc(58px + (80 - 58) * ((100vw - 1366px) / (1920 - 1366))) 1fr;
+				padding-top: calc(18px + (25 - 18) * ((100vw - 1366px) / (1920 - 1366)));
+				padding-bottom: calc(18px + (25 - 18) * ((100vw - 1366px) / (1920 - 1366)));
+				padding-left: calc(19px + (30 - 19) * ((100vw - 1366px) / (1920 - 1366)));
+				padding-bottom: calc(15px + (30 - 15) * ((100vw - 1366px) / (1920 - 1366)));
+				column-gap: calc(10px + (15 - 10) * ((100vw - 1366px) / (1920 - 1366)));
+			}
+			@media (max-width: 1365.98px) {
+				padding: 18px 15px;
+				grid-template-columns: 58px 1fr;
+			}
+			@media (max-width: 767.98px) {
+				padding: 20px;
+				grid-template-columns: 80px 1fr;
+			}
+
+			&:hover .info__img img {
+				transform: scale(1.1);
+				transition: all 0.4s;
+			}
+		}
+
+		&__img {
+			width: 80px;
+			height: 80px;
+			background: #f3f3f3;
+			border-radius: 5px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			@media (min-width: 1366px) and (max-width: 1920.98px) {
+				width: calc(58px + (80 - 58) * ((100vw - 1366px) / (1920 - 1366)));
+				height: calc(58px + (80 - 58) * ((100vw - 1366px) / (1920 - 1366)));
+			}
+			@media (max-width: 1365.98px) {
+				width: 58px;
+				height: 58px;
+			}
+			@media (max-width: 767.98px) {
+				width: 80px;
+				height: 80px;
+			}
+			& img {
+				transition: all 0.4s;
+			}
+		}
+	}
+
+	@media (max-width: 1599.98px) {
+		.info__body .info__title {
+			margin-bottom: 5px;
+		}
+		.info__body .info__text {
+			padding-right: 15px;
+		}
+	}
+
+	.our-works__header-container {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
+
+	.info__company-kan img {
+		position: relative;
+		top: 2px;
+		width: 50px;
+		@media (min-width: 1366px) and (max-width: 1920.98px) {
+			width: calc(30px + (50 - 30) * ((100vw - 1366px) / (1920 - 1366)));
+		}
+		@media (max-width: 1365.98px) {
+			width: 30px;
+		}
+		@media (max-width: 767.98px) {
+			width: 50px;
+		}
+	}
+	.info__company-syf img {
+		width: 43px;
+		@media (min-width: 1366px) and (max-width: 1920.98px) {
+			width: calc(30px + (43 - 30) * ((100vw - 1366px) / (1920 - 1366)));
+		}
+		@media (max-width: 1365.98px) {
+			width: 30px;
+		}
+		@media (max-width: 767.98px) {
+			width: 43px;
+		}
+	}
+	.info-works__veres {
+		width: 60px;
+
+		@media (min-width: 1366px) and (max-width: 1920.98px) {
+			width: calc(43px + (60 - 43) * ((100vw - 1366px) / (1920 - 1366)));
+		}
+		@media (max-width: 1365.98px) {
+			width: 43px;
+		}
+		@media (max-width: 767.98px) {
+			width: 60px;
+		}
+	}
+
+	.info-works .info__title,
+	.Freedom .info__title,
+	.info-works .info__text,
+	.Freedom .info__text {
+		color: #343745;
+		transition: all 0.6s;
+	}
+
+	.info__background {
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		z-index: 0;
+	}
+
+	.info {
+		&__link {
+			display: flex;
+			padding: 36px 30px;
+			justify-content: space-between;
+			transition: all 0.4s;
+			@media (min-width: 1366px) and (max-width: 1920.98px) {
+				padding-top: calc(23px + (36 - 23) * ((100vw - 1366px) / (1920 - 1366)));
+				padding-bottom: calc(23px + (36 - 23) * ((100vw - 1366px) / (1920 - 1366)));
+				padding-left: calc(18px + (30 - 18) * ((100vw - 1366px) / (1920 - 1366)));
+				padding-right: calc(18px + (30 - 18) * ((100vw - 1366px) / (1920 - 1366)));
+			}
+
+			@media (max-width: 1365.98px) {
+				padding: 23px 18px;
+			}
+			@media (max-width: 767.98px) {
+				padding: 30px;
+			}
+			& p {
+				cursor: pointer;
+			}
+
+			&:hover .info__link-text {
+				color: $orange;
+				transition: all 0.4s;
+			}
+		}
+
+		&__link-text {
+			@include font(600, 100%, 18px, #343745);
+			transition: all 0.4s;
+		}
+	}
+}
+
+.info__link-sparow .icon-sparow-right1::before,
+.info__link-sparow .icon-long-sparow-right::before {
+	color: $orange;
+}
+.info__link-sparow .icon-sparow-right1 {
+	display: none;
+	@media (max-width: 1399.98px) {
+		display: block;
+	}
+	@media (max-width: 991.98px) {
+		display: none;
+	}
+}
+.info__link-sparow .icon-long-sparow-right {
+	@media (max-width: 1399.98px) {
+		display: none;
+	}
+	@media (max-width: 991.98px) {
+		display: block;
+	}
+}
+
+//media*******************************
+
+@media (max-width: 1630.98px) {
+	.our-works .info__company {
+		padding: 10px 0px 10px 25px;
+	}
+	.our-works .info__link {
+		padding: 20px;
+	}
+	.our-works .info__text {
+		font-size: 14px;
+	}
+}
+
+@media (max-width: 1245.98px) {
+	.Freedom .info__text span {
+		display: block;
+	}
+}
+
+@media (min-width: 992px) and (max-width: 1150.98px) {
+	.index .our-works .Freedom {
+		background-position: center left;
+	}
+}
+@media (max-width: 1150.98px) {
+	.our-works__info .info__items {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: repeat(2, calc(333px + (411 - 333) * ((100vw - 992px) / (1366 - 992)))) 1fr;
+
+		grid-template-areas:
+			"viessmann  KLEIBERIT"
+			"w8Shipping Freedom "
+			"info-works info-works";
+	}
+}
+
+@media (max-width: 991.98px) {
+	.our-works__info .info__items {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		grid-template-rows: repeat(2, calc(267px + (468 - 267) * ((100vw - 575px) / (992 - 575)))) 1fr;
+	}
+	.our-works__link {
+		display: none;
+	}
+
+	.our-works .Freedom {
+		background-position: center;
+	}
+	.our-works .info__text {
+		padding-right: 20px;
+	}
+}
+
+@media (max-width: 767.98px) {
+	.our-works .info__link-text {
+		font-size: 16px;
+	}
+	.our-works__info {
+		margin-top: $margin30px;
+	}
+
+	.our-works .Freedom {
+		background-position: center;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.our-works__info .info__items {
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-rows: repeat(4, calc(336px + (535 - 336) * ((100vw - 375px) / (575 - 375)))) 1fr;
+		grid-template-areas:
+			"viessmann"
+			"KLEIBERIT"
+			"w8Shipping"
+			"Freedom"
+			" info-works";
+	}
+	.info-works .info__text {
+		padding-right: 0;
+	}
+}

@@ -1,0 +1,60 @@
+.reference {
+	@media (max-width: 767.98px) {
+		background: #459cd1;
+	}
+	&__body-container {
+		position: relative;
+	}
+
+	&__content {
+		@include adaptiv-value-2("font-size", 20, 14, 1920, 1366);
+		position: absolute;
+		font-size: 20px;
+		color: #fff;
+		line-height: 1.25em;
+		top: 50%;
+		max-width: 31.85em;
+		padding-left: 4.1em;
+		transform: translate(0, -2.2em);
+		@media (max-width: 991.98px) {
+			font-size: 14px;
+			max-width: 25em;
+		}
+	}
+
+	&__img {
+		width: 100%;
+		object-position: left;
+	}
+}
+.reference-desctop {
+	@media (max-width: 767.98px) {
+		display: none;
+	}
+}
+
+.reference-mob {
+	display: none;
+	@media (max-width: 767.98px) {
+		display: block;
+
+		.reference__header {
+			padding: 70px 20px 0 20px;
+			.title {
+				color: #fff;
+			}
+		}
+	}
+	.reference__content {
+		@media (max-width: 767.98px) {
+			position: relative;
+			top: 0;
+			transform: translate(0, 0);
+			padding: 40px 20px 0 20px;
+		}
+	}
+	.reference__img {
+		max-height: 500px;
+		object-fit: cover;
+	}
+}

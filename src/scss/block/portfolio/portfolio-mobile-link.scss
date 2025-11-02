@@ -1,0 +1,48 @@
+.portfolio-mobile-link {
+	display: none;
+}
+@media (max-width: 991.98px) {
+	.portfolio-mobile-link {
+		display: block;
+		margin-top: 110px;
+	}
+
+	.portfolio-swiper-mobile {
+		padding: 20px;
+		margin-top: $margin30px;
+	}
+	.portfolio-mobile-link .swiper-wrapper {
+		margin-bottom: 13px;
+	}
+	.portfolio-mobile-link .swiper-slide {
+		width: auto;
+	}
+	.portfolio-mobile {
+		&__link-buttom {
+			display: inline-block;
+			border: 1px solid $black;
+			box-sizing: border-box;
+			border-radius: 5px;
+			padding: 13px 20px;
+			@include font(600, 100%, 16px, $black);
+		}
+	}
+	.swiper-scrollbar {
+		background: transparent;
+		position: relative !important;
+		left: 20px;
+	}
+	.swiper-scrollbar-drag {
+		background: #dddddd;
+		border-radius: 2px;
+	}
+	.portfolio-mobile__link-active {
+		background: $black;
+		color: #fff;
+	}
+}
+@media (max-width: 991.98px) {
+	.portfolio-mobile__link-buttom {
+		font-size: 14px;
+	}
+}

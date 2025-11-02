@@ -1,0 +1,10 @@
+.site-bar.services {
+	padding-top: 0;
+}
+
+.online-stores .services li:nth-of-type(1) {
+	@extend %active-site-bar;
+	& a {
+		color: $black;
+	}
+}
